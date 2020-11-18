@@ -1,1 +1,1 @@
-# SPICE Quicklook and data analysis software
+# SPICE Quicklook and Data Analysis Software
