@@ -2,7 +2,7 @@
 
 SPICE_XFILES is a GUI to search for SPICE files on a local hard disk. When user selects a file [[SPICE_XCONTROL|spice_xcontrol]] is called with this file. SPICE_XCONTROL is a GUI that gives an overview of the content of the opened FITS file and lets the user access the different quicklook software.
 
-If you wish to search for files without a GUI, use [[SPICE_FIND_FILE]]
+If you wish to search for files without a GUI, use [[SPICE_FIND_FILE|spice_find_file]]
 
 ## Syntax
 `spice_xfiles`
