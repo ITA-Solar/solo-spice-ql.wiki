@@ -20,11 +20,11 @@ None.
 * SPICE logo as well as logos of its ancestor.
 
 #### Second row
-This row is for date and time criteria for the file search. The user can enter a start and stop date/time for the search. The format of the date can be any of the following:
+This row is for date and time criteria for the file search. The user can enter a start and stop date/time for the search. The format of the date can be any of the following:  
 `CCSDS: "1988-01-18T17:20:43" or "1988-01-18 17:20:43"`  
 `ECS: "1988/01/18 17:20:43"`  
 `VMS: "18-JAN-1988 17:20:43"`  
 * `Last 5 days`: This will set the end date/time to the current date/time and the start date/time to 5 days earlier.
 * `Up until now`: This will set the end date/time to the current date/time, but leave the start date/time unaltered.
 * `ignore times`: If this option is activated the time criteria will be ignored. This option is ignore `Use Date-tree-structure in path` is activated.
-* `Recent time-windows`: 
+* `Recent time-windows`: A list of the 10 last start and end dates used by the user. If user selects one of the entries the start and end date/time fields are updated. Even though the times are not shown in this list, they are saved internally and will also be applied.
