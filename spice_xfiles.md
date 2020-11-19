@@ -2,6 +2,8 @@
 
 SPICE_XFILES is a GUI to search for SPICE files on a local hard disk. When user selects a file [[SPICE_XCONTROL|spice_xcontrol]] is called with this file. SPICE_XCONTROL is a GUI that gives an overview of the content of the opened FITS file and lets the user access the different quicklook software.
 
+If you wish to search for files without a GUI, use [[SPICE_FIND_FILE]]
+
 ### Syntax
 `spice_xfiles`
 
@@ -16,3 +18,13 @@ None.
 #### Top row
 * `Exit`: Exits the program. This will also close all windows that have been opened by this instance of SPICE_XFILES, i.e. all instances of SPICE_XCONTROL, which in turn will close all windows that were opened by SPICE_XCONTROL.
 * SPICE logo as well as logos of its ancestor.
+
+#### Second row
+This row is for date and time criteria for the file search. The user can enter a start and stop date/time for the search. The format of the date can be any of the following:
+`CCSDS: "1988-01-18T17:20:43" or "1988-01-18 17:20:43"`  
+`ECS: "1988/01/18 17:20:43"`  
+`VMS: "18-JAN-1988 17:20:43"`  
+* `Last 5 days`: This will set the end date/time to the current date/time and the start date/time to 5 days earlier.
+* `Up until now`: This will set the end date/time to the current date/time, but leave the start date/time unaltered.
+* `ignore times`: If this option is activated the time criteria will be ignored. This option is ignore `Use Date-tree-structure in path` is activated.
+* `Recent time-windows`: 
