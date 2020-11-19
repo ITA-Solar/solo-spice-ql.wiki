@@ -12,5 +12,7 @@ None.
 None.
 
 ### Description of the GUI
+
+#### Top row
 * `Exit`: Exits the program. This will also close all windows that have been opened by this instance of SPICE_XFILES, i.e. all instances of SPICE_XCONTROL, which in turn will close all windows that were opened by SPICE_XCONTROL.
-* The top row also includes the SPICE logo as well as all logos of its ancestor.
+* SPICE logo as well as logos of its ancestor.
