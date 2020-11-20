@@ -10,7 +10,7 @@ A SPICE_DATA object or a string containing the path to a SPICE FITS file.
 
 ## Keywords
 ### group_leader
-The widget ID of the parent widget. If provided, the SPICE_XCONTROL will be closed when its parent is closed.
+The widget ID of the parent widget. If provided, then SPICE_XCONTROL will be closed when its parent is closed.
 
 ## Description of the GUI
 ### Left column
