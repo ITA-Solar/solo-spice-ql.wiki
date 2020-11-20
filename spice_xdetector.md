@@ -1,5 +1,5 @@
 # SPICE_XDETECTOR
-SPICE_XDETECTOR is a GUI 
+SPICE_XDETECTOR is a GUI to display the selected windows superimposed on the SPICE detector.
 
 ## Syntax
 `spice_xdetector, data, lindx [, group_leader=group_leader] [, ncolors=ncolors]`
@@ -12,7 +12,7 @@ Line (windows) index array
 
 ## Keywords
 ### group_leader
-The widget ID of the parent widget. If provided, SPICE_XDETECTOR will be closed when its parent is closed.
+The widget ID of the parent widget. If provided, then SPICE_XDETECTOR will be closed when its parent is closed.
 ### ncolors
 Number of colors for xdetector. Default is !d.n_colors<256.
 
