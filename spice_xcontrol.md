@@ -1,5 +1,5 @@
 # SPICE_XCONTROL
-SPICE_XCONTROL
+SPICE_XCONTROL is a GUI to view information about a SPICE FITS file and to access the different quicklook software with the SPICE file and selected windows.
 
 ## Syntax
 `spice_xcontrol, data [, group_leader=group_leader]`
@@ -9,7 +9,8 @@ SPICE_XCONTROL
 A SPICE_DATA object or a string containing the path to a SPICE FITS file.
 
 ## Keywords
-None.
+### group_leader
+The widget ID of the parent widget. If provided, the SPICE_XCONTROL will be closed when its parent is closed.
 
 ## Description of the GUI
 ### Top row
