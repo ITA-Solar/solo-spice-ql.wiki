@@ -35,3 +35,15 @@ This panel contains some control buttons.
 * `Display header`: Opens a new window that shows the headers of the FITS file, each extension in its own tab.
 * `Print filename to console`: If a file has been selected, its full path will be printed in the console.
 * `Close`: Closes this window and all windows that have been opened through it.
+
+### Center column
+This column displays information contained in the FITS file.
+
+#### Top panel
+This is a text field that contains some information about the data in this FITS file.
+
+#### Bottom panel
+This panel contains two images that represent the two SPICE detectors. It shows all windows placed on the detectors, similar to what [[SPICE_XDETECTOR|spice_xdetector]] does.
+
+### Right column
+This column displays the SPICE logo.
