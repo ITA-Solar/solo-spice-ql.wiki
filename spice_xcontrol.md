@@ -5,7 +5,7 @@ SPICE_XCONTROL is a GUI to view information about a SPICE FITS file and to acces
 `spice_xcontrol, data [, group_leader=group_leader]`
 
 ## Arguments
-#### data
+### data
 A SPICE_DATA object or a string containing the path to a SPICE FITS file.
 
 ## Keywords
@@ -15,3 +15,10 @@ The widget ID of the parent widget. If provided, the SPICE_XCONTROL will be clos
 ## Description of the GUI
 ### Left column
 This column contains all the buttons.
+
+#### Top panel
+In this panel you can select or deselect all or some data windows. This selection will be passed on to the tools when clicking on one of the tools button. At least one window has to be selected to open a tool, except for the Raster Browser, which doesn't need a selection.
+
+#### Second panel
+This panel contains buttons to start one of the tools.
+* `Detector`: Starts [[SPICE_XDETECTOR|spice_xdetector]] with the selected windows. This tool displays the windows superimposed on the whole SPICE detector.
