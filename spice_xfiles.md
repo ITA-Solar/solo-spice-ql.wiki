@@ -1,6 +1,6 @@
 # SPICE_XFILES
 
-SPICE_XFILES is a GUI to search for SPICE files on a local hard disk. When user selects a file [[SPICE_XCONTROL|spice_xcontrol]] is called with this file. SPICE_XCONTROL is a GUI that gives an overview of the content of the opened FITS file and lets the user access the different quicklook software.
+SPICE_XFILES is a GUI to search for SPICE files on a local hard disk. When user selects a file [[SPICE_XCONTROL|spice_xcontrol]] is called with this file. [[SPICE_XCONTROL|spice_xcontrol]] is a GUI that gives an overview of the content of the opened FITS file and lets the user access the different quicklook software.
 
 If you wish to search for files without a GUI, use [[SPICE_FIND_FILE|spice_find_file]].
 
@@ -16,7 +16,7 @@ None.
 ## Description of the GUI
 
 ### Top row
-* `Exit`: Exits the program. This will also close all windows that have been opened by this instance of SPICE_XFILES, i.e. all instances of SPICE_XCONTROL, which in turn will close all windows that were opened by SPICE_XCONTROL.
+* `Exit`: Exits the program. This will also close all windows that have been opened by this instance of SPICE_XFILES, i.e. all instances of [[SPICE_XCONTROL|spice_xcontrol]], which in turn will close all windows that were opened by [[SPICE_XCONTROL|spice_xcontrol]].
 * SPICE logo as well as logos of its ancestor.
 
 ### Second row
@@ -43,4 +43,6 @@ This row is for location criteria for the file search. The last line `Search Dir
 This row is a text field to display the results. Particularly, this text field will display all found sequences with some information about them. Selecting one line will display all files that belong to this sequence in the lowest part of the GUI.
 
 ### Fifth row
-This row is a text field to display the results. Here, all files that belong to the selected sequence will be shown. 
+This row is a text field to display the results. Here, all files that belong to the selected sequence will be shown. Double-clicking a file has the same effect as selecting a file and clicking `Confirm selection`.
+* `Confirm selection`: If a file has been selected, the program calls [[SPICE_XCONTROL|spice_xcontrol]] with this file as input. This opens a new window, showing an overview of the content of the file and options to open the different quicklook softwares.
+* `Print filename to console`: If a file has been selected, its full path will be printed in the console.
