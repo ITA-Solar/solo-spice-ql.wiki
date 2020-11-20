@@ -1,8 +1,8 @@
 # SPICE_XDETECTOR
-SPICE_XDETECTOR is a GUI to view information about a SPICE FITS file and to access the different quicklook software with the SPICE file and selected windows.
+SPICE_XDETECTOR is a GUI 
 
 ## Syntax
-`spice_xdetector, data, lindx [, group_leader=group_leader]`[, ncolors=ncolors]
+`spice_xdetector, data, lindx [, group_leader=group_leader] [, ncolors=ncolors]`
 
 ## Arguments
 ### data
@@ -12,7 +12,7 @@ Line (windows) index array
 
 ## Keywords
 ### group_leader
-The widget ID of the parent widget. If provided, the SPICE_XCONTROL will be closed when its parent is closed.
+The widget ID of the parent widget. If provided, SPICE_XDETECTOR will be closed when its parent is closed.
 ### ncolors
 Number of colors for xdetector. Default is !d.n_colors<256.
 
