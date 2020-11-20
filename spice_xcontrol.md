@@ -22,3 +22,5 @@ In this panel you can select or deselect all or some data windows. This selectio
 #### Second panel
 This panel contains buttons to start one of the tools.
 * `Detector`: Starts [[SPICE_XDETECTOR|spice_xdetector]] with the selected windows. This tool displays the windows superimposed on the whole SPICE detector.
+* `Raster Browser`: Starts [[SPICE_RASTER_BROWSER|spice_raster_browser]], doesn't need a selection of windows. This routine is used to browse 3D SPICE data-cubes.
+* `Raster`: Starts [[SPICE_XRASTER|spice_xraster]] with the selected windows. This tool displays all images of the selected windows in a row.
