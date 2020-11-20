@@ -26,10 +26,12 @@ This row is for date and time criteria for the file search. The user can enter a
 `VMS: "18-JAN-1988 17:20:43"`  
 * `Last 5 days`: This will set the end date/time to the current date/time and the start date/time to 5 days earlier.
 * `Up until now`: This will set the end date/time to the current date/time, but leave the start date/time unaltered.
-* `ignore times`: If this option is activated the time criteria will be ignored. This option is ignore `Use Date-tree-structure in path` is activated.
+* `Ignore times`: If this option is activated the time criteria will be ignored. This option is ignore `Use Date-tree-structure in path` is activated.
 * `Recent time-windows`: A list of the 10 last start and end dates used by the user. If user selects one of the entries the start and end date/time fields are updated. Even though the times are not shown in this list, they are saved internally and will also be applied.
 
 ### Third row
 This row is for location criteria for the file search. The last line `Search Directory` displays the resulting directories to be searched.
 * `Top directory`: Here the user can decide if the path saved in an environmental variable (e.g. SPICE_DATA) should be used as the top directory. Alternatively, the user can give a path directly, either by entering it in the field or by choosing it with the GUI provided when clicking on `Change`.
-* `Data Level`: Choose the data level you want to search
+* `Data Level`: Choose the data level you want to search (Level 0, 1 or 2).
+* `Use levelx in path`: if activated the subfolder levelx (with x being the level chosen) will appended to the top directory.
+* `Use Date-tree-structure in path`: 
