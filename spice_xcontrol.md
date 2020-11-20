@@ -26,3 +26,12 @@ This panel contains buttons to start one of the tools.
 * `Raster`: Starts [[SPICE_XRASTER|spice_xraster]] with the selected windows. This tool displays all exposures of the selected windows in a row.
 * `Whisker`: Starts [[SPICE_XWHISKER|spice_xwhisker]] with the selected windows. Only available if FITS file contains more than one exposure. This too is used to display 2-D spectroscopic data as whisker plots (images), i.e. Intensity[wavelength, y].
 * `Intensity map`: Starts [[SPICE_XMAP|spice_xmap]] with the selected windows. Only available if FITS file contains more than one exposure. This tool is used to display 2-D (or higher) data.
+
+#### Third panel
+This panel shows the sun as seen by SDO if available, otherwise a circle symbolising the sun. Superimposed on it, you'll se a rectangle showing the FOV of this SPICE file.
+
+#### Fourth panel
+This panel contains some control buttons.
+* `Display header`: Opens a new window that shows the headers of the FITS file, each extension in its own tab.
+* `Print filename to console`: If a file has been selected, its full path will be printed in the console.
+* `Close`: Closes this window and all windows that have been opened through it.
