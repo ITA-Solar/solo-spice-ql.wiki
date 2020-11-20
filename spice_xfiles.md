@@ -36,3 +36,5 @@ This row is for location criteria for the file search. The last line `Search Dir
 * `Use levelx in path`: If activated the subfolder levelx (with x being the level chosen) will appended to the top directory.
 * `Use Date-tree-structure in path`: If activated, subfolders are added to the search directory according to the given time window, the subfolders have the format `yyyy/mm/dd/`.
 * `Search subdirectories`: If activated, the search will be performed recurrently, i.e. all subdirectories of the search directory are searched. This may slow down the search significantly, depending on the number of subfolders.
+* `Start Search`: Clicking this button will start the search, the results will then be displayed in the lowest two panels, if there are any.
+* `Use catalog`: This will call [[SPICE_CAT|spice_cat]] which will open a new window. This program allows filtering/sorting/selection of the contents in spice_catalog.txt which contains information about all available (not necessarily locally) SPICE FITS files. The selected files will be displayed in SPICE_XFILES after closing this new window.
