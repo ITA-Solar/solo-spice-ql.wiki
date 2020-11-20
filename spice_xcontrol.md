@@ -5,7 +5,7 @@ SPICE_XCONTROL is a GUI to view information about a SPICE FITS file and to acces
 `spice_xcontrol, data [, group_leader=group_leader]`
 
 ## Arguments
-### data
+#### data
 A SPICE_DATA object or a string containing the path to a SPICE FITS file.
 
 ## Keywords
@@ -13,4 +13,5 @@ A SPICE_DATA object or a string containing the path to a SPICE FITS file.
 The widget ID of the parent widget. If provided, the SPICE_XCONTROL will be closed when its parent is closed.
 
 ## Description of the GUI
-### Top row
+### Left column
+This column contains all the buttons.
