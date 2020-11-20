@@ -46,3 +46,11 @@ This row is a text field to display the results. Particularly, this text field w
 This row is a text field to display the results. Here, all files that belong to the selected sequence will be shown. Double-clicking a file has the same effect as selecting a file and clicking `Confirm selection`.
 * `Confirm selection`: If a file has been selected, the program calls [[SPICE_XCONTROL|spice_xcontrol]] with this file as input. This opens a new window, showing an overview of the content of the file and options to open the different quicklook softwares.
 * `Print filename to console`: If a file has been selected, its full path will be printed in the console.
+
+## General
+
+### Search all files
+It is possible to let the program search for all SPICE files that you have on your disk. To do this choose the top directory in which all SPICE files are, either using an environmental variable or selecting the path manually. Then activate `Ignore times` and `Search subdirectories` and deactivate `Use Date-tree-structure in path`. This will search all your subdirectories in the top directory and ignore the time window specified.
+
+### Saving settings
+The last used settings, as well as the recent time windows, are saved in the IDL file _spice_xfiles_searches.sav_, in the folder returned by [APP_USER_DIR](file:///Applications/exelis/idl/help/online_help/IDL/idl.htm#cshid=APP_USER_DIR), which is a subfolder in the hidden IDL folder, most likely something like _~/.idl/mwiesmann/spice_xfiles/_. This file is restored when SPICE_XFILES is called. This file can be deleted without restrictions.
