@@ -1,5 +1,4 @@
 # SPICE_XFILES
-
 SPICE_XFILES is a GUI to search for SPICE files on a local hard disk. When user selects a file [[SPICE_XCONTROL|spice_xcontrol]] is called with this file. [[SPICE_XCONTROL|spice_xcontrol]] is a GUI that gives an overview of the content of the opened FITS file and lets the user access the different quicklook software.
 
 If you wish to search for files without a GUI, use [[SPICE_FIND_FILE|spice_find_file]].
@@ -14,7 +13,6 @@ None.
 None.
 
 ## Description of the GUI
-
 ### Top row
 * `Exit`: Exits the program. This will also close all windows that have been opened by this instance of SPICE_XFILES, i.e. all instances of [[SPICE_XCONTROL|spice_xcontrol]], which in turn will close all windows that were opened by [[SPICE_XCONTROL|spice_xcontrol]].
 * SPICE logo as well as logos of its ancestor.
@@ -48,7 +46,6 @@ This row is a text field to display the results. Here, all files that belong to 
 * `Print filename to console`: If a file has been selected, its full path will be printed in the console.
 
 ## General
-
 ### Search all files
 It is possible to let the program search for all SPICE files that you have on your disk. To do this choose the top directory in which all SPICE files are, either using an environmental variable or selecting the path manually. Then activate `Ignore times` and `Search subdirectories` and deactivate `Use Date-tree-structure in path`. This will search all your subdirectories in the top directory and ignore the time window specified.
 
