@@ -2,7 +2,7 @@
 
 SPICE_XFILES is a GUI to search for SPICE files on a local hard disk. When user selects a file [[SPICE_XCONTROL|spice_xcontrol]] is called with this file. SPICE_XCONTROL is a GUI that gives an overview of the content of the opened FITS file and lets the user access the different quicklook software.
 
-If you wish to search for files without a GUI, use [[SPICE_FIND_FILE|spice_find_file]]
+If you wish to search for files without a GUI, use [[SPICE_FIND_FILE|spice_find_file]].
 
 ## Syntax
 `spice_xfiles`
@@ -38,3 +38,9 @@ This row is for location criteria for the file search. The last line `Search Dir
 * `Search subdirectories`: If activated, the search will be performed recurrently, i.e. all subdirectories of the search directory are searched. This may slow down the search significantly, depending on the number of subfolders.
 * `Start Search`: Clicking this button will start the search, the results will then be displayed in the lowest two panels, if there are any.
 * `Use catalog`: This will call [[SPICE_CAT|spice_cat]] which will open a new window. This program allows filtering/sorting/selection of the contents in spice_catalog.txt which contains information about all available (not necessarily locally) SPICE FITS files. The selected files will be displayed in SPICE_XFILES after closing this new window.
+
+### Fourth row
+This row is a text field to display the results. Particularly, this text field will display all found sequences with some information about them. Selecting one line will display all files that belong to this sequence in the lowest part of the GUI.
+
+### Fifth row
+This row is a text field to display the results. Here, all files that belong to the selected sequence will be shown. 
