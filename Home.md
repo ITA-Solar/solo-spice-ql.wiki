@@ -7,8 +7,7 @@
 
 ## Quicklook Software
 
-All quicklook software can be accessed through the GUI [[SPICE_XFILES|spice_xfiles]]. You can call it using this command:
-
+All quicklook software can be accessed through the GUI [[SPICE_XFILES|spice_xfiles]]. You can call it using this command:   
 `IDL> spice_xfiles`
 
 This will open a window, which lets you search your local hard disk for spice files. Selecting a file will call [[SPICE_XCONTROL|spice_xcontrol]], which in turn opens a new window. In this window you'll get an overview of the content of the selected FITS file, and you can access the different quicklook software, which are:
@@ -16,8 +15,8 @@ This will open a window, which lets you search your local hard disk for spice fi
 * [[SPICE_XDETECTOR|spice_xdetector]]: This tool displays the windows superimposed on the whole SPICE detector.
 * [[SPICE_RASTER_BROWSER|spice_raster_browser]]: This routine is used to browse 3D SPICE data-cubes.
 * [[SPICE_XRASTER|spice_xraster]]: This tool displays all exposures of the selected windows in a row.
-* [[SPICE_XWHISKER|spice_xwhisker]]: FITS file must contain more than one exposure. This too is used to display 2-D spectroscopic data as whisker plots (images), i.e. Intensity[wavelength, y].
-* [[SPICE_XMAP|spice_xmap]]: FITS file must contain more than one exposure. This tool is used to display 2-D (or higher) data.
+* [[SPICE_XWHISKER|spice_xwhisker]]: This tool is used to display 2-D spectroscopic data as whisker plots (images), i.e. Intensity[wavelength, y]. FITS file must contain more than one exposure.
+* [[SPICE_XMAP|spice_xmap]]: This tool is used to display 2-D (or higher) data. FITS file must contain more than one exposure.
 
 
 ## File Management Utilities
@@ -30,7 +29,10 @@ There are several useful tools to manage SPICE files:
 * [[SPICE_GEN_CAT|spice_gen_cat]]: This program creates a file called spice_catalog.txt in the $SPICE_DATA/ directory (but other paths can be specified), with various information on the content of the files found in the directory hierarchy below that path.
 * [[SPICE_FILE2INFO|spice_file2info]]: This routine takes as input a SPICE filename (or list of files) and extracts information from the filename.
 * [[SPICE_REMOVE_OLD_FILES|spice_remove_old_files]]: Remove earlier versions of SPICE fits files.
+
+
 ## For Developers
+
 This repository includes a pre-commit git hook, that updates a specific line of each modified file with the current date and time. The line with this format will be edited:
 ```
 ; $Id: 2020-11-02 13:07 CET $
