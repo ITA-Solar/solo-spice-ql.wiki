@@ -7,8 +7,10 @@
 
 ## Quicklook Software
 
-All quicklook software can be accessed through the GUI [[SPICE_XFILES|spice_xfiles]]. You can call it using this command:  
-`IDL> spice_xfiles`  
+All quicklook software can be accessed through the GUI [[SPICE_XFILES|spice_xfiles]]. You can call it using this command:
+
+`IDL> spice_xfiles`
+
 This will open a window, which lets you search your local hard disk for spice files. Selecting a file will call [[SPICE_XCONTROL|spice_xcontrol]], which in turn opens a new window. In this window you'll get an overview of the content of the selected FITS file, and you can access the different quicklook software, which are:
 
 * [[SPICE_XDETECTOR|spice_xdetector]]: This tool displays the windows superimposed on the whole SPICE detector.
