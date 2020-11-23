@@ -1,16 +1,24 @@
 # SPICE Quicklook and Data Analysis Software
 
-- [Quicklook software](#quicklook-software)
-- File management utilities
+- [Quicklook Software](#quicklook-software)
+- [File Management Utilities](#file-management-utilities)
 - [For Developers](#for-developers)
 
-## Quicklook software
+## Quicklook Software
 
 All quicklook software can be opened through one GUI:
+[[SPICE_XFILES|spice_xfiles]]
+[[SPICE_XCONTROL|spice_xcontrol]]
 
 `IDL> spice_xfiles`
 
 This will open a window, which lets you search your local hard disk for spice files. (see [[here|spice_xfiles]] for details)
+
+## File Management Utilities
+
+[[SPICE_INGEST|spice_ingest]]
+[[SPICE_FIND_FILE|spice_find_file]]
+[[SPICE_CAT|spice_cat]]
 
 
 ## For Developers
