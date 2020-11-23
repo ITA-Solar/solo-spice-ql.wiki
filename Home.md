@@ -15,8 +15,8 @@ This will open a window, which lets you search your local hard disk for spice fi
 * [[SPICE_XDETECTOR|spice_xdetector]]: This tool displays the windows superimposed on the whole SPICE detector.
 * [[SPICE_RASTER_BROWSER|spice_raster_browser]]: This routine is used to browse 3D SPICE data-cubes.
 * [[SPICE_XRASTER|spice_xraster]]: This tool displays all exposures of the selected windows in a row.
-* [[SPICE_XWHISKER|spice_xwhisker]]: Only available if FITS file contains more than one exposure. This too is used to display 2-D spectroscopic data as whisker plots (images), i.e. Intensity[wavelength, y].
-* [[SPICE_XMAP|spice_xmap]]: Only available if FITS file contains more than one exposure. This tool is used to display 2-D (or higher) data.
+* [[SPICE_XWHISKER|spice_xwhisker]]: FITS file must contain more than one exposure. This too is used to display 2-D spectroscopic data as whisker plots (images), i.e. Intensity[wavelength, y].
+* [[SPICE_XMAP|spice_xmap]]: FITS file must contain more than one exposure. This tool is used to display 2-D (or higher) data.
 
 
 ## File Management Utilities
