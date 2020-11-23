@@ -22,12 +22,14 @@ This will open a window, which lets you search your local hard disk for spice fi
 
 ## File Management Utilities
 
-After downloading a file
-[[SPICE_INGEST|spice_ingest]]
-[[SPICE_FIND_FILE|spice_find_file]]
-[[SPICE_CAT|spice_cat]]
-
-
+There are several useful tools to manage SPICE files:
+* [[SPICE_INGEST|spice_ingest]]: This tool will move your downloaded SPICE FITS files to the appropriate location in your $SPICE_DATA path.
+* [[SPICE_INGEST_REORDER|spice_ingest_reorder]]: This routine can be used to reorder your SPICE files.
+* [[SPICE_FIND_FILE|spice_find_file]]: This program is also used by [[SPICE_XFILES|spice_xfiles]]. It is a very flexible tool to search for files on your local hard drive.
+* [[SPICE_CAT|spice_cat]]: This program allows filtering/sorting/selection of the contents in spice_catalog.txt which contains information about all available (not necessarily locally) SPICE FITS files.
+* [[SPICE_GEN_CAT|spice_gen_cat]]: This program creates a file called spice_catalog.txt in the $SPICE_DATA/ directory (but other paths can be specified), with various information on the content of the files found in the directory hierarchy below that path.
+* [[SPICE_FILE2INFO|spice_file2info]]: This routine takes as input a SPICE filename (or list of files) and extracts information from the filename.
+* [[SPICE_REMOVE_OLD_FILES|spice_remove_old_files]]: Remove earlier versions of SPICE fits files.
 ## For Developers
 This repository includes a pre-commit git hook, that updates a specific line of each modified file with the current date and time. The line with this format will be edited:
 ```
