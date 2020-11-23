@@ -1,5 +1,5 @@
 # SPICE_XDETECTOR
-SPICE_XDETECTOR is a GUI to display the selected windows superimposed on the SPICE detector.
+SPICE_XDETECTOR is a GUI to display the selected windows superimposed on the SPICE detectors.
 
 ## Syntax
 `spice_xdetector, data, lindx [, group_leader=group_leader] [, ncolors=ncolors]`
