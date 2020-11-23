@@ -4,6 +4,7 @@
 - [File Management Utilities](#file-management-utilities)
 - [For Developers](#for-developers)
 
+
 ## Quicklook Software
 
 All quicklook software can be accessed through the GUI [[SPICE_XFILES|spice_xfiles]]. You can call it using this command:
@@ -21,6 +22,7 @@ This will open a window, which lets you search your local hard disk for spice fi
 
 ## File Management Utilities
 
+After downloading a file
 [[SPICE_INGEST|spice_ingest]]
 [[SPICE_FIND_FILE|spice_find_file]]
 [[SPICE_CAT|spice_cat]]
