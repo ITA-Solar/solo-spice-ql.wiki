@@ -1,6 +1,7 @@
 # SPICE Quicklook and Data Analysis Software
 
 - [Quicklook Software](#quicklook-software)
+- [Data Analysis Software](#data-analysis-software)
 - [SPICE Data Object](#spice-data-object)
 - [File Management Utilities](#file-management-utilities)
 - [For Developers](#for-developers)
@@ -19,6 +20,13 @@ This will open a window, which lets you search your local hard disk for spice fi
 * [[SPICE_XRASTER|spice_xraster]]: This tool displays all exposures of the selected windows in a row.
 * [[SPICE_XWHISKER|spice_xwhisker]]: This tool is used to display 2-D spectroscopic data as whisker plots (images), i.e. Intensity[wavelength, y]. FITS file must contain more than one exposure.
 * [[SPICE_XMAP|spice_xmap]]: This tool is used to display 2-D (or higher) data. FITS file must contain more than one exposure.
+
+
+## Data Analysis Software
+
+Coming soon:
+* SPICE wrapper for xcfit
+* “Masking” - averaging spectra over spatial regions (à la eis_mask_spectrum/pixel_mask_gui)
 
 
 ## SPICE Data Object
