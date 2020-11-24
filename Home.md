@@ -1,6 +1,7 @@
 # SPICE Quicklook and Data Analysis Software
 
 - [Quicklook Software](#quicklook-software)
+- [SPICE Data Object](#spice-data-object)
 - [File Management Utilities](#file-management-utilities)
 - [For Developers](#for-developers)
 
