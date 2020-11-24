@@ -2,6 +2,7 @@
 
 - [Quicklook Software](#quicklook-software)
 - [Data Analysis Software](#data-analysis-software)
+- [General Utilities](#general-utilities)
 - [SPICE Data Object](#spice-data-object)
 - [File Management Utilities](#file-management-utilities)
 - [For Developers](#for-developers)
@@ -27,6 +28,11 @@ This will open a window, which lets you search your local hard disk for spice fi
 Coming soon:
 * SPICE wrapper for xcfit
 * “Masking” - averaging spectra over spatial regions (à la eis_mask_spectrum/pixel_mask_gui)
+
+
+## General Utilities
+
+* [[SPICE_GETWINDATA|spice_getwindata]]: This routine returns the SPICE data structure for one spectral window. The format is chosen to copy the Hinode/EIS routine EIS_GETWINDATA.
 
 
 ## SPICE Data Object
