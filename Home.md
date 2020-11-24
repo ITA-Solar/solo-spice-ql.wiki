@@ -28,7 +28,7 @@ This will open a window, which lets you search your local hard disk for spice fi
 ## Data Analysis Software
 
 Coming soon:
-* SPICE wrapper for xcfit
+* SPICE wrapper for xcfit (Interactive line fitting)
 * “Masking” - averaging spectra over spatial regions (à la eis_mask_spectrum/pixel_mask_gui)
 
 
