@@ -7,7 +7,6 @@
 - [File Management Utilities](#file-management-utilities)
 - [Currently Planned Software](#currently-planned-software)
 - [Level-3 Data Products](#level-3-data-products)
-- [To Do](#to-do)
 - [For Developers](#for-developers)
 
 
@@ -160,15 +159,6 @@ Level-2 data for SPICE will be fully-calibrated data-sets, with instrumental eff
 Level 3 data products will be produced in the standard data pipeline, and the set of products will be determined by the SPICE consortium. It will be possible for users to run the pipeline, starting at level 1, with modified parameters, flatfields, etc. when desired.
 The output format for Level 3 data will be fits files, with individual data products stored in separate extensions that may be read using standard fits software. Direct products from line fits (intensity/velocity/widths) will be viewable and modifiable using XCFIT.
 Specialised routines for displaying secondary derived products such as temperature maps, etc., are not planned at this point.
-
-
-## To Do
-
-- make it possible to view movies using ximovie (e.g. in xwhisker, xdetector and/or directly in object)
-- implement calibration in object and/or getwindata
-- get some numbers for gain, yield and dark current for error calculation in getwindata
-- check position keywords for axis, when those are displayed in pixels (PXBEGx, PXENDx)
-- check for windows with binned data, including Intensity windows
 
 
 ## For Developers
