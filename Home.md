@@ -5,6 +5,9 @@
 - [General Utilities](#general-utilities)
 - [SPICE Data Object](#spice-data-object)
 - [File Management Utilities](#file-management-utilities)
+- [Currently Planned Software](#currently-planned-software)
+- [Level-3 Data Products](#level-3-data-products)
+- [To Do](#to-do)
 - [For Developers](#for-developers)
 
 
@@ -61,6 +64,111 @@ There are several useful tools to manage SPICE files:
 * [[SPICE_GEN_CAT|spice_gen_cat]]: This program creates a file called spice_catalog.txt in the $SPICE_DATA/ directory (but other paths can be specified), with various information on the content of the files found in the directory hierarchy below that path.
 * [[SPICE_FILE2INFO|spice_file2info]]: This routine takes as input a SPICE filename (or list of files) and extracts information from the filename.
 * [[SPICE_REMOVE_OLD_FILES|spice_remove_old_files]]: Remove earlier versions of SPICE fits files.
+
+
+## Currently Planned Software
+
+The plan is to provide approximately the same functionality for SPICE data as what is already available for IRIS/EIS data. Much of this is achieved by ensuring that SPICE data are stored and handled in IDL in a similar way to data from IRIS/EIS. Nevertheless, significant changes to the existing software may be necessary to account for differences in instrument data.  
+Below is a top-level listing of functionalities, in a rough and preliminary prioritised order, with reference to corresponding heritage routines in parentheses (where appropriate). Note that not all software will necessarily be available for the first remote sensing window, hence the prioritisation is important.  
+In general, all functionalities in the heritage routines will be preserved as far as technically possible.
+
+* SPICE object (iris_data)
+    * [[SPICE_DATA|spice_data]]
+    * Implemented, continuous improvement
+    ```
+    obj = obj_new('spice_data', spice_file)
+    obj->help
+    ```
+* Routine to read SPICE FITS file into an object (iris_obj)
+    * [[SPICE_OBJECT|spice_object]]
+    * Done
+    ```
+    obj = spice_object(spice_file)
+    obj->help
+    ```
+* A 3D data-cube viewer (iris_raster_browser)
+    * [[SPICE_RASTER_BROWSER|spice_raster_browser]]
+    * Initial working version
+    * Dumbbells are shown
+    ```
+    spice_raster_browser, spice_file/spice_object [, quiet=quiet, yoffsets=yoffsets, $
+        chunk_size=chunk_size, retina=retina, no_goes=no_goes]
+    ```
+* Whisker plot viewer (iris_xwhisker)
+    * [[SPICE_XWHISKER|spice_xwhisker]]
+    * Initial working version
+    * Animation with ximovie doesn’t work yet, might be a bigger change
+    ```
+    spice_xwhisker, spice_object, line [, group_leader=group_leader, ncolors = ncolors]
+    ```
+* Detector data extraction (iris_getwindata)
+    * [[SPICE_GETWINDATA|spice_getwindata]]
+    * Initial working version
+    * Keywords _keep_sat_, _calib_ and _perang_ are ignored for now
+    ```
+    data = spice_getwindata, spice_file/spice_object, window_index [, keep_sat=keep_sat, $
+        clean=clean, wrange=wrange, ixrange=ixrange, normalize=normalize, $
+        calib=calib, perang=perang, verbose=verbose, quiet=quiet]
+    ```
+* Detector viewer (iris_xdetector)
+    * [[SPICE_XDETECTOR|spice_xdetector]]
+    * Initial working version
+    * binned images including intensity (1D) images expanded correctly
+    * Dumbbells shown correctly
+    * Animation with ximovie doesn’t work yet, might be a bigger change
+    ```
+    spice_xdetector, spice_object, window_indices [, group_leader=group_leader, ncolors = ncolors]
+    ```
+* Spectroheliogram viewer (iris_xraster)
+    * [[SPICE_XRASTER|spice_xraster]]
+    * Initial working version
+    * Animation with ximovie doesn’t work yet, might be a bigger change
+    ```
+    spice_xraster, spice_object, window_indices [, group_leader=group_leader, ncolors = ncolors]
+    ```
+* Intensity map viewer (iris_xmap)
+    * [[SPICE_XMAP|spice_xmap]]
+    * Initial working version
+    ```
+    spice_xmap, spice_object [, linelist = window_index, group_leader=group_leader, ncolors = ncolors, filename = filename]
+    ```
+* Interactive line fitting (xcfit)
+* “Masking” - averaging spectra over spatial regions (eis_mask_spectrum/pixel_mask_gui)
+* S/W assisting in organization of SPICE files on user’s computer (iris_ingest, iris_find_file)
+    * Implemented
+    * [[SPICE_INGEST|spice_ingest]]
+    * [[SPICE_FIND_FILE|spice_find_file]]
+    ```
+    spice_ingest, Filename [, force=force, index=index, help=help]
+    Result = spice_find_file(Time [, LEVEL=LEVEL, TOP_DIR=TOP_DIR, COUNT=COUNT, /SEQUENCE, /ALL, /QUIET ] )
+    ```
+* GUI for selection of files and quicklook tools (iris_xfiles, iris_xcontrol)
+    * [[SPICE_XFILES|spice_xfiles]]
+    * [[SPICE_XCONTROL|spice_xcontrol]]
+    * Implemented
+    * spice_xcontrol will be called by spice_xfiles when user selects a file
+    ```
+    spice_xfiles
+    ```
+* Display EUI/PHI images similar to IRIS SJI images (iris_raster_browser)
+* Display STIX data similar to GOES data (iris_raster_browser)
+
+
+## Level-3 Data Products
+
+Level-2 data for SPICE will be fully-calibrated data-sets, with instrumental effects removed. Level-3 data products will be physical quantities derived from integrated emission line intensities. For example, temperature, density and FIP bias maps. The first step in generating such maps will be automatic Gaussian fitting of the observed emission lines. This will be done with the CFIT software in Solarsoft.
+Level 3 data products will be produced in the standard data pipeline, and the set of products will be determined by the SPICE consortium. It will be possible for users to run the pipeline, starting at level 1, with modified parameters, flatfields, etc. when desired.
+The output format for Level 3 data will be fits files, with individual data products stored in separate extensions that may be read using standard fits software. Direct products from line fits (intensity/velocity/widths) will be viewable and modifiable using XCFIT.
+Specialised routines for displaying secondary derived products such as temperature maps, etc., are not planned at this point.
+
+
+## To Do
+
+- make it possible to view movies using ximovie (e.g. in xwhisker, xdetector and/or directly in object)
+- implement calibration in object and/or getwindata
+- get some numbers for gain, yield and dark current for error calculation in getwindata
+- check position keywords for axis, when those are displayed in pixels (PXBEGx, PXENDx)
+- check for windows with binned data, including Intensity windows
 
 
 ## For Developers
