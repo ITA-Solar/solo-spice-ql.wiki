@@ -6,7 +6,7 @@
 - [SPICE Data Object](#spice-data-object)
 - [File Management Utilities](#file-management-utilities)
 - [Currently Planned Software](#currently-planned-software)
-- [Level-3 Data Products](#level-3-data-products)
+- [Level 3 Data Products](#level-3-data-products)
 - [For Developers](#for-developers)
 
 
@@ -153,9 +153,9 @@ In general, all functionalities in the heritage routines will be preserved as fa
 * Display STIX data similar to GOES data (iris_raster_browser)
 
 
-## Level-3 Data Products
+## Level 3 Data Products
 
-Level-2 data for SPICE will be fully-calibrated data-sets, with instrumental effects removed. Level-3 data products will be physical quantities derived from integrated emission line intensities. For example, temperature, density and FIP bias maps. The first step in generating such maps will be automatic Gaussian fitting of the observed emission lines. This will be done with the CFIT software in Solarsoft.
+Level 2 data for SPICE will be fully-calibrated data-sets, with instrumental effects removed. Level 3 data products will be physical quantities derived from integrated emission line intensities. For example, temperature, density and FIP bias maps. The first step in generating such maps will be automatic Gaussian fitting of the observed emission lines. This will be done with the CFIT software in Solarsoft.
 Level 3 data products will be produced in the standard data pipeline, and the set of products will be determined by the SPICE consortium. It will be possible for users to run the pipeline, starting at level 1, with modified parameters, flatfields, etc. when desired.
 The output format for Level 3 data will be fits files, with individual data products stored in separate extensions that may be read using standard fits software. Direct products from line fits (intensity/velocity/widths) will be viewable and modifiable using XCFIT.
 Specialised routines for displaying secondary derived products such as temperature maps, etc., are not planned at this point.
