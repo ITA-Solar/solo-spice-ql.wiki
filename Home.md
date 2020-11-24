@@ -20,6 +20,22 @@ This will open a window, which lets you search your local hard disk for spice fi
 * [[SPICE_XMAP|spice_xmap]]: This tool is used to display 2-D (or higher) data. FITS file must contain more than one exposure.
 
 
+## SPICE Data Object
+
+We defined a SPICE data object, called [[SPICE_DATA|spice_data]], which can be initiated with a SPICE FITS file. This object contains many methods to handle the data and the header contained in the given FITS file. It can be created using this command:
+```
+IDL> obj = obj_new('spice_data', spice_file)
+IDL> obj->help
+```
+The second line will print out all available methods of the object.
+
+Alternatively, the object can be created using the function [[SPICE_OBJECT|spice_object]]:
+```
+IDL> obj = spice_object(spice_file)
+IDL> obj->help
+```
+
+
 ## File Management Utilities
 
 There are several useful tools to manage SPICE files:
