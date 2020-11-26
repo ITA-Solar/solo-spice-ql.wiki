@@ -106,7 +106,7 @@ In general, all functionalities in the heritage routines will be preserved as fa
     * Initial working version
     * Animation with ximovie doesn’t work yet, might be a bigger change
     ```
-    spice_xwhisker, spice_object, line [, group_leader=group_leader, ncolors = ncolors]
+    spice_xwhisker, spice_file/spice_object, line [, group_leader=group_leader, ncolors = ncolors]
     ```
 * Detector data extraction (iris_getwindata)
     * [[SPICE_GETWINDATA|spice_getwindata]]
@@ -124,20 +124,23 @@ In general, all functionalities in the heritage routines will be preserved as fa
     * Dumbbells shown correctly
     * Animation with ximovie doesn’t work yet, might be a bigger change
     ```
-    spice_xdetector, spice_object, window_indices [, group_leader=group_leader, ncolors = ncolors]
+    spice_xdetector, spice_file/spice_object, window_indices [, group_leader=group_leader, $
+        ncolors = ncolors]
     ```
 * Spectroheliogram viewer (iris_xraster)
     * [[SPICE_XRASTER|spice_xraster]]
     * Initial working version
     * Animation with ximovie doesn’t work yet, might be a bigger change
     ```
-    spice_xraster, spice_object, window_indices [, group_leader=group_leader, ncolors = ncolors]
+    spice_xraster, spice_file/spice_object, window_indices [, group_leader=group_leader, $
+        ncolors = ncolors]
     ```
 * Intensity map viewer (iris_xmap)
     * [[SPICE_XMAP|spice_xmap]]
     * Initial working version
     ```
-    spice_xmap, spice_object [, linelist = window_index, group_leader=group_leader, ncolors = ncolors, filename = filename]
+    spice_xmap, spice_file/spice_object [, linelist = window_index, group_leader=group_leader, $
+        ncolors = ncolors]
     ```
 * Interactive line fitting (xcfit)
 * “Masking” - averaging spectra over spatial regions (eis_mask_spectrum/pixel_mask_gui)
