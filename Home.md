@@ -1,6 +1,6 @@
 # SPICE Quicklook and Data Analysis Software
 
-If you find any bugs, please report them to the PRITS group at the Institute of Theoretical Astrophysics:  
+If you find any bugs, please report them to the PRITS group at the Institute of Theoretical Astrophysics at the University of Oslo:  
 martin.wiesmann@astro.uio.no  
 s.v.h.haugan@astro.uio.no  
 terje.fredvik@astro.uio.no
