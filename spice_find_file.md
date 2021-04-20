@@ -6,7 +6,7 @@ If time lies between two files of the same sequence, the older one is returned. 
 The routine only checks the specified day and the previous day for the existence of files.
 
 ## Syntax
-`Result = SPICE_FIND_FILE(time_start [, time_end=time_end] [, level=level] [, top_dir=top_dir] [, path_index=path_index] [, count_file=count_file] [, count_seq=count_seq] [, /sequence] [, /all] [, /NO_LEVEL] [, /NO_TREE_STRUCT] [, /SEARCH_SUBDIR] [, /QUIET ] )`
+`Result = SPICE_FIND_FILE(time_start [, time_end=time_end] [, level=level] [, top_dir=top_dir] [, path_index=path_index] [, count_file=count_file] [, count_seq=count_seq] [, /sequence] [, /all] [, /no_level] [, /no_tree_struct] [, /search_subdir] [, /ignore_time ] )`
 
 ## Return Value
 A string or string array containing the full path to a SPICE file or files. If there are no matches, then an empty string is returned. If the keyword SEQUENCE is set, then a LIST is returned in which each element is a string or string array with paths to SPICE FITS files that belong to the same sequence.
@@ -34,3 +34,9 @@ If set, then all files of the sequence that the found files belong to will be re
 If set, then all filenames for the specified day will be returned. Ignored if 'time_end' is provided or if 'no_tree_struct' or 'sequence' is set.
 ### no_level
 If set, then the level part of the default path is omitted (e.g. $SPICE_DATA/2020/06/21/ instead of $SPICE_DATA/level2/2020/06/21/).
+### no_tree_struct
+If set, then the tree structure won't be appended to 'top_dir' (e.g. TOP_DIR/level2/ instead of TOP_DIR/level2/2020/06/21/).
+### search_subdir
+If set then the program looks for spice files recurrently, i.e. in all subdirectories.
+### ignore_time
+If set, 'time_start' and 'time_end' are ignored, and all files will be returned. Ignored if 'no_tree_struct' is not set. This keyword makes it possible to return all files that are stored locally.
