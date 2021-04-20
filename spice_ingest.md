@@ -20,7 +20,7 @@ If set and 'filename' is a directory, then the program looks for spice files rec
 ### help
 If set, then a help message is printed.
 ### destination
-Set this keyword to a named variable that receives a string array of same length than 'filename' or, in case 'filename' is a directory, of length of the files found in that directory. Contains the paths of each file after the move. This path is identical to its origin if the file hasn't been moved.
+Set this keyword to a named variable that receives a string array of same length than 'filename' or, in case 'filename' is a directory, of length of the number of files found in that directory. Contains the paths of each file after the move. This path is identical to its origin if the file hasn't been moved.
 ### file_moved
 Set this keyword to a named variable that receives an integer array of same length than 'destination'. Indicates which files have been moved (1=moved, 0=not moved).
 ### files_found
