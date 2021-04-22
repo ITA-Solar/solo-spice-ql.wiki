@@ -11,13 +11,13 @@ Similarly, for the spectrum display windows, the mouse buttons are used as:
 * MIDDLE Choose a new spectrum pixel for image display.
 * RIGHT  Zoom out from spectrum (factor 2).
 
-If you are using the *Mac trackpad*, then you can still use spice_raster_browser. Go to X11->Preferences...->Input and select the 'Emulate three button mouse' option. The GUI now accepts the following inputs:
+If you are using the **Mac trackpad**, then you can still use spice_raster_browser. Go to X11->Preferences...->Input and select the 'Emulate three button mouse' option. The GUI now accepts the following inputs:
 
 * CLICK  Zoom in to image (factor 2).
 * OPTION+CLICK  Select a new spatial pixel
 * COMMAND+CLICK Zoom out from image.
 
-If you are using the *Mac trackpad* on a *VNC screen*, we recommend using BetterTouchTool with e.g. "TipTap Left" set to trigger a middle click, which selects a new spatial pixel.
+If you are using the **Mac trackpad** on a **VNC screen**, we recommend using BetterTouchTool with e.g. "TipTap Left" set to trigger a middle click, which selects a new spatial pixel.
 
 
 ## Syntax
