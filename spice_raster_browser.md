@@ -17,6 +17,8 @@ If you are using the *Mac trackpad*, then you can still use spice_raster_browser
 * OPTION+CLICK  Select a new spatial pixel
 * COMMAND+CLICK Zoom out from image.
 
+If you are using the *Mac trackpad* on a *VNC screen*, we recommend using BetterTouchTool with e.g. "TipTap Left" set to trigger a middle click, which selects a new spatial pixel.
+
 
 ## Syntax
 `spice_raster_browser, data [, chunk_size=chunk_size] [, no_goes=no_goes] [, retina=retina] [, quiet=quiet]`
