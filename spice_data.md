@@ -16,7 +16,7 @@ IDL> obj->help
 ## Methods
 
 * [[SPICE_DATA::help|spice_data_help]]
-* [[SPICE_DATA::get_window_data|spice_data_help]]
+* [[SPICE_DATA::get_window_data|spice_data_get_window_data]]
 * [[SPICE_DATA::get_one_image|spice_data_help]]
 * [[SPICE_DATA::descale_array|spice_data_help]]
 * [[SPICE_DATA::get_window_index|spice_data_help]]
