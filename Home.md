@@ -23,6 +23,11 @@ Include SPICE in the `SSW_INSTR` environment variable in your shell startup conf
 ```
 setenv SSW_INSTR "gen so spice"
 ```
+Update SolarSoft to include the SPICE tools:
+```
+ssw_upgrade, /spice, /so, /spawn
+```
+
 Define the `SPICE_DATA` environment variable:
 ```
 setenv SPICE_DATA "~/spice_data"
