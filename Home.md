@@ -19,13 +19,13 @@ terje.fredvik@astro.uio.no
 - [For Developers](#for-developers)
 
 ## Setup
-Include SPICE in the `SSW_INSTR` environment variable in your shell startup configuration file:
+Include SPICE (and IRIS) in the `SSW_INSTR` environment variable in your shell startup configuration file:
 ```
-setenv SSW_INSTR "gen so spice"
+setenv SSW_INSTR "gen so spice iris"
 ```
 Update SolarSoft to include the SPICE tools:
 ```
-ssw_upgrade, /spice, /so, /spawn
+ssw_upgrade, /so, /spice, iris, /spawn
 ```
 
 Define the `SPICE_DATA` environment variable:
