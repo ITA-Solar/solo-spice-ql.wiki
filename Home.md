@@ -20,7 +20,7 @@ terje.fredvik@astro.uio.no
 - [For Developers](#for-developers)
 
 ## Setup
-Include SPICE in the `SSW_INSTR` environment variable in your shell startup configuration file and define the `SPICE_DATA` environment variable:
+In your shell startup configuration file or in IDL_STARTUP, include SPICE in the `SSW_INSTR` environment variable and define the `SPICE_DATA` environment variable:
 ```
 setenv SSW_INSTR "gen so spice"
 setenv SPICE_DATA "~/spice_data"
