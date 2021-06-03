@@ -1,6 +1,6 @@
 # SPICE IDL Quicklook and Data Analysis Software
 
-If you find any bugs, please report the issue at `https://github.com/ITA-Solar/solo-spice-ql/issues` or send an e-mail to the 
+If you find any bugs, please [report the issue](https://github.com/ITA-Solar/solo-spice-ql/issues) or send an e-mail to the 
 PRITS group at the Institute of Theoretical Astrophysics at the University of Oslo:  
 martin.wiesmann@astro.uio.no  
 s.v.h.haugan@astro.uio.no  
