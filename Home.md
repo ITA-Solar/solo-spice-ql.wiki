@@ -33,6 +33,7 @@ Define the `SPICE_DATA` environment variable:
 setenv SPICE_DATA "~/spice_data"
 ```
 
+
 ## Quicklook Software
 
 All quicklook software can be accessed through the GUI [[SPICE_XFILES|spice_xfiles]]. You can call it using this command:
