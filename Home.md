@@ -1,4 +1,4 @@
-# SPICE Quicklook and Data Analysis Software
+# SPICE IDL Quicklook and Data Analysis Software
 
 If you find any bugs, please report them to the PRITS group at the Institute of Theoretical Astrophysics at the University of Oslo:  
 martin.wiesmann@astro.uio.no  
@@ -8,6 +8,7 @@ terje.fredvik@astro.uio.no
 
 ## Table of Content
 
+- [Setup](#setup)
 - [Quicklook Software](#quicklook-software)
 - [Data Analysis Software](#data-analysis-software)
 - [General Utilities](#general-utilities)
@@ -17,6 +18,15 @@ terje.fredvik@astro.uio.no
 - [Level 3 Data Products](#level-3-data-products)
 - [For Developers](#for-developers)
 
+## Setup
+Include SPICE in the `SSW_INSTR` environment variable in your shell startup configuration file:
+```
+setenv SSW_INSTR "gen so spice"
+```
+Define the `SPICE_DATA` environment variable:
+```
+setenv SPICE_DATA "~/spice_data"
+```
 
 ## Quicklook Software
 
