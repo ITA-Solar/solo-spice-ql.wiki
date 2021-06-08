@@ -62,3 +62,27 @@ If set, then the intensity is divided by the exposure time.
 Ignored for now. If set, then intensities (and errors) will be returned in calibrated units of erg/cm2/s/sr/pixel.
 ### perang
 If set, the intensities are returned in units of erg/cm2/s/sr/Angstrom. To be used in conjunction with /CALIB; ignored otherwise.
+
+## Examples
+Get window containing Si IV 1393 line:
+```
+IDL> wd = spice_getwindata(file,1393)
+```
+
+## Programming Notes
+* The level-2 IRIS files return intensities in "corrected DN" units, compared to EIS for which the intensities are in erg/cm2/s/sr/angstrom. By default spice_getwindata does not apply the radiometric calibration, and so it returns the intensity array in corrected DN units. For calibrated units, see the keywords /CALIB and /PERANG.
+* The WAVE_CORR tags are not used by IRIS, but are retained to ensure compatibility with the EIS IDL routines.
+* The WINDATA.HDR structure is just a copy of the SPICE header structure, but a few extra tags have been added to ensure compatibility with the EIS routines. Perhaps the most significant is SLIT_IND, which takes a value of 5 (the EIS slits had values between 0 and 3, and IRIS had 4).
+* The SOLAR_X and SOLAR_Y tags lose their meaning when the roll angle is not 0 degrees. In this case Y is interpreted as arcsec along the slit, with zero at the bottom of the slit. X is interpreted as arcsec perpendicular to the slit, with the initial position set to zero. Might change that behaviour.
+* The tag SIT_N_STARE has been added to flag sit-and-stare data (0-no, 1-yes). This tag was not present for EIS.
+* The tag 'data_quality' is just set to zeros.
+
+## TO DO:
+;     - get numbers for gain, yield and dark current noise
+;       The gain is the number of electrons released in the detector that
+;       yield 1 DN.
+;       Note that dark_unc is specified in DN.
+;       The quantum yield is the number of electrons released by a single
+;       incident photon on the detector.
+;     - calibration procedure to be run when /calib has been set
+;     - hot to handle axes for rolled cases?
