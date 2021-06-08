@@ -2,7 +2,7 @@
 Returns the SPICE data structure for one spectral window. The format is chosen to copy the Hinode/EIS routine EIS_GETWINDATA.
 
 ## Syntax
-`Result = SPICE_GETWINDATA(data [, time_end=time_end] [, level=level] [, top_dir=top_dir] [, path_index=path_index] [, count_file=count_file] [, count_seq=count_seq] [, /sequence] [, /all] [, /no_level] [, /no_tree_struct] [, /search_subdir] [, /ignore_time ] )`
+`Result = SPICE_GETWINDATA(data [, input_iwin=input_iwin] [, wrange=wrange] [, ixrange=ixrange] [,/keep_sat] [, /clean] [, /verbose] [, /quiet] [, /normalize] [, /calib] [, /perang])`
 
 ## Return Value
 Structure with data and header information. The structure is designed to mimic the structure created by the Hinode/EIS routine EIS_GETWINDATA. An example of the tags for one data-set is given below. Please see the 'Programming notes' section for notable differences with the EIS version.
