@@ -78,11 +78,6 @@ IDL> wd = spice_getwindata(file,1393)
 * The tag 'data_quality' is just set to zeros.
 
 ## TO DO:
-;     - get numbers for gain, yield and dark current noise
-;       The gain is the number of electrons released in the detector that
-;       yield 1 DN.
-;       Note that dark_unc is specified in DN.
-;       The quantum yield is the number of electrons released by a single
-;       incident photon on the detector.
-;     - calibration procedure to be run when /calib has been set
-;     - hot to handle axes for rolled cases?
+* get numbers for gain, yield and dark current noise. The gain is the number of electrons released in the detector that yield 1 DN. Note that dark_unc is specified in DN. The quantum yield is the number of electrons released by a single incident photon on the detector.
+* calibration procedure to be run when /calib has been set
+* hot to handle axes for rolled cases?
