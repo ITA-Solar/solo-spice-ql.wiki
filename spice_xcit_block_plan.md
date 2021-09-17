@@ -1,5 +1,7 @@
 # SPICE_XCFIT_BLOCK Plan
 
+**All the latest code for these examples and tests are in the branch 'mwiesman/xcfit'.**
+
 SPICE_XCFIT_BLOCK can be called via the SPICE_DATA method xcfit_block
 ```
 spice_level2_file = getenv('SPICE_DATA') + '/level2/2021/03/22/solo_L2_spice-n-ras_20210322T112721_V05_50331869-001.fits'
