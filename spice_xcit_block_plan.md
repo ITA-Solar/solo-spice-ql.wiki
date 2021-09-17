@@ -77,22 +77,27 @@ When user exits the xcfit_block widget (with or without saving ana file), the pr
 
 [Discussion](https://github.com/ITA-Solar/solo-spice-ql/issues/29)
 
-- As of now, the SPICE_DATA method returns an ana-like object:
+- As of now, the SPICE_DATA method returns an ana structure:
 ```
-  ana = {history: '', $
-    lambda:lambda, $
-    data:data, $
-    weights:weights, $
-    fit:fit, $
-    result:result, $
-    residual:residual, $
-    include:include, $
-    const:const, $
-    filename:'', $
-    datasource:'', $
-    definition:'', $
-    missing:miss, $
-    label:''}
+** Structure CFIT_ANALYSIS, 18 tags, length=128, data length=124:
+   FILENAME        STRING    ''
+   DATASOURCE      STRING    ''
+   DEFINITION      STRING    ''
+   LABEL           STRING    ''
+   HISTORY_H       LONG                 1
+   LAMBDA_H        LONG                 2
+   DATA_H          LONG                 3
+   WEIGHTS_H       LONG                 4
+   FIT_H           LONG                 5
+   MISSING         DOUBLE                 NaN
+   RESULT_H        LONG                 6
+   RESIDUAL_H      LONG                 7
+   INCLUDE_H       LONG                 8
+   CONST_H         LONG                 9
+   ORIGIN_H        LONG                10
+   SCALE_H         LONG                11
+   PHYS_SCALE_H    LONG                12
+   DIMNAMES_H      LONG                13
 ```
 - Eventually, we want to be able to save ana as a FITS file, correct?
 - Should that be done automatically, i.e. a TBD SPICE_DATA method 'save_level3, ana=ana' (or so) will be called, or not?
