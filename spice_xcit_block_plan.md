@@ -1,0 +1,34 @@
+# SPICE_XCFIT_BLOCK Plan
+
+SPICE_XCFIT_BLOCK can be called via the SPICE_DATA method xcfit_block
+```
+IDL> obj = obj_new('spice_data', spice_file)
+IDL> ana = obj->xcfit_block(window_index)
+```
+
+or soon via a button in the widget 'SPICE_XCONTROL'
+
+## Input used so far
+
+- Lambda: 
+```
+lambda = self->get_wcs_coord(window_index, /lambda)
+lambda = transpose(lambda, [2, 0, 1, 3])
+```
+this SPICE_DATA method uses 'wcs_get_coord' and 'fitshead2wcs' from solarsoft.
+
+- Data:
+```
+data = self->get_window_data(window_index, /load)
+data = transpose(data, [2, 0, 1, 3])
+```
+
+- Missing:
+```
+miss = self->get_missing_value()
+```
+
+- Weights:
+```
+weights = make_array(size_data[3], size_data[1], size_data[2], size_data[4], value=1.0)
+```
