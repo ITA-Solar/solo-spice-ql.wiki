@@ -7,6 +7,7 @@ IDL> ana = obj->xcfit_block(window_index)
 ```
 
 or soon via a button in the widget 'SPICE_XCONTROL'
+see here for [method code](https://github.com/ITA-Solar/solo-spice-ql/blob/3bdcc77fbece10e5603c2582529c9b3449b5df6d/objects/spice_data__define.pro#L122)
 
 ## Input used so far
 
