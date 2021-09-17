@@ -97,3 +97,64 @@ I could **change spice_xcfit_block, so that the filename is somehow returned** a
 ## FITS file
 
 How should the FITS file with the ana data look like?
+
+### Main header keywords
+- SPICE FITS filename
+- More info about/from the original SPICE FITS file?
+- Datasource
+- Definition
+- Label
+- Missing
+- History
+
+### Extension 1 = Data
+with keywords from original FITS file:
+- WCS keywords
+- BUNIT, BTYPE
+- more?
+
+### Extension 2 = Lambda
+keywords:
+- BUNIT, BTYPE
+- more?
+
+### Extension 3 = Weights
+keywords:
+- BUNIT, BTYPE
+- more?
+
+### Extension 4 = Result
+keywords:
+- BUNIT, BTYPE
+- more?
+
+### Extension 5 = Residual
+keywords:
+- BUNIT, BTYPE
+- more?
+
+### Extension 6 = Include
+keywords:
+- BUNIT, BTYPE
+- more?
+
+### Extension 7 = Const
+keywords:
+- BUNIT, BTYPE
+- more?
+
+### FIT
+how to include FIT values into FITS file?
+
+### Origin
+?
+
+### Scale
+?
+
+### Phys_scale
+?
+
+### Dimnames
+?
+
