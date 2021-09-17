@@ -27,6 +27,7 @@ data = transpose(data, [2, 0, 1, 3])
 ```
 miss = self->get_missing_value()
 ```
+this is taken from the keyword 'BLANK' or else NAN (I think NAN causes problems in cfit).
 
 - Weights:
 ```
