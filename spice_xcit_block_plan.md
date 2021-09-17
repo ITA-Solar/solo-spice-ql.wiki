@@ -43,6 +43,7 @@ The FIT parameter is so far not provided, and thus xcfit_block adds the default 
 - Where should these fit curves come from?
 - These would need to be specific to the wavelength range of the input window, right?
 
+[Discussion](https://github.com/ITA-Solar/solo-spice-ql/issues/28)
 
 ## When exiting xcfit_block
 
@@ -72,6 +73,8 @@ I could **change spice_xcfit_block, so that the filename is somehow returned** a
 
 ### What do I do with these data?
 
+[Discussion](https://github.com/ITA-Solar/solo-spice-ql/issues/29)
+
 - As of now, the SPICE_DATA method returns an ana-like object:
 ```
   ana = {history: '', $
@@ -97,6 +100,8 @@ I could **change spice_xcfit_block, so that the filename is somehow returned** a
 ## FITS file
 
 How should the FITS file with the ana data look like?
+
+[Discussion](https://github.com/ITA-Solar/solo-spice-ql/issues/30)
 
 ### Main header keywords
 - SPICE FITS filename
