@@ -126,9 +126,7 @@ with keywords from original FITS file:
 - more?
 
 ### Extension 2 = Lambda
-keywords:
-- BUNIT, BTYPE
-- more?
+Not needed, can be recalculated
 
 ### Extension 3 = Weights
 keywords:
@@ -141,9 +139,7 @@ keywords:
 - more?
 
 ### Extension 5 = Residual
-keywords:
-- BUNIT, BTYPE
-- more?
+Not needed, can be recalculated
 
 ### Extension 6 = Include
 keywords:
