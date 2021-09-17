@@ -57,10 +57,10 @@ When user exits the xcfit_block widget (with or without saving ana file), the pr
 - weights (possibly changed)
 - fit (possibly changed)
 - miss (unchanged)
-- result (populated)
-- residual (populated)
-- include (populated)
-- const (populated)
+- result (populated/changed)
+- residual (populated/changed)
+- include (populated/changed)
+- const (populated/changed)
 
 Fields I don't get, which are also part of an ana file:
 - history (string array)
