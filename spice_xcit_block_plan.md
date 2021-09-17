@@ -5,7 +5,7 @@
 SPICE_XCFIT_BLOCK can be called via the SPICE_DATA method xcfit_block
 ```
 spice_level2_file = getenv('SPICE_DATA') + '/level2/2021/03/22/solo_L2_spice-n-ras_20210322T112721_V05_50331869-001.fits'
-obj = obj_new('spice_data', spice_level2_file)
+obj = spice_object(spice_level2_file)
 window_index = 0
 ana = obj->xcfit_block(window_index)
 ```
