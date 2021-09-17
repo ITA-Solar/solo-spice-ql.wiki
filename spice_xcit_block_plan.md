@@ -33,3 +33,10 @@ this is taken from the keyword 'BLANK' or else NAN (I think NAN causes problems 
 ```
 weights = make_array(size_data[3], size_data[1], size_data[2], size_data[4], value=1.0)
 ```
+
+
+## FIT input
+
+The FIT parameter is so far not provided, and thus xcfit_block adds the default background fit only. But this is not what we want, and I guess that we want **some default fit curves here as input**. 
+- Where should these fit curves come from?
+- These would need to be specific to the wavelength range of the input window, right?
