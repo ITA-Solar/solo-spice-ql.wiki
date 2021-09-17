@@ -67,3 +67,33 @@ Fields I don't get, which are also part of an ana file:
 - scale (?) (undefined in example eis file)
 - phys_scale (?) (undefined in example eis file)
 - dimnames (?) (undefined in example eis file)
+
+I could **change spice_xcfit_block, so that the filename is somehow returned** as well, so that I could grab this file with the missing info. And thus return a more complete ana object, with or without handles.
+
+### What do I do with these data?
+
+- As of now, the SPICE_DATA method returns an ana-like object:
+```
+  ana = {history: '', $
+    lambda:lambda, $
+    data:data, $
+    weights:weights, $
+    fit:fit, $
+    result:result, $
+    residual:residual, $
+    include:include, $
+    const:const, $
+    filename:'', $
+    datasource:'', $
+    definition:'', $
+    missing:miss, $
+    label:''}
+```
+- Eventually, we want to be able to save ana as a FITS file, correct?
+- Should that be done automatically, i.e. a TBD SPICE_DATA method 'save_level3, ana=ana' (or so) will be called, or not?
+- What if user calls spice_xcfit_block from GUI, should he then get a choice to save data as FITS file?
+
+
+## FITS file
+
+How should the FITS file with the ana data look like?
