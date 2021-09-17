@@ -51,7 +51,8 @@ The FIT parameter is so far not provided, and thus xcfit_block adds the default 
 
 ## When exiting xcfit_block
 
-When user exits the xcfit_block widget (with or without saving ana file), the program returns to xcfit_block method of SPICE_DATA object. And there I'll get most of the relevant info, i.e. I get:
+When user exits the xcfit_block widget (with or without saving ana file), the program returns to xcfit_block method of SPICE_DATA object. And there I'll get the updated ana structure (with handles).
+
 - lambda (unchanged)
 - data (unchanged)
 - weights (possibly changed)
@@ -61,8 +62,6 @@ When user exits the xcfit_block widget (with or without saving ana file), the pr
 - residual (populated/changed)
 - include (populated/changed)
 - const (populated/changed)
-
-Fields I don't get, which are also part of an ana file:
 - history (string array)
 - filename (string)
 - datasource (string)
@@ -73,7 +72,6 @@ Fields I don't get, which are also part of an ana file:
 - phys_scale (?) (undefined in example eis file)
 - dimnames (?) (undefined in example eis file)
 
-I could **change spice_xcfit_block, so that the filename is somehow returned** as well, so that I could grab this file with the missing info. And thus return a more complete ana object, with or without handles.
 
 ### What do I do with these data?
 
