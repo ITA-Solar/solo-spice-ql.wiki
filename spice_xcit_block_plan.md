@@ -152,7 +152,7 @@ keywords:
 - more?
 
 ### FIT
-how to include FIT values into FITS file?
+how to include FIT components into FITS file?
 
 ### Origin
 ?
