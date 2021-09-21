@@ -25,7 +25,7 @@ FILENAME_orig= 'solo_L2_spice-n-ras_20210322T112721_V05_50331869-001.fits' / FI
                                                                                 
                                                                                 
            --------------------------------------------------------             
-           | Study parameters valid for all Obs-HDUs in this file |             
+### Study parameters valid for all Obs-HDUs in this file |             
            --------------------------------------------------------             
 STUDYTYP= 'Raster  '           / Sit-and-stare, Raster or Single Exposure       
 STUDYDES= 'Combined Co-alignment study for LTP03' / Study description           
@@ -59,7 +59,7 @@ NWIN_INT=                    0 / Number of Intensity-windows
                                                                                 
                                                                                 
            ------------------------------------------------------               
-           | Other keywords valid for all Obs-HDUs in this file |               
+### Other keywords valid for all Obs-HDUs in this file |               
            ------------------------------------------------------               
 TIMESYS = 'UTC     '           / TIMESYS included for readability               
 DATEREF = '2021-03-22T11:27:21.900' / [UTC] Zero point of time coordinate       
@@ -83,7 +83,7 @@ CROTA   =       -1.36916094021 / [deg] S/C counter-clockwise roll rel to Solar N
                                                                                 
                                                                                 
            -------------------------------------                                
-           | STUDYFLG and its derived keywords |                                
+### STUDYFLG and its derived keywords |                                
            -------------------------------------                                
 STUDYFLG=                    0 / Study flags                                    
 NOSPECTR=                    0 / Applies only to dumbbells                      
@@ -95,7 +95,7 @@ BLACKLEV=                    0 / If set, a bias frame was subtracted on-board
                                                                                 
                                                                                 
            -----------------------------------------------                      
-           | Keywords valid for this HDU (WINDOW0_77.05) |                      
+### Keywords valid for this HDU (WINDOW0_77.05) |                      
            -----------------------------------------------                      
 WIN_TYPE= 'Narrow-slit Spectral' / Description of window type                   
 DATAPROD= 'Narrow-slit Spectral Raster' / WIN_TYPE+STUDYTYP                     
@@ -174,7 +174,7 @@ SHCFFTID=                    0 / Applies only to SHC-compressed data
                                                                                 
                                                                                 
            ------------------------------------------                           
-           | World Coordinate System (WCS) keywords |                           
+### World Coordinate System (WCS) keywords |                           
            ------------------------------------------                           
 WCSNAME = 'Helioprojective-cartesian' / Name of coordinate system               
 LONPOLE =              180.000 / [deg] Native longitude of celestial pole       
@@ -218,7 +218,7 @@ PC4_1   =       -10.0000000000 / Contribution of dimension 1 to coordinate 4
                                                                                 
                                                                                 
            -----------------------------------------------------------------    
-           | Auxiliary data and reference to bintab with variable keywords |    
+### Auxiliary data and reference to bintab with variable keywords |    
            -----------------------------------------------------------------    
 VAR_KEYS= 'VARIABLE_KEYWORDS;TIMAQOBT,MIRRPOS,TN_FOCUS,TN_GRAT,TN_SW,TN_LW,T_F&'
 CONTINUE  'OCUS,T_GRAT,T_SW,T_LW,VN_MCPSW,VN_MCPLW,VN_GAPSW,VN_GAPLW,V_MCPSW,V&'
@@ -246,7 +246,7 @@ TIMAQUTC= '2021-03-22T11:40:36.901' / [UTC] Average Start t. of data acquisition
                                                                                 
                                                                                 
            ----------------------------------------                             
-           | Keywords describing processing steps |                             
+### Keywords describing processing steps |                             
            ----------------------------------------                             
 PRSTEP1 = 'COMPRESSION'        / Type of processing, step 1                     
 PRPROC1 = 'JPEG Compression (On-board)' / Name of procedure, step 1             
@@ -282,7 +282,7 @@ PRLIB6A = 'uio-spice-pipeline' / Software library containing PRPROC6
                                                                                 
                                                                                 
            -------------------------------------------------                    
-           | Hardware and software processing environment  |                    
+### Hardware and software processing environment  |                    
            -------------------------------------------------                    
 LONGSTRN= 'OGIP 1.0'           / The OGIP long string convention may be used.   
 COMMENT This FITS file may contain long string keyword values that are          
@@ -300,7 +300,7 @@ CONTINUE  '' / Hardware and software
                                                                                 
                                                                                 
            ----------------------------------------------                       
-           | SOLARNET keywords, and additional keywords |                       
+### SOLARNET keywords, and additional keywords |                       
            ----------------------------------------------                       
 SOLARNET=             0.500000 / Fully/Partially/No SOLARNET compliant (1/0.5/-1
 OBS_HDU =                    1 / HDU contains observational data (1) or not (0) 
@@ -312,7 +312,7 @@ SMIRRDEL=              2.07155 / Sigma of slope of linear fit to MIRRPOS
                                                                                 
                                                                                 
            ----------------------------                                         
-           | Solar Ephemeris Keywords |                                         
+### Solar Ephemeris Keywords |                                         
            ----------------------------                                         
 DSUN_OBS=        103546373445. / [m]  S/C distance from Sun                     
 DSUN_AU =       0.692164785786 / [AU] S/C distance from Sun                     
@@ -352,14 +352,14 @@ DATE_SUN= '2021-03-22T11:21:36.506' / [UTC] DATE-BEG - SUN_TIME
                                                                                 
                                                                                 
            ----------------------------------------------------------------     
-           | Keywords describing window placement on destretched detector |     
+### Keywords describing window placement on destretched detector |     
            ----------------------------------------------------------------     
 PXPOS2  =              513.500 / [pixel] Central pixel in Y dimension           
 PXPOS3  =              772.500 / [pixel] Central pixel in dispersion dimension  
                                                                                 
                                                                                 
            -------------------------                                            
-           | HISTORY and checksums |                                            
+### HISTORY and checksums |                                            
            -------------------------                                            
 HISTORY process_request.pro                                                     
 HISTORY spice_process_telemetry.pro                                             
