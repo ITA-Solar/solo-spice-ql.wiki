@@ -199,15 +199,15 @@ VELOSYS =              0.00000 / [m/s] Default for SPECSYS='TOPOCENT'
                                                                                 
 **CTYPE1  = 'WAVE    '           / Type of 1st coordinate**                         
 **CNAME1  = 'Wavelength'         / Description of 1st coordinate**                  
-**CUNIT1  = 'nm      '           / Units for 1st coordinate (for CRVAL3, CDELT3)**  
+**CUNIT1  = 'nm      '           / Units for 1st coordinate (for CRVAL1, CDELT1)**  
 **CRVAL1  =        77.0513370000 / [nm] 1st coordinate of reference point**         
 **CDELT1  =     0.00975170000000 / [nm] Increment of 1st coord at ref point**       
 **CRPIX1  =              25.5000 / [pixel] 1st pixel index of reference point**     
 **PC1_1   =              1.00000 / Default value, no rotation**                     
                                                                                 
 CTYPE2  = 'HPLN-TAN'           / Type of 2nd coordinate                         
-CNAME2  = 'Helioprojective longitude (Solar X), increases towards Solar West' / 
-CUNIT2  = 'arcsec  '           / Units for 2nd coordinate (for CRVAL1, CDELT1)  
+CNAME2  = 'Helioprojective longitude (Solar X), increases towards Solar West' /  
+CUNIT2  = 'arcsec  '           / Units for 2nd coordinate (for CRVAL2, CDELT2)  
 CRVAL2  =       -81.5164043137 / [arcsec] 2nd coordinate of reference point     
 CDELT2  =                    4 / [arcsec] Increment of 2nd coord at ref point   
 CRPIX2  =              80.5000 / [pixel] 2nd pixel index of reference point     
@@ -215,8 +215,8 @@ CRPIX2  =              80.5000 / [pixel] 2nd pixel index of reference point
 **PC2_3   =     0.00655892830316 / Contribution of dim 3 to coord 2 due to roll**   
                                                                                 
 CTYPE3  = 'HPLT-TAN'           / Type of 3rd coordinate                         
-CNAME3  = 'Helioprojective latitude (Solar Y), increases towards Solar North' / 
-CUNIT3  = 'arcsec  '           / Units for 3rd coordinate (for CRVAL2, CDELT2)  
+CNAME3  = 'Helioprojective latitude (Solar Y), increases towards Solar North' /  
+CUNIT3  = 'arcsec  '           / Units for 3rd coordinate (for CRVAL3, CDELT3)  
 CRVAL3  =       -65.8784495825 / [arcsec] 3rd coordinate of reference point     
 CDELT3  =        1.09800000000 / [arcsec] Increment of 3rd coord at ref point   
 CRPIX3  =              415.500 / [pixel] 3rd pixel index of reference point     
