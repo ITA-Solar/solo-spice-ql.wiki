@@ -41,8 +41,8 @@ DATE    = '2021-09-21T19:05:08' / Date and time of FITS file creation           
 **EXTNAME = 'Data'** / Extension name                          
 **FILENAME= 'solo_L3_spice-n-ras_20210322T112721_V05_50331869-001.fits'** / FI   
    
-L2EXTNAM = '[Ref.] Ne VIII 770 - Peak' / Extension name in level 2 file                         
-L2FILENA= 'solo_L2_spice-n-ras_20210322T112721_V05_50331869-001.fits' / Level 2 filename      
+EXTNAML2 = '[Ref.] Ne VIII 770 - Peak' / Extension name in level 2 file                         
+FILENAL2 = 'solo_L2_spice-n-ras_20210322T112721_V05_50331869-001.fits' / Level 2 filename      
                                                                                 
                                                                                 
 ### Study parameters valid for all Obs-HDUs in this file
