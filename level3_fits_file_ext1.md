@@ -4,7 +4,7 @@
   * [[[Extension 0 - Data|level3_fits_file]]](#--extension-0---data-level3-fits-file--)
   * [Extension 1 - Result](#extension-1---result)
     + [Keywords](#keywords)
-    + [Keywords valid for this HDU (WINDOW0_77.05)](#keywords-valid-for-this-hdu--window0-7705-)
+    + [Keywords valid for this HDU](#keywords-valid-for-this-hdu)
     + [World Coordinate System (WCS) keywords](#world-coordinate-system--wcs--keywords)
   * [[[Extension 2 - xxx|level3_fits_file_ext2]]](#--extension-2---xxx-level3-fits-file-ext2--)
   * [[[Extension 3 - xxx|level3_fits_file_ext3]]](#--extension-3---xxx-level3-fits-file-ext3--)
