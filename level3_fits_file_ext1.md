@@ -5,7 +5,7 @@
   * [Extension 1 - Result](#extension-1---result)
     + [Keywords](#keywords)
     + [Keywords valid for this HDU](#keywords-valid-for-this-hdu)
-    + [World Coordinate System (WCS) keywords](#world-coordinate-system--wcs--keywords)
+    + [World Coordinate System (WCS) keywords](#world-coordinate-system-wcs-keywords)
   * [[[Extension 2 - xxx|level3_fits_file_ext2]]](#--extension-2---xxx-level3-fits-file-ext2--)
   * [[[Extension 3 - xxx|level3_fits_file_ext3]]](#--extension-3---xxx-level3-fits-file-ext3--)
 
