@@ -7,7 +7,7 @@
     + [Other keywords valid for all Obs-HDUs in this file](#other-keywords-valid-for-all-obs-hdus-in-this-file)
     + [STUDYFLG and its derived keywords](#studyflg-and-its-derived-keywords)
     + [Keywords valid for this HDU (WINDOW0_77.05)](#keywords-valid-for-this-hdu--window0-7705-)
-    + [World Coordinate System (WCS) keywords](#world-coordinate-system--wcs--keywords)
+    + [World Coordinate System (WCS) keywords](#world-coordinate-system-wcs-keywords)
     + [Auxiliary data and reference to bintab with variable keywords](#auxiliary-data-and-reference-to-bintab-with-variable-keywords)
     + [Keywords describing processing steps](#keywords-describing-processing-steps)
     + [Hardware and software processing environment](#hardware-and-software-processing-environment)
