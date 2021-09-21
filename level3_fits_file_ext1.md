@@ -11,8 +11,8 @@
 
 ## Extension 1 - Result
 
-- Raster: Lamda, X, Y
-- Sit-and_stare: Lambda, X, Y, Time ??? (to be checked), NAXIS2 = 1
+- Raster: Fit-parameter, X, Y
+- Sit-and_stare: Fit-parameter, X, Y, Time ??? (to be checked), NAXIS2 = 1
 
 ### Keywords
 
