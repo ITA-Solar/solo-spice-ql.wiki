@@ -2,8 +2,8 @@
 
 ## Main extension (0) ; Data
 
-Raster: Lamda, X, Y
-Sit-and_stare: Lambda, X, Y, Time ??? (to be checked)
+- Raster: Lamda, X, Y
+- Sit-and_stare: Lambda, X, Y, Time ??? (to be checked)
 
 | Tables   |      Are      |  Cool |
 |----------|:-------------:|------:|
