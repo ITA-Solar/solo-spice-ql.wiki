@@ -10,15 +10,15 @@
 SIMPLE  =                    T / Written by IDL:  Tue Jun  1 19:05:08 2021      
 BITPIX  =                  -32 / Real*4 (floating point)                        
 NAXIS   =                    4 / Number of dimensions                           ; _possibly 3_  
-NAXIS1  =                   50 / Number of pixels in dispersion dimension       
-NAXIS2  =                  160 / Number of slit positions (x)                   
-NAXIS3  =                  830 / Number of pixels along slit (y)                
+**NAXIS1  =                   50 / Number of pixels in dispersion dimension**  
+**NAXIS2  =                  160 / Number of slit positions (x)**                   
+**NAXIS3  =                  830 / Number of pixels along slit (y)**                
 NAXIS4  =                    1 / Number of exposures per slit position (time)   ;  _optional_  
 EXTEND  =                    T /  FITS dataset may contain extensions           
 DATE    = '2021-09-21T19:05:08' / Date and time of FITS file creation           ; _Date of creation of Level 3 file_  
                                                                                 
-EXTNAME = 'Data' / Extension name                          
-FILENAME= 'solo_L3_spice-n-ras_20210322T112721_V05_50331869-001.fits' / FI   
+**EXTNAME = 'Data'** / Extension name                          
+**FILENAME= 'solo_L3_spice-n-ras_20210322T112721_V05_50331869-001.fits'** / FI   
    
 EXTNAME_orig = '[Ref.] Ne VIII 770 - Peak' / Extension name                          
 FILENAME_orig= 'solo_L2_spice-n-ras_20210322T112721_V05_50331869-001.fits' / FI      
@@ -151,20 +151,20 @@ PCT_DATA=              100.000 / NDATAPIX/NTOTPIX*100
 PCT_LOST=              0.00000 / NLOSTPIX/NTOTPIX*100                           
 PCT_SATP=              0.00000 / NSATPIX/ NTOTPIX*100                           
                                                                                 
-PXBEG1  =                  160 / [pixel] First read-out pixel in X dimension    
-PXEND1  =                    1 / [pixel] Last  read-out pixel in X dimension    
-PXBEG2  =                  101 / [pixel] First read-out pixel in Y dimension    
-PXEND2  =                  868 / [pixel] Last  read-out pixel in Y dimension    
-PXBEG3  =                  756 / [pixel] First read-out pixel in dispersion dim.
-PXEND3  =                  787 / [pixel] Last  read-out pixel in dispersion dim.
-PXBEG4  =                    1 / [pixel] First read-out pixel in time dimension 
-PXEND4  =                    1 / [pixel] Last  read-out pixel in time dimension 
+**PXBEG1  =                  756 / [pixel] First read-out pixel in dispersion dim.**
+**PXEND1  =                  787 / [pixel] Last  read-out pixel in dispersion dim.**
+**PXBEG2  =                  160 / [pixel] First read-out pixel in X dimension    **
+**PXEND2  =                    1 / [pixel] Last  read-out pixel in X dimension    **
+**PXBEG3  =                  101 / [pixel] First read-out pixel in Y dimension    **
+**PXEND3  =                  868 / [pixel] Last  read-out pixel in Y dimension    **
+**PXBEG4  =                    1 / [pixel] First read-out pixel in time dimension **
+**PXEND4  =                    1 / [pixel] Last  read-out pixel in time dimension **
                                                                                 
-NBIN1   =                    1 / Binning factor in X dimension                  
-NBIN2   =                    1 / Binning factor in Y dimension                  
-NBIN3   =                    1 / Binning factor in dispersion dimension         
-NBIN4   =                    1 / Binning factor in time dimension               
-NBIN    =                    1 / Total binning factor                           
+**NBIN1   =                    1 / Binning factor in dispersion dimension         **
+**NBIN2   =                    1 / Binning factor in X dimension                  **
+**NBIN3   =                    1 / Binning factor in Y dimension                  **
+**NBIN4   =                    1 / Binning factor in time dimension               **
+**NBIN    =                    1 / Total binning factor**                           
                                                                                 
 COMPRESS= 'Spatial Lossy'      / JPEG Compression description                   
 COMP_RAT=              4.00000 / Compression ratio decompressed/compressed      
