@@ -26,7 +26,7 @@ NAXIS4  =                    1 / Number of exposures per slit position (time)   
 EXTEND  =                    T /  FITS dataset may contain extensions           
 DATE    = '2021-09-21T19:05:08' / Date and time of FITS file creation           ; _Date of creation of Level 3 file_  
                                                                                 
-**EXTNAME = 'Data'** / Extension name                          
+**EXTNAME = 'Result'** / Extension name                          
 **FILENAME= 'solo_L3_spice-n-ras_20210322T112721_V05_50331869-001.fits'** / FI   
 
 
