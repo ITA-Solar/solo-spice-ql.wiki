@@ -194,7 +194,7 @@ SHCFFTID=                    0 / Applies only to SHC-compressed data
 
 WCSNAME = 'Helioprojective-cartesian' / Name of coordinate system               
 LONPOLE =              180.000 / [deg] Native longitude of celestial pole       
-SPECSYS = 'TOPOCENT'           / Spectral coord. not corrected for S/C velocity  
+SPECSYS = 'TOPOCENT'           / Spectral coord. not corrected for S/C velocity    
 VELOSYS =              0.00000 / [m/s] Default for SPECSYS='TOPOCENT'           
                                                                                 
 **CTYPE1  = 'WAVE    '           / Type of 1st coordinate**                         
@@ -220,7 +220,7 @@ CUNIT3  = 'arcsec  '           / Units for 3rd coordinate (for CRVAL3, CDELT3)
 CRVAL3  =       -65.8784495825 / [arcsec] 3rd coordinate of reference point     
 CDELT3  =        1.09800000000 / [arcsec] Increment of 3rd coord at ref point   
 CRPIX3  =              415.500 / [pixel] 3rd pixel index of reference point     
-**PC3_2   =     -0.0870458731478 / Contribution of dim 2 to coord 3 due to roll**   
+**PC3_2   =     -0.0870458731478 / Contribution of dim 2 to coord 3 due to roll**     
 **PC3_3   =       0.999714495423 / Non-default value due to CROTA degrees S/C roll**  
                                                                                 
 CTYPE4  = 'UTC     '           / Type of 4th coordinate                         
