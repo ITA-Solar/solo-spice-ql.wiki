@@ -41,15 +41,6 @@ PCT_DATA=              100.000 / NDATAPIX/NTOTPIX*100
 PCT_LOST=              0.00000 / NLOSTPIX/NTOTPIX*100                           
 PCT_SATP=              0.00000 / NSATPIX/ NTOTPIX*100                           
                                                                                 
-PXBEG1  =                  756 / [pixel] First read-out pixel in dispersion dim.  
-PXEND1  =                  787 / [pixel] Last  read-out pixel in dispersion dim.  
-PXBEG2  =                  160 / [pixel] First read-out pixel in X dimension  
-PXEND2  =                    1 / [pixel] Last  read-out pixel in X dimension  
-PXBEG3  =                  101 / [pixel] First read-out pixel in Y dimension  
-PXEND3  =                  868 / [pixel] Last  read-out pixel in Y dimension  
-PXBEG4  =                    1 / [pixel] First read-out pixel in time dimension  
-PXEND4  =                    1 / [pixel] Last  read-out pixel in time dimension  
-                                                                                                                                                                
                                                                                 
 ### World Coordinate System (WCS) keywords
 
@@ -64,7 +55,7 @@ CUNIT1  = '        '           / Units for 1st coordinate (for CRVAL1, CDELT1)
 CRVAL1  =        77.0513370000 / [nm] 1st coordinate of reference point         
 CDELT1  =     0.00975170000000 / [nm] Increment of 1st coord at ref point       
 CRPIX1  =              25.5000 / [pixel] 1st pixel index of reference point     
-PC1_1   =              1.00000 / Default value, no rotation                     
+**PC1_1   =              1.00000 / Default value, no rotation**                     
                                                                                 
 CTYPE2  = 'HPLN-TAN'           / Type of 2nd coordinate                         
 CNAME2  = 'Helioprojective longitude (Solar X), increases towards Solar West' / 
