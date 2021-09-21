@@ -1,7 +1,7 @@
 # Level 3 FITS file
 
 - [Level 3 FITS file](#level-3-fits-file)
-  * [Main extension (0) = Data](#main-extension--0----data)
+  * [Main extension (0) = Data](#extension--0----data)
     + [Keywords](#keywords)
     + [Study parameters valid for all Obs-HDUs in this file](#study-parameters-valid-for-all-obs-hdus-in-this-file)
     + [Other keywords valid for all Obs-HDUs in this file](#other-keywords-valid-for-all-obs-hdus-in-this-file)
@@ -21,7 +21,7 @@
 
 
 
-## Main extension (0) = Data
+## Extension 0 - Data
 
 - Raster: Lamda, X, Y
 - Sit-and_stare: Lambda, X, Y, Time ??? (to be checked), NAXIS2 = 1
