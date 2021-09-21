@@ -2,6 +2,27 @@
 
 **All the latest code for these examples and tests are in the branch 'mwiesman/xcfit'.**
 
+- [SPICE_XCFIT_BLOCK Plan](#spice-xcfit-block-plan)
+  * [Input used so far](#input-used-so-far)
+  * [FIT input](#fit-input)
+  * [When exiting xcfit_block](#when-exiting-xcfit-block)
+    + [What do I do with these data?](#what-do-i-do-with-these-data-)
+  * [FITS file](#fits-file)
+    + [Main header keywords](#main-header-keywords)
+    + [Extension 1 = Data](#extension-1---data)
+    + [Extension 2 = Lambda](#extension-2---lambda)
+    + [Extension 3 = Weights](#extension-3---weights)
+    + [Extension 4 = Result](#extension-4---result)
+    + [Extension 5 = Residual](#extension-5---residual)
+    + [Extension 6 = Include](#extension-6---include)
+    + [Extension 7 = Const](#extension-7---const)
+    + [FIT](#fit)
+    + [Origin](#origin)
+    + [Scale](#scale)
+    + [Phys_scale](#phys-scale)
+    + [Dimnames](#dimnames)
+
+
 SPICE_XCFIT_BLOCK can be called via the SPICE_DATA method xcfit_block
 ```
 spice_level2_file = getenv('SPICE_DATA') + '/level2/2021/03/22/solo_L2_spice-n-ras_20210322T112721_V05_50331869-001.fits'
