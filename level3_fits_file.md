@@ -15,8 +15,10 @@
     + [Solar Ephemeris Keywords](#solar-ephemeris-keywords)
     + [Keywords describing window placement on destretched detector](#keywords-describing-window-placement-on-destretched-detector)
     + [HISTORY and checksums](#history-and-checksums)
+  * [[[Extension 1 - Result|level3_fits_file_ext1]]](#--extension-1---result-level3-fits-file-ext1--)
+  * [[[Extension 2 - xxx|level3_fits_file_ext2]]](#--extension-2---xxx-level3-fits-file-ext2--)
+  * [[[Extension 3 - xxx|level3_fits_file_ext3]]](#--extension-3---xxx-level3-fits-file-ext3--)
 
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 
 ## Main extension (0) = Data
@@ -374,3 +376,9 @@ HISTORY spice_l0_to_l1.pro
 HISTORY spice_prep.pro                                                          
 DATASUM = '1785367385'         / data unit checksum created 2021-06-01T17:05:14 
 CHECKSUM= 'PaBjRT9hPYAhPY7h'   / HDU checksum created 2021-06-01T17:05:14       
+
+
+
+## [[Extension 1 - Result|level3_fits_file_ext1]]
+## [[Extension 2 - xxx|level3_fits_file_ext2]]
+## [[Extension 3 - xxx|level3_fits_file_ext3]]
