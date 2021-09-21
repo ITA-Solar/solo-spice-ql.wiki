@@ -110,6 +110,8 @@ How should the FITS file with the ana data look like?
 
 [Discussion](https://github.com/ITA-Solar/solo-spice-ql/issues/30)
 
+[[Detailed FITS file specifications|level3_fits_file]]
+
 ### Main header keywords
 - SPICE FITS filename
 - More info about/from the original SPICE FITS file?
