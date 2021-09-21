@@ -153,17 +153,17 @@ PCT_SATP=              0.00000 / NSATPIX/ NTOTPIX*100
                                                                                 
 **PXBEG1  =                  756 / [pixel] First read-out pixel in dispersion dim.**  
 **PXEND1  =                  787 / [pixel] Last  read-out pixel in dispersion dim.**  
-**PXBEG2  =                  160 / [pixel] First read-out pixel in X dimension    **  
-**PXEND2  =                    1 / [pixel] Last  read-out pixel in X dimension    **  
-**PXBEG3  =                  101 / [pixel] First read-out pixel in Y dimension    **  
-**PXEND3  =                  868 / [pixel] Last  read-out pixel in Y dimension    **  
-**PXBEG4  =                    1 / [pixel] First read-out pixel in time dimension **  
-**PXEND4  =                    1 / [pixel] Last  read-out pixel in time dimension **  
+**PXBEG2  =                  160 / [pixel] First read-out pixel in X dimension**  
+**PXEND2  =                    1 / [pixel] Last  read-out pixel in X dimension**  
+**PXBEG3  =                  101 / [pixel] First read-out pixel in Y dimension**  
+**PXEND3  =                  868 / [pixel] Last  read-out pixel in Y dimension**  
+**PXBEG4  =                    1 / [pixel] First read-out pixel in time dimension**  
+**PXEND4  =                    1 / [pixel] Last  read-out pixel in time dimension**  
                                                                                 
-**NBIN1   =                    1 / Binning factor in dispersion dimension         **  
-**NBIN2   =                    1 / Binning factor in X dimension                  **  
-**NBIN3   =                    1 / Binning factor in Y dimension                  **  
-**NBIN4   =                    1 / Binning factor in time dimension               **  
+**NBIN1   =                    1 / Binning factor in dispersion dimension**  
+**NBIN2   =                    1 / Binning factor in X dimension**  
+**NBIN3   =                    1 / Binning factor in Y dimension**  
+**NBIN4   =                    1 / Binning factor in time dimension**  
 **NBIN    =                    1 / Total binning factor**                           
                                                                                 
 COMPRESS= 'Spatial Lossy'      / JPEG Compression description                   
