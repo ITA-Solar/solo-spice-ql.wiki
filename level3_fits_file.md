@@ -300,13 +300,13 @@ COMMENT This FITS file may contain long string keyword values that are
 COMMENT continued over multiple keywords.  This convention uses the  '&'        
 COMMENT character at the end of a string which is then continued                
 COMMENT on subsequent keywords whose name = 'CONTINUE'.                         
-PRENV2  = '  Kernel: Linux                                                    &'
-CONTINUE  '  Kernel release number: 3.10.0-1062.4.3.el7.x86_64                &'
-CONTINUE  '  Architecture: x86_64                                             &'
-CONTINUE  '  Host name: astro-sdc-fs.uio.no                                   &'
-CONTINUE  '  OS: Red Hat Enterprise Linux Server release 7.9 (Maipo)          &'
-CONTINUE  '  CPU: Intel(R) Xeon(R) CPU E5-2630L v4 @ 1.80GHz                  &'
-CONTINUE  '  IDL 8.5 (Jul  7 2015), memory bits: 64, file offset bits: 64     &'
+PRENV2  = '  Kernel: Linux                                                    &'  
+CONTINUE  '  Kernel release number: 3.10.0-1062.4.3.el7.x86_64                &'  
+CONTINUE  '  Architecture: x86_64                                             &'  
+CONTINUE  '  Host name: astro-sdc-fs.uio.no                                   &'  
+CONTINUE  '  OS: Red Hat Enterprise Linux Server release 7.9 (Maipo)          &'  
+CONTINUE  '  CPU: Intel(R) Xeon(R) CPU E5-2630L v4 @ 1.80GHz                  &'  
+CONTINUE  '  IDL 8.5 (Jul  7 2015), memory bits: 64, file offset bits: 64     &'  
 CONTINUE  '' / Hardware and software                                            
                                                                                 
                                                                                 
