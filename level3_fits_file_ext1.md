@@ -11,5 +11,11 @@
 
 ## Extension 1 - Result
 
+- Raster: Lamda, X, Y
+- Sit-and_stare: Lambda, X, Y, Time ??? (to be checked), NAXIS2 = 1
+
+### Keywords
+
+
 ## [[Extension 2 - xxx|level3_fits_file_ext2]]
 ## [[Extension 3 - xxx|level3_fits_file_ext3]]
