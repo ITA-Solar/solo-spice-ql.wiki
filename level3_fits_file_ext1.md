@@ -51,6 +51,14 @@ RESIDEXT = Name of residual extension
 WGTEXT   = Name of weights extension  
 INCLEXT  = Name of include extension  
 CONSTEXT = Name of const extension  
+- Description of each component
+- Description of each parameter
+- Initial value of each parameter
+- min value of each parameter
+- max value of each parameter
+- const of each parameter
+- trans_a of each parameter
+- trans_b of each parameter
 
                                                             
 ### World Coordinate System (WCS) keywords
