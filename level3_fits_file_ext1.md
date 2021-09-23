@@ -14,6 +14,8 @@
 
 ## Extension 1 - Result
 
+All fit parameters of all fit components combined, plus Chi-squared.
+
 - Raster: Fit-parameter, X, Y
 - Sit-and_stare: Fit-parameter, X, Y, Time ??? (to be checked), NAXIS2 = 1
 
@@ -22,12 +24,12 @@
 XTENSION= 'IMAGE   '           / Written by IDL:  Tue Sep  21 19:05:08 2021      
 BITPIX  =                  -32 / Real*4 (floating point)                        
 NAXIS   =                    4 / Number of dimensions                           ; _possibly 3_  
-NAXIS1  =                   50 / Number of fit parameters  
+NAXIS1  =                    5 / Number of fit parameters  
 NAXIS2  =                  160 / Number of slit positions (x)                   
 NAXIS3  =                  830 / Number of pixels along slit (y)                
 NAXIS4  =                    1 / Number of exposures per slit position (time)   ;  _optional_  
 DATE    = '2021-09-21T19:05:08' / Date and time of FITS file creation           ; _Date of creation of Level 3 file_  
-EXTNAME = 'Result' / Extension name                          
+EXTNAME = 'Fit parameters for ' + EXTNAME from L2 file / Extension name                          
 
 ### Keywords valid for this HDU
                                                                                 
@@ -41,7 +43,16 @@ PCT_DATA=              100.000 / NDATAPIX/NTOTPIX*100
 PCT_LOST=              0.00000 / NLOSTPIX/NTOTPIX*100                           
 PCT_SATP=              0.00000 / NSATPIX/ NTOTPIX*100                           
                                                                                 
-                                                                                
+                    
+FITCMPnn = Type of Fit component ('Gauss', 'Polynomial', 'Voigt gauss', 'Chi-squared')
+CMPCNTnn = Number of parameters for component nn (3 for Gauss, (n+1) for polynomials of order n, 5 for Voigt gauss, 1 for Chi-squared)
+CMPPRnna = Name of parameter a (letter) for component nn
+RESIDEXT = Name of residual extension
+WGTEXT   = Name of weights extension
+INCLEXT  = Name of include extension
+CONSTEXT = Name of const extension
+
+                                                            
 ### World Coordinate System (WCS) keywords
 
 WCSNAME = 'Helioprojective-cartesian' / Name of coordinate system               
@@ -49,13 +60,12 @@ LONPOLE =              180.000 / [deg] Native longitude of celestial pole
 SPECSYS = 'TOPOCENT'           / Spectral coord. not corrected for S/C velocity 
 VELOSYS =              0.00000 / [m/s] Default for SPECSYS='TOPOCENT'           
                                                                                 
-CTYPE1  = 'PARAMETER'           / Type of 1st coordinate                         
+CTYPE1  = 'FIT PARAMETER'           / Type of 1st coordinate                         
 CNAME1  = 'Parameter'         / Description of 1st coordinate                  
 CUNIT1  = '        '           / Units for 1st coordinate (for CRVAL1, CDELT1)  
-CRVAL1  =        77.0513370000 / [nm] 1st coordinate of reference point         
-CDELT1  =     0.00975170000000 / [nm] Increment of 1st coord at ref point       
-CRPIX1  =              25.5000 / [pixel] 1st pixel index of reference point     
-**PC1_1   =              1.00000 / Default value, no rotation**                     
+CRVAL1  =        1 / [] 1st coordinate of reference point         
+CDELT1  =     1 / [] Increment of 1st coord at ref point       
+CRPIX1  =              1.0000 / [pixel] 1st pixel index of reference point     
                                                                                 
 CTYPE2  = 'HPLN-TAN'           / Type of 2nd coordinate                         
 CNAME2  = 'Helioprojective longitude (Solar X), increases towards Solar West' / 
