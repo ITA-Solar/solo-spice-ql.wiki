@@ -54,11 +54,12 @@ CONSTEXT = Name of const extension
 - Description of each component
 - Description of each parameter
 - Initial value of each parameter
-- min value of each parameter
-- max value of each parameter
-- const of each parameter
-- trans_a of each parameter
-- trans_b of each parameter
+- Value of each parameter
+- Min value of each parameter
+- Max value of each parameter
+- Const of each parameter
+- Trans_a of each parameter
+- Trans_b of each parameter
 
                                                             
 ### World Coordinate System (WCS) keywords
