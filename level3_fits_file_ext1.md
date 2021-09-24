@@ -44,20 +44,30 @@ PCT_LOST=              0.00000 / NLOSTPIX/NTOTPIX*100
 PCT_SATP=              0.00000 / NSATPIX/ NTOTPIX*100                           
                                                                                 
                     
-FITCMPnn = Type of Fit component ('Gauss', 'Polynomial', 'Voigt gauss', 'Chi-squared')  
+### Keywords describing each component
+
+CMPTYPnn = Type of Fit component ('Gauss', 'Polynomial', 'Broadened gauss', 'Voigt gauss', 'Chi-squared')  
+CMPNAMnn = Name of component
 CMPCNTnn = Number of parameters for component nn (3 for Gauss, (n+1) for polynomials of order n, 5 for broadened gauss, 4 for Voigt gauss, 1 for Chi-squared)  
 CMPPRnna = Name of parameter a (letter) for component nn  
+
+All Elements of component in ANA:
+- Name (string)
+- Func_name ('comp_poly', 'comp_gauss', 'comp_bgauss', 'comp_voig')
+- Func_string ('p0', 'g', 'b', 'v')
+- Multiplicative (0, 1)
+- Include (0, 1)
+- Description (string array)
+- Param (struct array)
+
+
 RESIDEXT = Name of residual extension  
 WGTEXT   = Name of weights extension  
 INCLEXT  = Name of include extension  
 CONSTEXT = Name of const extension  
-- Description of each component
-- Name of each component
-- Func_name of each component
-- Func_string of each component
-- Multiplicative of each component
-- Include of each component
 
+All elements of parameters in a component in ANA:
+- Name ('c0', 'Amplitude', 'Position', 'Width', 'B_Amp', 'Asym', 'Rwidth' or user-defined)
 - Description of each parameter
 - Initial value of each parameter
 - Value of each parameter
