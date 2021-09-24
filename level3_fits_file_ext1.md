@@ -75,7 +75,7 @@ All elements of parameters in a component in ANA:
 - Trans_a
 - Trans_b
 
-CMPPRnna = Name of parameter a (letter) for component nn  
+PRNAMnna = Name of parameter a (letter) for component nn  
 
 
 RESIDEXT = Name of residual extension  
