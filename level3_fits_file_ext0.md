@@ -12,7 +12,7 @@
 
 ## [[Extension 0 - Data|level3_fits_file]]
 
-## Extension 1 - Result
+## Extension 0 - Fit components and parameters
 
 All fit parameters of all fit components combined, plus Chi-squared.
 
@@ -21,7 +21,7 @@ All fit parameters of all fit components combined, plus Chi-squared.
 
 ### Keywords
 
-XTENSION= 'IMAGE   '           / Written by IDL:  Tue Sep  21 19:05:08 2021      
+SIMPLE  =                    T / Written by IDL:  Tue Jun  1 19:05:08 2021      
 BITPIX  =                  -32 / Real*4 (floating point)                        
 NAXIS   =                    4 / Number of dimensions                           ; _possibly 3_  
 NAXIS1  =                    5 / Number of fit parameters  
@@ -29,11 +29,14 @@ NAXIS2  =                  160 / Number of slit positions (x)
 NAXIS3  =                  830 / Number of pixels along slit (y)                
 NAXIS4  =                    1 / Number of exposures per slit position (time)   ;  _optional_  
 DATE    = '2021-09-21T19:05:08' / Date and time of FITS file creation           ; _Date of creation of Level 3 file_  
+EXTEND  =                    T /  FITS dataset may contain extensions           
 EXTNAME = 'Fit parameters for ' + EXTNAME from L2 file / Extension name                          
 
 
 ### Keywords valid for this HDU
                                                                                 
+FILENAL2 = 'solo_L2_spice-n-ras_20210322T112721_V05_50331869-001.fits' / Level 2 filename      
+EXTNAML2 = '[Ref.] Ne VIII 770 - Peak' / Extension name in level 2 file                         
 **BTYPE   = ' '          / Type of data**                                   
 **BUNIT   = ' '         / Physical units of calibrated data**              
 NTOTPIX =              3698880 / Number of potentially usable pixels excl padded
@@ -50,8 +53,6 @@ INCLEXT  = Name of include extension
 CONSTEXT = Name of const extension  
 
                                                             
-    
-                
 ### Keywords describing each component
 
 All elements of component in ANA:
@@ -106,7 +107,8 @@ CUNIT1  = '        '           / Units for 1st coordinate (for CRVAL1, CDELT1)
 CRVAL1  =        1 / [] 1st coordinate of reference point         
 CDELT1  =     1 / [] Increment of 1st coord at ref point       
 CRPIX1  =              1.0000 / [pixel] 1st pixel index of reference point     
-                                                                                
+PC1_1   =              1.00000 / Default value, no rotation                     
+                                                                             
 CTYPE2  = 'HPLN-TAN'           / Type of 2nd coordinate                         
 CNAME2  = 'Helioprojective longitude (Solar X), increases towards Solar West' / 
 CUNIT2  = 'arcsec  '           / Units for 2nd coordinate (for CRVAL2, CDELT2)  
