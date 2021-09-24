@@ -45,7 +45,7 @@ PCT_SATP=              0.00000 / NSATPIX/ NTOTPIX*100
                                                                                 
                     
 FITCMPnn = Type of Fit component ('Gauss', 'Polynomial', 'Voigt gauss', 'Chi-squared')  
-CMPCNTnn = Number of parameters for component nn (3 for Gauss, (n+1) for polynomials of order n, 5 for Voigt gauss, 1 for Chi-squared)  
+CMPCNTnn = Number of parameters for component nn (3 for Gauss, (n+1) for polynomials of order n, 5 for broadened gauss, 4 for Voigt gauss, 1 for Chi-squared)  
 CMPPRnna = Name of parameter a (letter) for component nn  
 RESIDEXT = Name of residual extension  
 WGTEXT   = Name of weights extension  
