@@ -52,6 +52,12 @@ WGTEXT   = Name of weights extension
 INCLEXT  = Name of include extension  
 CONSTEXT = Name of const extension  
 - Description of each component
+- Name of each component
+- Func_name of each component
+- Func_string of each component
+- Multiplicative of each component
+- Include of each component
+
 - Description of each parameter
 - Initial value of each parameter
 - Value of each parameter
