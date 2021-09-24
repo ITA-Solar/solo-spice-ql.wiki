@@ -31,6 +31,7 @@ NAXIS4  =                    1 / Number of exposures per slit position (time)   
 DATE    = '2021-09-21T19:05:08' / Date and time of FITS file creation           ; _Date of creation of Level 3 file_  
 EXTNAME = 'Fit parameters for ' + EXTNAME from L2 file / Extension name                          
 
+
 ### Keywords valid for this HDU
                                                                                 
 **BTYPE   = ' '          / Type of data**                                   
@@ -43,10 +44,17 @@ PCT_DATA=              100.000 / NDATAPIX/NTOTPIX*100
 PCT_LOST=              0.00000 / NLOSTPIX/NTOTPIX*100                           
 PCT_SATP=              0.00000 / NSATPIX/ NTOTPIX*100                           
                                                                                 
-                    
+RESIDEXT = Name of residual extension  
+WGTEXT   = Name of weights extension  
+INCLEXT  = Name of include extension  
+CONSTEXT = Name of const extension  
+
+                                                            
+    
+                
 ### Keywords describing each component
 
-All Elements of component in ANA:
+All elements of component in ANA:
 - Name (string)
 - Func_name ('comp_poly', 'comp_gauss', 'comp_bgauss', 'comp_voig')
 - Func_string ('p0', 'g', 'b', 'v')
@@ -62,7 +70,7 @@ CMPINCnn = Indicates whether component nn is included in fit
 CMPCNTnn = Number of parameters for component nn (3 for Gauss, (n+1) for polynomials of order n, 5 for broadened gauss, 4 for Voigt gauss, 1 for Chi-squared)  
 
 
-### Keywords describing each component
+### Keywords describing each parameter in a component
 
 All elements of parameters in a component in ANA:
 - Name ('c0', 'Amplitude', 'Position', 'Width', 'B_Amp', 'Asym', 'Rwidth' or user-defined)  
@@ -85,12 +93,6 @@ PRTRBnna = Linear coefficient of parameter a (letter) for component nn (Lambda =
 PRCONnna = Indicates whether parameter a (letter) for component nn is constant  
 
 
-RESIDEXT = Name of residual extension  
-WGTEXT   = Name of weights extension  
-INCLEXT  = Name of include extension  
-CONSTEXT = Name of const extension  
-
-                                                            
 ### World Coordinate System (WCS) keywords
 
 WCSNAME = 'Helioprojective-cartesian' / Name of coordinate system               
