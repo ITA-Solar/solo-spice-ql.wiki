@@ -102,8 +102,8 @@ PRINInna = Initial value of parameter a (letter) for component nn
 PRVALnna = Value of parameter a (letter) for component nn  
 PRMAXnna = Maximum value of parameter a (letter) for component nn  
 PRMINnna = Minimum value of parameter a (letter) for component nn  
-PRTRAnna = Linear coefficient of parameter a (letter) for component nn (Lambda = PRVAL * PRTRA + PRTRB)  
-PRTRBnna = Linear coefficient of parameter a (letter) for component nn (Lambda = PRVAL * PRTRA + PRTRB)  
+PRTRAnna = Linear coefficient of parameter a (letter) for component nn in (Lambda = PRVAL * PRTRA + PRTRB)  
+PRTRBnna = Linear offset of parameter a (letter) for component nn in (Lambda = PRVAL * PRTRA + PRTRB)  
 PRCONnna = Indicates whether parameter a (letter) for component nn is constant  
 
 
