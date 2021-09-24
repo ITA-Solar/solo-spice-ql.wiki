@@ -56,17 +56,17 @@ All Elements of component in ANA:
 - Param (struct array)
 
 CMPTYPnn = Type of Fit component nn ('Gauss', 'Polynomial', 'Broadened gauss', 'Voigt gauss', 'Chi-squared')  
-CMPNAMnn = Name of component nn
-CMPMULnn = Indicates whether component nn is multiplicative
-CMPINCnn = Indicates whether component nn is included in fit
+CMPNAMnn = Name of component nn  
+CMPMULnn = Indicates whether component nn is multiplicative  
+CMPINCnn = Indicates whether component nn is included in fit  
 CMPCNTnn = Number of parameters for component nn (3 for Gauss, (n+1) for polynomials of order n, 5 for broadened gauss, 4 for Voigt gauss, 1 for Chi-squared)  
 
 
 ### Keywords describing each component
 
 All elements of parameters in a component in ANA:
-- Name ('c0', 'Amplitude', 'Position', 'Width', 'B_Amp', 'Asym', 'Rwidth' or user-defined)
-- Description (string array)
+- Name ('c0', 'Amplitude', 'Position', 'Width', 'B_Amp', 'Asym', 'Rwidth' or user-defined)  
+- Description (string array)  
 - Initial
 - Value
 - Const (0, 1)
@@ -76,6 +76,13 @@ All elements of parameters in a component in ANA:
 - Trans_b
 
 PRNAMnna = Name of parameter a (letter) for component nn  
+PRINInna = Initial value of parameter a (letter) for component nn  
+PRVALnna = Value of parameter a (letter) for component nn  
+PRMAXnna = Maximum value of parameter a (letter) for component nn  
+PRMINnna = Minimum value of parameter a (letter) for component nn  
+PRTRAnna = Linear coefficient of parameter a (letter) for component nn (Lambda = PRVAL * PRTRA + PRTRB)  
+PRTRBnna = Linear coefficient of parameter a (letter) for component nn (Lambda = PRVAL * PRTRA + PRTRB)  
+PRCONnna = Indicates whether parameter a (letter) for component nn is constant  
 
 
 RESIDEXT = Name of residual extension  
