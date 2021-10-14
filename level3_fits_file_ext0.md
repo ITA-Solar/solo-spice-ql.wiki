@@ -79,6 +79,7 @@ All elements of component in ANA:
 
 CMPTYPnn = Type of Fit component nn ('Polynomial', 'Gauss', 'Broadened gauss', 'Voigt gauss', 'Chi-squared')  
 CMPNAMnn = Name of component nn  
+CMPDESnn = Description of component nn  
 CMPMULnn = Indicates whether component nn is multiplicative  
 CMPINCnn = Indicates whether component nn is included in fit  
 CMPCNTnn = Number of parameters for component nn ((n+1) for polynomials of order n, 3 for Gauss, 5 for broadened gauss, 4 for Voigt gauss, 1 for Chi-squared)  
@@ -98,6 +99,7 @@ All elements of parameters in a component in ANA:
 - Trans_b
 
 PRNAMnna = Name of parameter a (letter) for component nn  
+PRDESnna = Description of parameter a (letter) for component nn  
 PRINInna = Initial value of parameter a (letter) for component nn  
 PRVALnna = Value of parameter a (letter) for component nn  
 PRMAXnna = Maximum value of parameter a (letter) for component nn  
