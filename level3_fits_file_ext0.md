@@ -71,12 +71,12 @@ All elements of ANA:
 - Label (string)
 - History (string array)
 
-ANAFILE = ANA filename
-ANADSRC = Datasource of ANA
-ANADEF = Definition of ANA
-ANAMISS = Missing value in used data
-ANALABEL = Label of ANA
-ANAHISTO = History of ANA
+ANAFILE = ANA filename  
+ANADSRC = Datasource of ANA  
+ANADEF = Definition of ANA  
+ANAMISS = Missing value in used data  
+ANALABEL = Label of ANA  
+ANAHISTO = History of ANA  
 
 All datacubes belonging to the ANA:
 - Lambda (lambda , X , Y , time) (TO BE ADDED?)
