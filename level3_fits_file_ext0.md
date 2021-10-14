@@ -59,7 +59,35 @@ NDATAPIX=              3698880 / Number of usable pixels excl padded/NaN/NSATPIX
 PCT_DATA=              100.000 / NDATAPIX/NTOTPIX*100                           
 PCT_LOST=              0.00000 / NLOSTPIX/NTOTPIX*100                           
 PCT_SATP=              0.00000 / NSATPIX/ NTOTPIX*100                           
-                                                                                
+            
+                                                                    
+### Keywords describing the whole ANA:
+
+All elements of ANA:
+- Filename (string)
+- Datasource (string)
+- Definition (string)
+- Missing (number)
+- Label (string)
+- History (string array)
+
+ANAFILE = ANA filename
+ANADSRC = Datasource of ANA
+ANADEF = Definition of ANA
+ANAMISS = Missing value in used data
+ANALABEL = Label of ANA
+ANAHISTO = History of ANA
+
+All datacubes belonging to the ANA:
+- Lambda (lambda , X , Y , time) (TO BE ADDED?)
+- Data (lambda , X , Y , time) (TO BE ADDED?)
+- Weights (lambda , X , Y , time)
+- Fit (struct, number of fit components) (as keywords in this extension)
+- Result (fit parameters + Chi^2 , X , Y , time) (in this extension)
+- Residual (lambda , X , Y , time)
+- Include (fit components , X , Y , time)
+- Const (fit parameters , X , Y , time)
+
 RESIDEXT = Name of residual extension  
 WGTEXT   = Name of weights extension  
 INCLEXT  = Name of include extension  
@@ -68,7 +96,7 @@ CONSTEXT = Name of const extension
                                                             
 ### Keywords describing each component
 
-All elements of component in ANA:
+All elements of a component in ANA:
 - Name (string)
 - Func_name ('comp_poly', 'comp_gauss', 'comp_bgauss', 'comp_voig')
 - Func_string ('p0', 'g', 'b', 'v')
@@ -87,7 +115,7 @@ CMPCNTnn = Number of parameters for component nn ((n+1) for polynomials of order
 
 ### Keywords describing each parameter in a component
 
-All elements of parameters in a component in ANA:
+All elements of a parameter in a component in ANA:
 - Name ('c0', 'Amplitude', 'Position', 'Width', 'B_Amp', 'Asym', 'Rwidth' or user-defined)  
 - Description (string array)  
 - Initial
