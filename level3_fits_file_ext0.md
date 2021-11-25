@@ -88,6 +88,9 @@ All datacubes belonging to the ANA:
 - Include (fit components , X , Y , time)
 - Const (fit parameters , X , Y , time)
 
+RESEXT   = Name of result extension
+DATAEXT  = Name of data input extension
+LAMBDEXT = Name of lambda extension
 RESIDEXT = Name of residual extension  
 WGTEXT   = Name of weights extension  
 INCLEXT  = Name of include extension  
