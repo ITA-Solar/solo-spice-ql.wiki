@@ -77,6 +77,7 @@ ANADEF = Definition of ANA
 ANAMISS = Missing value in used data  
 ANALABEL = Label of ANA  
 ANAHISTO = History of ANA  
+CMPCNTnn = Number of fit components
 
 All datacubes belonging to the ANA:
 - Lambda (lambda , X , Y , time) (TO BE ADDED?)
@@ -113,7 +114,7 @@ CMPNAMnn = Name of component nn
 CMPDESnn = Description of component nn  
 CMPMULnn = Indicates whether component nn is multiplicative  
 CMPINCnn = Indicates whether component nn is included in fit  
-CMPCNTnn = Number of parameters for component nn ((n+1) for polynomials of order n, 3 for Gauss, 5 for broadened gauss, 4 for Voigt gauss, 1 for Chi-squared)  
+PARCNTnn = Number of parameters for component nn ((n+1) for polynomials of order n, 3 for Gauss, 5 for broadened gauss, 4 for Voigt gauss, 1 for Chi-squared)  
 
 
 ### Keywords describing each parameter in a component
