@@ -77,7 +77,7 @@ ANADEF = Definition of ANA
 ANAMISS = Missing value in used data  
 ANALABEL = Label of ANA  
 ANAHISTO = History of ANA  
-CMPCNTnn = Number of fit components
+COMPCNT = Number of fit components
 
 All datacubes belonging to the ANA:
 - Lambda (lambda , X , Y , time) (TO BE ADDED?)
