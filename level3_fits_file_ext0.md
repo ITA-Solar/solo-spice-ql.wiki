@@ -30,7 +30,7 @@
 All fit parameters of all fit components combined, plus Chi-squared.
 
 - Raster: Fit-parameter, X, Y
-- Sit-and_stare: Fit-parameter, X, Y, Time ??? (to be checked), NAXIS2 = 1
+- Sit-and_stare: Fit-parameter, X, Y, Time (NAXIS2 = 1)
 
 ### Keywords
 
