@@ -22,7 +22,7 @@
   * [[[Extension 3 - xxx|level3_fits_file_ext3]]](#--extension-3---xxx-level3-fits-file-ext3--)
 
 
-## Extension 0 - Fit components and parameters
+## Extension 0 - Fit components and parameters (Result)
 
 All fit parameters of all fit components combined, plus Chi-squared.
 
@@ -462,5 +462,9 @@ CHECKSUM= 'PaBjRT9hPYAhPY7h'   / HDU checksum created 2021-06-01T17:05:14
 
 
 
-## [[Extension 2 - xxx|level3_fits_file_ext2]]
-## [[Extension 3 - xxx|level3_fits_file_ext3]]
+## [[Extension 1 - Data|level3_fits_file_ext1]]
+## [[Extension 2 - Lambda|level3_fits_file_ext2]]
+## [[Extension 3 - Residuals|level3_fits_file_ext3]]
+## [[Extension 4 - Weights|level3_fits_file_ext4]]
+## [[Extension 5 - Includes|level3_fits_file_ext5]]
+## [[Extension 6 - Constants|level3_fits_file_ext6]]
