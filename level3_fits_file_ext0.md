@@ -41,26 +41,15 @@ NAXIS1  =                    5 / Number of fit parameters
 NAXIS2  =                  160 / Number of slit positions (x)                   
 NAXIS3  =                  830 / Number of pixels along slit (y)                
 NAXIS4  =                    1 / Number of exposures per slit position (time)   ;  _optional_  
-DATE    = '2021-09-21T19:05:08' / Date and time of FITS file creation           ; _Date of creation of Level 3 file_  
 EXTEND  =                    T /  FITS dataset may contain extensions           
-EXTNAME = 'Fit parameters for ' + EXTNAME from L2 file / Extension name                          
+DATE    = '2021-09-21T19:05:08' / Date and time of FITS file creation           ; _Date of creation of Level 3 file_  
+
+EXTNAME = 'Results of ANA for OBS 50331981-000_01' /  Extension name            
+FILENAME= 'solo_L3_spice-n-sit_20210425T224556_V01_50331981-000.fits' /  Filename  
+EXTNAML2= 'FLT02_Two Window_OB_ID_254_' /  Extension name in level 2 file       
+FILENAL2= 'solo_L2_spice-n-sit_20210425T224556_V01_50331981-000.fits' /  Level 2 filename  
 
 
-### Keywords valid for this HDU
-                                                                                
-FILENAL2 = 'solo_L2_spice-n-ras_20210322T112721_V05_50331869-001.fits' / Level 2 filename      
-EXTNAML2 = '[Ref.] Ne VIII 770 - Peak' / Extension name in level 2 file                         
-**BTYPE   = ' '          / Type of data**                                   
-**BUNIT   = ' '         / Physical units of calibrated data**              
-NTOTPIX =              3698880 / Number of potentially usable pixels excl padded
-NSATPIX =                    0 / Number of fully saturated pixels in L1 file    
-NDATAPIX=              3698880 / Number of usable pixels excl padded/NaN/NSATPIX
-                                                                                
-PCT_DATA=              100.000 / NDATAPIX/NTOTPIX*100                           
-PCT_LOST=              0.00000 / NLOSTPIX/NTOTPIX*100                           
-PCT_SATP=              0.00000 / NSATPIX/ NTOTPIX*100                           
-            
-                                                                    
 ### Keywords describing the whole ANA:
 
 All elements of ANA:
@@ -80,12 +69,12 @@ ANAHISTO = History of ANA
 COMPCNT = Number of fit components
 
 All datacubes belonging to the ANA:
-- Lambda (lambda , X , Y , time) (TO BE ADDED?)
-- Data (lambda , X , Y , time) (TO BE ADDED?)
-- Weights (lambda , X , Y , time)
-- Fit (struct, number of fit components) (as keywords in this extension)
 - Result (fit parameters + Chi^2 , X , Y , time) (in this extension)
+- Fit (struct, number of fit components) (as keywords in this extension)
+- Data (lambda , X , Y , time)
+- Lambda (lambda , X , Y , time)
 - Residual (lambda , X , Y , time)
+- Weights (lambda , X , Y , time)
 - Include (fit components , X , Y , time)
 - Const (fit parameters , X , Y , time)
 
@@ -141,6 +130,19 @@ PRTRBnna = Linear offset of parameter a (letter) for component nn in (Lambda = P
 PRCONnna = Indicates whether parameter a (letter) for component nn is constant  
 
 
+### Keywords valid for this HDU
+                                                                                
+**BTYPE   = ' '          / Type of data**                                   
+**BUNIT   = ' '         / Physical units of calibrated data**              
+NTOTPIX =              3698880 / Number of potentially usable pixels excl padded
+NSATPIX =                    0 / Number of fully saturated pixels in L1 file    
+NDATAPIX=              3698880 / Number of usable pixels excl padded/NaN/NSATPIX
+                                                                                
+PCT_DATA=              100.000 / NDATAPIX/NTOTPIX*100                           
+PCT_LOST=              0.00000 / NLOSTPIX/NTOTPIX*100                           
+PCT_SATP=              0.00000 / NSATPIX/ NTOTPIX*100                           
+            
+                                                                    
 ### World Coordinate System (WCS) keywords
 
 WCSNAME = 'Helioprojective-cartesian' / Name of coordinate system               
@@ -270,9 +272,9 @@ WAVEMIN =        76.8075445000 / [nm] Left edge of first read detector pixel
 WAVEMAX =        77.2951295000 / [nm] Right edge of last read detector pixel    
 WINWIDTH=       0.487585000000 / [nm] Window width                              
                                                                                 
-BTYPE   = 'Intensity'          / Type of data                                   
-UCD     = 'phot.radiance;em.line' / Unified Content Descriptors v1.23           
-BUNIT   = 'W/m2/sr/nm'         / Physical units of calibrated data              
+**BTYPE   = ' '          / Type of data**                                   
+**UCD     = ' ' / Unified Content Descriptors v1.23**           
+**BUNIT   = ' '         / Physical units of calibrated data**              
 NTOTPIX =              3698880 / Number of potentially usable pixels excl padded
 NSATPIX =                    0 / Number of fully saturated pixels in L1 file    
 NDATAPIX=              3698880 / Number of usable pixels excl padded/NaN/NSATPIX
@@ -307,20 +309,20 @@ PCT_DATA=              100.000 / NDATAPIX/NTOTPIX*100
 PCT_LOST=              0.00000 / NLOSTPIX/NTOTPIX*100                           
 PCT_SATP=              0.00000 / NSATPIX/ NTOTPIX*100                           
                                                                                 
-**PXBEG1  =                  756 / [pixel] First read-out pixel in dispersion dim.**  
-**PXEND1  =                  787 / [pixel] Last  read-out pixel in dispersion dim.**  
-**PXBEG2  =                  160 / [pixel] First read-out pixel in X dimension**  
-**PXEND2  =                    1 / [pixel] Last  read-out pixel in X dimension**  
-**PXBEG3  =                  101 / [pixel] First read-out pixel in Y dimension**  
-**PXEND3  =                  868 / [pixel] Last  read-out pixel in Y dimension**  
-**PXBEG4  =                    1 / [pixel] First read-out pixel in time dimension**  
-**PXEND4  =                    1 / [pixel] Last  read-out pixel in time dimension**  
+PXBEG1  =                  756 / [pixel] First read-out pixel in dispersion dim.  
+PXEND1  =                  787 / [pixel] Last  read-out pixel in dispersion dim.  
+PXBEG2  =                  160 / [pixel] First read-out pixel in X dimension  
+PXEND2  =                    1 / [pixel] Last  read-out pixel in X dimension  
+PXBEG3  =                  101 / [pixel] First read-out pixel in Y dimension  
+PXEND3  =                  868 / [pixel] Last  read-out pixel in Y dimension  
+PXBEG4  =                    1 / [pixel] First read-out pixel in time dimension  
+PXEND4  =                    1 / [pixel] Last  read-out pixel in time dimension  
                                                                                 
-**NBIN1   =                    1 / Binning factor in dispersion dimension**  
-**NBIN2   =                    1 / Binning factor in X dimension**  
-**NBIN3   =                    1 / Binning factor in Y dimension**  
-**NBIN4   =                    1 / Binning factor in time dimension**  
-**NBIN    =                    1 / Total binning factor**                           
+NBIN1   =                    1 / Binning factor in dispersion dimension  
+NBIN2   =                    1 / Binning factor in X dimension  
+NBIN3   =                    1 / Binning factor in Y dimension  
+NBIN4   =                    1 / Binning factor in time dimension  
+NBIN    =                    1 / Total binning factor                           
                                                                                 
 COMPRESS= 'Spatial Lossy'      / JPEG Compression description                   
 COMP_RAT=              4.00000 / Compression ratio decompressed/compressed      
