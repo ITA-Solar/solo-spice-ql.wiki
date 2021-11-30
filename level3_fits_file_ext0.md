@@ -1,7 +1,6 @@
 # Level 3 FITS file
 
 - [Level 3 FITS file](#level-3-fits-file)
-  * [[[Extension 0 - Data (not used)|level3_fits_file]]](#--extension-0---data--not-used--level3-fits-file--)
   * [Extension 0 - Fit components and parameters](#extension-0---fit-components-and-parameters)
     + [Keywords](#keywords)
     + [Keywords valid for this HDU](#keywords-valid-for-this-hdu)
@@ -23,14 +22,13 @@
   * [[[Extension 3 - xxx|level3_fits_file_ext3]]](#--extension-3---xxx-level3-fits-file-ext3--)
 
 
-## [[Extension 0 - Data (not used)|level3_fits_file]]
-
 ## Extension 0 - Fit components and parameters
 
 All fit parameters of all fit components combined, plus Chi-squared.
 
 - Raster: Fit-parameter, X, Y
 - Sit-and_stare: Fit-parameter, X, Y, Time (NAXIS2 = 1)
+
 
 ### Keywords
 
@@ -129,48 +127,6 @@ PRTRAnna = Linear coefficient of parameter a (letter) for component nn in (Lambd
 PRTRBnna = Linear offset of parameter a (letter) for component nn in (Lambda = PRVAL * PRTRA + PRTRB)  
 PRCONnna = Indicates whether parameter a (letter) for component nn is constant  
 
-
-### World Coordinate System (WCS) keywords
-
-WCSNAME = 'Helioprojective-cartesian' / Name of coordinate system               
-LONPOLE =              180.000 / [deg] Native longitude of celestial pole       
-SPECSYS = 'TOPOCENT'           / Spectral coord. not corrected for S/C velocity  
-VELOSYS =              0.00000 / [m/s] Default for SPECSYS='TOPOCENT'           
-                                                                                
-CTYPE1  = 'FIT PARAMETER'      /  Type of 1st coordinate                        
-CNAME1  = 'Parameter'          /  Name of 1st coordinate                        
-CUNIT1  = '        '           /  Units for 1st coordinate (for CRVAL1, CDELT1)  
-CRVAL1  =              1.00000 /  [] 1st coordinate of reference point          
-CDELT1  =              0.00000 /  [] Increment of 1st coord at ref point        
-CRPIX1  =              1.00000 /  [pixel] 1st pixel index of reference point    
-PC1_1   =              1.00000 /  Default value, no rotation                    
-                                                                                
-CTYPE2  = 'HPLN-TAN'           /  Type of 2nd coordinate                        
-CNAME2  = 'Helioprojective longitude (Solar X) (Degenerate Dimension)' /  Name o  
-CUNIT2  = 'arcsec  '           /  Units for 2nd coordinate (for CRVAL2, CDELT2)  
-CRVAL2  =       -85.0371216134 /  [arcsec] 2nd coordinate of reference point    
-CDELT2  =        1.00000000000 /  [arcsec] Increment of 2nd coord at ref point  
-CRPIX2  =        1.00000000000 /  [pixel] 2nd pixel index of reference point    
-PC2_2   =       0.999394268335 /  Non-default value due to CROTA degrees S/C rol  
-PC2_3   =      0.0382112900591 /  Contribution of dim 3 to coord 2 due to roll  
-                                                                                
-CTYPE3  = 'HPLT-TAN'           /  Type of 3rd coordinate                        
-CNAME3  = 'Helioprojective latitude (Solar Y), increases towards Solar North' /  
-CUNIT3  = 'arcsec  '           /  Units for 3rd coordinate (for CRVAL2, CDELT2)  
-CRVAL3  =       -64.5173355286 /  [arcsec] 3rd coordinate of reference point    
-CDELT3  =        1.09800000000 /  [arcsec] Increment of 3rd coord at ref point  
-CRPIX3  =        512.500000000 /  [pixel] 3rd pixel index of reference point    
-PC3_2   =     -0.0316947273392 /  Contribution of dim 2 to coord 3 due to roll  
-PC3_3   =       0.999394268335 /  Non-default value due to CROTA degrees S/C rol  
-                                                                                
-CTYPE4  = 'UTC     '           / Type of 4th coordinate                         
-CNAME4  = 'Time    '           / Description of 4th coordinate                  
-CUNIT4  = 's       '           / Units for 4th coordinate (for CRVAL4, CDELT4)  
-CRVAL4  =       0.250000000000 / [s] 4th coord of ref point, relative to DATEREF  
-CDELT4  =        1.00000000000 / [s] Increment of 4th coord at ref point        
-CRPIX4  =              1.00000 / [pixel] 4th pixel index of reference point     
-PC4_4   =              1.00000 / Default value, no rotation                     
-PC4_2   =             10.00000 / Contribution of dim 2 to coord 4 due to roll  ; _optional, only for rasters_  
 
 ### Study parameters valid for all Obs-HDUs in this file
 
@@ -315,7 +271,50 @@ COMP_RAT=              4.00000 / Compression ratio decompressed/compressed
 COMPTYPE=                    6 / Compression type (0-7)                         
 COMPPARA=                   64 / Compression amount parameter (0-255)           
 SHCFFTID=                    0 / Applies only to SHC-compressed data            
+               
+                                                                 
+### World Coordinate System (WCS) keywords
+
+WCSNAME = 'Helioprojective-cartesian' / Name of coordinate system               
+LONPOLE =              180.000 / [deg] Native longitude of celestial pole       
+SPECSYS = 'TOPOCENT'           / Spectral coord. not corrected for S/C velocity  
+VELOSYS =              0.00000 / [m/s] Default for SPECSYS='TOPOCENT'           
                                                                                 
+CTYPE1  = 'FIT PARAMETER'      /  Type of 1st coordinate                        
+CNAME1  = 'Parameter'          /  Name of 1st coordinate                        
+CUNIT1  = '        '           /  Units for 1st coordinate (for CRVAL1, CDELT1)  
+CRVAL1  =              1.00000 /  [] 1st coordinate of reference point          
+CDELT1  =              0.00000 /  [] Increment of 1st coord at ref point        
+CRPIX1  =              1.00000 /  [pixel] 1st pixel index of reference point    
+PC1_1   =              1.00000 /  Default value, no rotation                    
+                                                                                
+CTYPE2  = 'HPLN-TAN'           /  Type of 2nd coordinate                        
+CNAME2  = 'Helioprojective longitude (Solar X) (Degenerate Dimension)' /  Name o  
+CUNIT2  = 'arcsec  '           /  Units for 2nd coordinate (for CRVAL2, CDELT2)  
+CRVAL2  =       -85.0371216134 /  [arcsec] 2nd coordinate of reference point    
+CDELT2  =        1.00000000000 /  [arcsec] Increment of 2nd coord at ref point  
+CRPIX2  =        1.00000000000 /  [pixel] 2nd pixel index of reference point    
+PC2_2   =       0.999394268335 /  Non-default value due to CROTA degrees S/C rol  
+PC2_3   =      0.0382112900591 /  Contribution of dim 3 to coord 2 due to roll  
+                                                                                
+CTYPE3  = 'HPLT-TAN'           /  Type of 3rd coordinate                        
+CNAME3  = 'Helioprojective latitude (Solar Y), increases towards Solar North' /  
+CUNIT3  = 'arcsec  '           /  Units for 3rd coordinate (for CRVAL2, CDELT2)  
+CRVAL3  =       -64.5173355286 /  [arcsec] 3rd coordinate of reference point    
+CDELT3  =        1.09800000000 /  [arcsec] Increment of 3rd coord at ref point  
+CRPIX3  =        512.500000000 /  [pixel] 3rd pixel index of reference point    
+PC3_2   =     -0.0316947273392 /  Contribution of dim 2 to coord 3 due to roll  
+PC3_3   =       0.999394268335 /  Non-default value due to CROTA degrees S/C rol  
+                                                                                
+CTYPE4  = 'UTC     '           / Type of 4th coordinate                         
+CNAME4  = 'Time    '           / Description of 4th coordinate                  
+CUNIT4  = 's       '           / Units for 4th coordinate (for CRVAL4, CDELT4)  
+CRVAL4  =       0.250000000000 / [s] 4th coord of ref point, relative to DATEREF  
+CDELT4  =        1.00000000000 / [s] Increment of 4th coord at ref point        
+CRPIX4  =              1.00000 / [pixel] 4th pixel index of reference point     
+PC4_4   =              1.00000 / Default value, no rotation                     
+PC4_2   =             10.00000 / Contribution of dim 2 to coord 4 due to roll  ; _optional, only for rasters_  
+
                                                                                 
 ### Auxiliary data and reference to bintab with variable keywords
 
