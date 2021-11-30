@@ -36,11 +36,11 @@ All fit parameters of all fit components combined, plus Chi-squared.
 
 SIMPLE  =                    T / Written by IDL:  Tue Jun  1 19:05:08 2021      
 BITPIX  =                  -32 / Real*4 (floating point)                        
-NAXIS   =                    4 / Number of dimensions                           ; _possibly 3_  
+NAXIS   =                    4 / Number of dimensions                           ; _3 for rasters_  
 NAXIS1  =                    5 / Number of fit parameters  
 NAXIS2  =                  160 / Number of slit positions (x)                   
 NAXIS3  =                  830 / Number of pixels along slit (y)                
-NAXIS4  =                    1 / Number of exposures per slit position (time)   ;  _optional_  
+NAXIS4  =                    1 / Number of exposures per slit position (time)   ; _optional, only present in sit-and-stare_  
 EXTEND  =                    T /  FITS dataset may contain extensions           
 DATE    = '2021-09-21T19:05:08' / Date and time of FITS file creation           ; _Date of creation of Level 3 file_  
 
@@ -130,61 +130,47 @@ PRTRBnna = Linear offset of parameter a (letter) for component nn in (Lambda = P
 PRCONnna = Indicates whether parameter a (letter) for component nn is constant  
 
 
-### Keywords valid for this HDU
-                                                                                
-**BTYPE   = ' '          / Type of data**                                   
-**BUNIT   = ' '         / Physical units of calibrated data**              
-NTOTPIX =              3698880 / Number of potentially usable pixels excl padded
-NSATPIX =                    0 / Number of fully saturated pixels in L1 file    
-NDATAPIX=              3698880 / Number of usable pixels excl padded/NaN/NSATPIX
-                                                                                
-PCT_DATA=              100.000 / NDATAPIX/NTOTPIX*100                           
-PCT_LOST=              0.00000 / NLOSTPIX/NTOTPIX*100                           
-PCT_SATP=              0.00000 / NSATPIX/ NTOTPIX*100                           
-            
-                                                                    
 ### World Coordinate System (WCS) keywords
 
 WCSNAME = 'Helioprojective-cartesian' / Name of coordinate system               
 LONPOLE =              180.000 / [deg] Native longitude of celestial pole       
-SPECSYS = 'TOPOCENT'           / Spectral coord. not corrected for S/C velocity 
+SPECSYS = 'TOPOCENT'           / Spectral coord. not corrected for S/C velocity  
 VELOSYS =              0.00000 / [m/s] Default for SPECSYS='TOPOCENT'           
                                                                                 
-CTYPE1  = 'FIT PARAMETER'           / Type of 1st coordinate                         
-CNAME1  = 'Parameter'         / Description of 1st coordinate                  
-CUNIT1  = '        '           / Units for 1st coordinate (for CRVAL1, CDELT1)  
-CRVAL1  =        1 / [] 1st coordinate of reference point         
-CDELT1  =     1 / [] Increment of 1st coord at ref point       
-CRPIX1  =              1.0000 / [pixel] 1st pixel index of reference point     
-PC1_1   =              1.00000 / Default value, no rotation                     
-                                                                             
-CTYPE2  = 'HPLN-TAN'           / Type of 2nd coordinate                         
-CNAME2  = 'Helioprojective longitude (Solar X), increases towards Solar West' / 
-CUNIT2  = 'arcsec  '           / Units for 2nd coordinate (for CRVAL2, CDELT2)  
-CRVAL2  =       -81.5164043137 / [arcsec] 2nd coordinate of reference point     
-CDELT2  =                    4 / [arcsec] Increment of 2nd coord at ref point   
-CRPIX2  =              80.5000 / [pixel] 2nd pixel index of reference point     
-**PC2_2   =       0.999714495423 / Non-default value due to CROTA degrees S/C roll**
-**PC2_3   =     0.00655892830316 / Contribution of dim 3 to coord 2 due to roll**   
+CTYPE1  = 'FIT PARAMETER'      /  Type of 1st coordinate                        
+CNAME1  = 'Parameter'          /  Name of 1st coordinate                        
+CUNIT1  = '        '           /  Units for 1st coordinate (for CRVAL1, CDELT1)  
+CRVAL1  =              1.00000 /  [] 1st coordinate of reference point          
+CDELT1  =              0.00000 /  [] Increment of 1st coord at ref point        
+CRPIX1  =              1.00000 /  [pixel] 1st pixel index of reference point    
+PC1_1   =              1.00000 /  Default value, no rotation                    
                                                                                 
-CTYPE3  = 'HPLT-TAN'           / Type of 3rd coordinate                         
-CNAME3  = 'Helioprojective latitude (Solar Y), increases towards Solar North' / 
-CUNIT3  = 'arcsec  '           / Units for 3rd coordinate (for CRVAL3, CDELT3)  
-CRVAL3  =       -65.8784495825 / [arcsec] 3rd coordinate of reference point     
-CDELT3  =        1.09800000000 / [arcsec] Increment of 3rd coord at ref point   
-CRPIX3  =              415.500 / [pixel] 3rd pixel index of reference point     
-**PC3_2   =     -0.0870458731478 / Contribution of dim 2 to coord 3 due to roll**   
-**PC3_3   =       0.999714495423 / Non-default value due to CROTA degrees S/C roll**
+CTYPE2  = 'HPLN-TAN'           /  Type of 2nd coordinate                        
+CNAME2  = 'Helioprojective longitude (Solar X) (Degenerate Dimension)' /  Name o  
+CUNIT2  = 'arcsec  '           /  Units for 2nd coordinate (for CRVAL2, CDELT2)  
+CRVAL2  =       -85.0371216134 /  [arcsec] 2nd coordinate of reference point    
+CDELT2  =        1.00000000000 /  [arcsec] Increment of 2nd coord at ref point  
+CRPIX2  =        1.00000000000 /  [pixel] 2nd pixel index of reference point    
+PC2_2   =       0.999394268335 /  Non-default value due to CROTA degrees S/C rol  
+PC2_3   =      0.0382112900591 /  Contribution of dim 3 to coord 2 due to roll  
+                                                                                
+CTYPE3  = 'HPLT-TAN'           /  Type of 3rd coordinate                        
+CNAME3  = 'Helioprojective latitude (Solar Y), increases towards Solar North' /  
+CUNIT3  = 'arcsec  '           /  Units for 3rd coordinate (for CRVAL2, CDELT2)  
+CRVAL3  =       -64.5173355286 /  [arcsec] 3rd coordinate of reference point    
+CDELT3  =        1.09800000000 /  [arcsec] Increment of 3rd coord at ref point  
+CRPIX3  =        512.500000000 /  [pixel] 3rd pixel index of reference point    
+PC3_2   =     -0.0316947273392 /  Contribution of dim 2 to coord 3 due to roll  
+PC3_3   =       0.999394268335 /  Non-default value due to CROTA degrees S/C rol  
                                                                                 
 CTYPE4  = 'UTC     '           / Type of 4th coordinate                         
-CNAME4  = 'Time (Degenerate Dimension)' / Description of 4th coordinate         
+CNAME4  = 'Time    '           / Description of 4th coordinate                  
 CUNIT4  = 's       '           / Units for 4th coordinate (for CRVAL4, CDELT4)  
-CRVAL4  =        799.850000000 / [s] 4th coord of ref point, relative to DATEREF
-CDELT4  =        1.00000000000 / [UTC] Degenerate dimension; default value      
+CRVAL4  =       0.250000000000 / [s] 4th coord of ref point, relative to DATEREF  
+CDELT4  =        1.00000000000 / [s] Increment of 4th coord at ref point        
 CRPIX4  =              1.00000 / [pixel] 4th pixel index of reference point     
 PC4_4   =              1.00000 / Default value, no rotation                     
-**PC4_2   =       -10.0000000000 / Contribution of dimension 2 to coordinate 4**    
-
+PC4_2   =             10.00000 / Contribution of dim 2 to coord 4 due to roll  ; _optional, only for rasters_  
 
 ### Study parameters valid for all Obs-HDUs in this file
 
