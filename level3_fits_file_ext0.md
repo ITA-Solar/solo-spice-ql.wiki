@@ -3,7 +3,7 @@
 - [Level 3 FITS file](#level-3-fits-file)
   * [Extension 0 - Fit components and parameters (Result)](#extension-0---fit-components-and-parameters--result-)
     + [Keywords](#keywords)
-    + [Keywords describing the whole ANA:](#keywords-describing-the-whole-ana-)
+    + [Keywords describing the whole ANA](#keywords-describing-the-whole-ana-)
     + [Keywords describing each component](#keywords-describing-each-component)
     + [Keywords describing each parameter in a component](#keywords-describing-each-parameter-in-a-component)
     + [Study parameters valid for all Obs-HDUs in this file](#study-parameters-valid-for-all-obs-hdus-in-this-file)
@@ -54,7 +54,7 @@ EXTNAML2= 'FLT02_Two Window_OB_ID_254_' /  Extension name in level 2 file
 FILENAL2= 'solo_L2_spice-n-sit_20210425T224556_V01_50331981-000.fits' /  Level 2 filename  
 
 
-### Keywords describing the whole ANA:
+### Keywords describing the whole ANA
 
 All elements of ANA:
 - Filename (string)
