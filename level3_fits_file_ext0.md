@@ -1,16 +1,16 @@
 # Level 3 FITS file
 
 - [Level 3 FITS file](#level-3-fits-file)
-  * [Extension 0 - Fit components and parameters](#extension-0---fit-components-and-parameters)
+  * [Extension 0 - Fit components and parameters (Result)](#extension-0---fit-components-and-parameters--result-)
     + [Keywords](#keywords)
-    + [Keywords valid for this HDU](#keywords-valid-for-this-hdu)
+    + [Keywords describing the whole ANA:](#keywords-describing-the-whole-ana-)
     + [Keywords describing each component](#keywords-describing-each-component)
     + [Keywords describing each parameter in a component](#keywords-describing-each-parameter-in-a-component)
-    + [World Coordinate System (WCS) keywords](#world-coordinate-system--wcs--keywords)
     + [Study parameters valid for all Obs-HDUs in this file](#study-parameters-valid-for-all-obs-hdus-in-this-file)
     + [Other keywords valid for all Obs-HDUs in this file](#other-keywords-valid-for-all-obs-hdus-in-this-file)
     + [STUDYFLG and its derived keywords](#studyflg-and-its-derived-keywords)
     + [Keywords valid for this HDU (WINDOW0_77.05)](#keywords-valid-for-this-hdu--window0-7705-)
+    + [World Coordinate System (WCS) keywords](#world-coordinate-system--wcs--keywords)
     + [Auxiliary data and reference to bintab with variable keywords](#auxiliary-data-and-reference-to-bintab-with-variable-keywords)
     + [Keywords describing processing steps](#keywords-describing-processing-steps)
     + [Hardware and software processing environment](#hardware-and-software-processing-environment)
@@ -18,8 +18,14 @@
     + [Solar Ephemeris Keywords](#solar-ephemeris-keywords)
     + [Keywords describing window placement on destretched detector](#keywords-describing-window-placement-on-destretched-detector)
     + [HISTORY and checksums](#history-and-checksums)
-  * [[[Extension 2 - xxx|level3_fits_file_ext2]]](#--extension-2---xxx-level3-fits-file-ext2--)
-  * [[[Extension 3 - xxx|level3_fits_file_ext3]]](#--extension-3---xxx-level3-fits-file-ext3--)
+  * [[[Extension 1 - Data|level3_fits_file_ext1]]](#--extension-1---data-level3-fits-file-ext1--)
+  * [[[Extension 2 - Lambda|level3_fits_file_ext2]]](#--extension-2---lambda-level3-fits-file-ext2--)
+  * [[[Extension 3 - Residuals|level3_fits_file_ext3]]](#--extension-3---residuals-level3-fits-file-ext3--)
+  * [[[Extension 4 - Weights|level3_fits_file_ext4]]](#--extension-4---weights-level3-fits-file-ext4--)
+  * [[[Extension 5 - Includes|level3_fits_file_ext5]]](#--extension-5---includes-level3-fits-file-ext5--)
+  * [[[Extension 6 - Constants|level3_fits_file_ext6]]](#--extension-6---constants-level3-fits-file-ext6--)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 
 ## Extension 0 - Fit components and parameters (Result)
