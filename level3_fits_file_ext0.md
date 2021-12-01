@@ -1,7 +1,7 @@
 # Level 3 FITS file
 
 - [Level 3 FITS file](#level-3-fits-file)
-  * [Extension 0 - Fit components and parameters (Result)](#extension-0---fit-components-and-parameters--result-)
+  * [Extension 0 - Results (Fit components and parameters)](#extension-0---fit-components-and-parameters--result-)
     + [Keywords](#keywords)
     + [Keywords describing the whole ANA](#keywords-describing-the-whole-ana-)
     + [Keywords describing each component](#keywords-describing-each-component)
@@ -28,7 +28,7 @@
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 
-## Extension 0 - Fit components and parameters (Result)
+## Extension 0 - Results (Fit components and parameters)
 
 All fit parameters of all fit components combined, plus Chi-squared.
 
