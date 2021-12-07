@@ -104,6 +104,7 @@ All elements of a component in ANA:
 
 CMPTYPnn = Type of Fit component nn ('Polynomial', 'Gauss', 'Broadened gauss', 'Voigt gauss', 'Chi-squared')  
 CMPNAMnn = Name of component nn  
+CMPSTRnn = Function string of component nn  
 CMPDESnn = Description of component nn  
 CMPMULnn = Indicates whether component nn is multiplicative  
 CMPINCnn = Indicates whether component nn is included in fit  
