@@ -30,7 +30,7 @@ This row is for date and time criteria for the file search. The user can enter a
 ### Third row
 This row is for location criteria for the file search. The last line `Search Directory` displays the resulting directories to be searched.
 * `Top directory`: Here the user can decide if the path saved in an environmental variable (e.g. SPICE_DATA) should be used as the top directory. Alternatively, the user can give a path directly, either by entering it in the field or by choosing it with the GUI provided when clicking on `Change`.
-* `Data Level`: Choose the data level you want to search (Level 0, 1 or 2).
+* `Data Level`: Choose the data level you want to search (Level 0, 1, 2 or 3).
 * `Use levelx in path`: If activated the subfolder levelx (with x being the level chosen) will appended to the top directory.
 * `Use Date-tree-structure in path`: If activated, subfolders are added to the search directory according to the given time window, the subfolders have the format `yyyy/mm/dd/`.
 * `Search subdirectories`: If activated, the search will be performed recurrently, i.e. all subdirectories of the search directory are searched. This may slow down the search significantly, depending on the number of subfolders.
