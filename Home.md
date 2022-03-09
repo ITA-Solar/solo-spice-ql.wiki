@@ -48,8 +48,13 @@ This will open a window, which lets you search your local hard disk for spice fi
 
 ## Data Analysis Software
 
-Coming soon:
 * SPICE wrapper for xcfit (Interactive line fitting)
+    * [[SPICE_DATA::xcfit_block|spice_data_xcfit_block]]
+    * Initial working version
+    ```
+    ana = spice_object->xcfit_block(window_index)
+    ```
+Coming soon:
 * “Masking” - averaging spectra over spatial regions (à la eis_mask_spectrum/pixel_mask_gui)
 
 
