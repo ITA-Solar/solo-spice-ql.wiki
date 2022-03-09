@@ -156,6 +156,11 @@ In general, all functionalities in the heritage routines will be preserved as fa
         ncolors = ncolors]
     ```
 * Interactive line fitting (xcfit)
+    * [[SPICE_DATA::xcfit_block|spice_data_xcfit_block]]
+    * Initial working version
+    ```
+    ana = spice_object->xcfit_block(window_index)
+    ```
 * “Masking” - averaging spectra over spatial regions (eis_mask_spectrum/pixel_mask_gui)
 * S/W assisting in organization of SPICE files on user’s computer (iris_ingest, iris_find_file)
     * Implemented
