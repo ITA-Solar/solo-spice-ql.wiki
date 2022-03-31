@@ -19,7 +19,7 @@ This can be in any format accepted by the ANYTIM suite of routines. For example,
 ### time_end
 This can be in any format accepted by the ANYTIM suite of routines. For example, '1-jan-2010', '2010-01-01 05:00'. This is the end of the time window to be searched.
 ### level
-Desired level of the data (0, 1 or 2 (default)).
+Desired level of the data (0, 1, 2 (default) or 3).
 ### top_dir
 Top directory in which the SPICE data lies. If not provided the path defined in $SPICE_DATA is searched.
 ### path_index
