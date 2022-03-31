@@ -1,15 +1,15 @@
 # SPICE_FIND_FILE
-This routine returns the name (or names) of SPICE raster files that correspond to the specified time. The logic for what filename(s) is returned is as follows.
+This routine returns the path(s) and name(s) of SPICE raster files that correspond to the specified time or lie within a given time window. The logic for what filename(s) is returned is as follows.
 
-If time lies between two files of the same sequence, the older one is returned. Otherwise, the file that is nearest time is returned.
+If only the start time is given, then the file closest to that time is returned or, if SEQUENCE keyword is set, all files with the same SPIOBSID as the file closest to that time are returned.
 
-The routine only checks the specified day and the previous day for the existence of files.
+If both, the end and start time are given, all files within the time window are returned or, if SEQUENCE keyword is set, all SPICE observations that have at least one file within the time window are returned.
 
 ## Syntax
 `Result = SPICE_FIND_FILE(time_start [, time_end=time_end] [, level=level] [, top_dir=top_dir] [, path_index=path_index] [, count_file=count_file] [, count_seq=count_seq] [, /sequence] [, /all] [, /no_level] [, /no_tree_struct] [, /search_subdir] [, /ignore_time ] )`
 
 ## Return Value
-A string or string array containing the full path to a SPICE file or files. If there are no matches, then an empty string is returned. If the keyword SEQUENCE is set, then a LIST is returned in which each element is a string or string array with paths to SPICE FITS files that belong to the same sequence.
+A string or string array containing the full path to a SPICE file or files. If there are no matches, then an empty string is returned. If the keyword SEQUENCE is set and time_end is provided, then a LIST is returned in which each element is a string or string array with paths to SPICE FITS files that belong to the same SPICE observation.
 
 ## Arguments
 ### time_start
@@ -29,7 +29,7 @@ Set this keyword to a named variable that receives an integer containing the num
 ### count_seq
 Set this keyword to a named variable that receives An integer containing the number of matching sequences, only non-zero if 'sequence' is set.
 ### sequence
-If set, then all files of the sequence that the found files belong to will be returned, i.e. the time window to be searched is expanded to include files outside of the given time window, but only sequences that have at least one file in the given time window are returned. If set and 'time_end' is provided, the returned value will be a LIST in which each element is a string or string array with paths to SPICE FITS files that belong to the same sequence.
+If set, then all files of the sequence that the found files belong to will be returned, i.e. the time window to be searched is expanded to include files outside of the given time window, but only sequences (= Spice observations) that have at least one file in the given time window are returned. If set and 'time_end' is provided, the returned value will be a LIST in which each element is a string or string array with paths to SPICE FITS files that belong to the same sequence.
 ### all
 If set, then all filenames for the specified day will be returned. Ignored if 'time_end' is provided or if 'no_tree_struct' or 'sequence' is set.
 ### no_level
