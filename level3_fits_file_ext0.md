@@ -30,10 +30,13 @@
 
 ## Extension 0 - Results (Fit components and parameters)
 
-All fit parameters of all fit components combined, plus Chi-squared.
 
-- Raster: Fit-parameter, X, Y
-- Sit-and_stare: Fit-parameter, X, Y, Time (NAXIS2 = 1)
+### Data cube
+
+- Raster: Fit-parameters, X, Y
+- Sit-and_stare: Fit-parameters, X, Y, Time (NAXIS2 = 1)
+
+Fit parameters include Chi-squared parameter as last parameter.
 
 
 ### Keywords
