@@ -21,9 +21,9 @@
 
 ### Data cube
 
-This extension contains the original data from the level 2 file, but rearranged so that XCFIT_BLOCK can read it. The dimensions are as following:
+This extension contains the original data from the level 2 file but is rearranged so that XCFIT_BLOCK can read it. The dimensions are as follows:
 
-- Lambda , X , Y , Time
+- Lambda, X, Y, Time
 
 
 ### Keywords
