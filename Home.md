@@ -198,6 +198,7 @@ Specialised routines for displaying secondary derived products such as temperatu
     ```
     spice_object->create_l3([window_index] [, approximated_slit=approximated_slit] [, no_fitting=no_fitting] [, no_widget=no_widget] )
     ```
+* [[Description of a level 3 SPICE FITS file|level3_fits_file]]
 
 
 ## For Developers
