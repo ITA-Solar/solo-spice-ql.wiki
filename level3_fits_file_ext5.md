@@ -25,9 +25,9 @@
 
 ### Data cube
 
-This extension contains the weights of each pixel. The dimensions are as follows:
+This extension contains the 'include' flags of each pixel. The dimensions are as follows:
 
-- Lambda, X, Y, Time
+- Fit components, X, Y, Time
 
 
 ### Keywords
