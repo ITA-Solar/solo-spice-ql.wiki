@@ -22,9 +22,9 @@
 
 ### Data cube
 
-This extension contains the wavelength for each pixel. The dimensions are as following:
+This extension contains the wavelength for each pixel. The dimensions are as follows:
 
-- Lambda , X , Y , Time
+- Lambda, X, Y, Time
 
 
 ### Keywords
