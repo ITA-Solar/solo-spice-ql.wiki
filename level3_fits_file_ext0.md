@@ -25,17 +25,17 @@
 
 ### Data cube
 
-This extension contains the results of the fit, performed by CFIT_BLOCK. Each parameter for each fit component is given for each pixel, where the dimensions are as following:
+This extension contains the results of the fit, performed by CFIT_BLOCK. Each parameter for each fit component is given for each pixel, where the dimensions are as follows:
 
 - Raster: Fit-parameters + Chi^2, X, Y
 - Sit-and_stare: Fit-parameters + Chi^2, X, Y, Time (where NAXIS2 = 1)
 
-Fit parameters include Chi-squared parameter as last parameter.
+Fit parameters include the Chi-squared parameter as the last parameter.
 
 
 ### Keywords
 
-In this extension's header all keywords from the level 2 file are also included. However, we describe here only the keywords that were added or edited in the process of creating the level 3 file. Click here to view a [[level 2 SPICE FITS file|level2_fits_file]].
+All keywords from the level 2 file are included in this extension's header. However, we describe here only the keywords that were added or edited in the process of creating the level 3 file. Click here to view a [[level 2 SPICE FITS file|level2_fits_file]].
 
 EXTNAME = 'Results of ANA for OBS 50331981-000_01' /  Extension name            
 FILENAME= 'solo_L3_spice-n-sit_20210425T224556_V01_50331981-000.fits' /  Filename  
@@ -56,12 +56,12 @@ COMPCNT = Number of fit components
 All datacubes belonging to the ANA:
 - Result (fit parameters + Chi^2 , X , Y , time) (in this extension)
 - Fit (struct, number of fit components) (as keywords in this extension)
-- Data (lambda , X , Y , time)
+- Data (lambda, X, Y, time)
 - Lambda (lambda , X , Y , time)
 - Residual (lambda , X , Y , time)
 - Weights (lambda , X , Y , time)
-- Include (fit components , X , Y , time)
-- Const (fit parameters , X , Y , time)
+- Include (fit components, X, Y, time)
+- Const (fit parameters, X, Y, time)
 
 RESEXT   = Name of result extension  
 DATAEXT  = Name of data input extension  
@@ -79,7 +79,7 @@ CMPNAMnn = Name of component nn
 CMPSTRnn = Function string of component nn  
 CMPDESnn = Description of component nn  
 CMPMULnn = Indicates whether component nn is multiplicative  
-CMPINCnn = Indicates whether component nn is included in fit  
+CMPINCnn = Indicates whether component nn is included in the fit  
 PARCNTnn = Number of parameters for component nn ((n+1) for polynomials of order n, 3 for Gauss, 5 for broadened gauss, 4 for Voigt gauss, 1 for Chi-squared)  
 
 
