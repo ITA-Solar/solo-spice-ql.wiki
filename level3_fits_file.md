@@ -13,14 +13,14 @@ spice_object = spice_object(spice_file)
 spice_object->create_l3(window_index)
 ```
 
-The procedure opens XCFIT_BLOCK with the result. The FIT components and its parameters can be edited/adjusted by the user in XCFIT_BLOCK. The level 3 file is then saved into the directory $SPICE_DATA/level3/
+The procedure opens XCFIT_BLOCK with the result. The FIT components and its parameters can be edited/adjusted by the user in XCFIT_BLOCK. The level 3 file is then saved into the directory $SPICE_DATA/level3/.
 
 
 ## Reading a level 3 FITS file
 
 The easiest way to read and view a level 3 SPICE FITS file is by using [[SPICE_XFILES|spice_xfiles]]. You can search for level 3 files and by selecting one, XCFIT_BLOCK is opened.
 
-Alternatively, you can read a file also with the function [[FITS2ANA|fits2ana]] which returns an array of analysis structures. One per window.
+Alternatively, you can read a file also with the function [[FITS2ANA|fits2ana]] which returns an array of analysis structures, one per window.
 
 
 ## Structure of a level 3 SPICE FITS file
