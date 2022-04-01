@@ -20,8 +20,8 @@
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 
-## Extension 0 - Results (Fit components and parameters)
-## [[Extension 1 - Data|level3_fits_file_ext1]]
+## [[Extension 0 - Results (Fit components and parameters)|level3_fits_file_ext0]]
+## Extension 1 - Data
 
 
 ### Data cube
