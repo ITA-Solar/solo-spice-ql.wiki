@@ -25,7 +25,7 @@
 
 ### Data cube
 
-This extension contains the 'include' flags of each pixel. The dimensions are as follows:
+This extension contains the 'include' flags of each pixel and fit component. The dimensions are as follows:
 
 - Fit components, X, Y, Time
 
