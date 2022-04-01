@@ -35,8 +35,8 @@
 
 This extension contains the results of the fit, performed by CFIT_BLOCK. Each parameter for each fit component is given for each pixel, where the dimensions are as following:
 
-- Raster: Fit-parameters, X, Y
-- Sit-and_stare: Fit-parameters, X, Y, Time (where NAXIS2 = 1)
+- Raster: Fit-parameters + Chi^2, X, Y
+- Sit-and_stare: Fit-parameters + Chi^2, X, Y, Time (where NAXIS2 = 1)
 
 Fit parameters include Chi-squared parameter as last parameter.
 
