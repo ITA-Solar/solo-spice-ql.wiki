@@ -23,9 +23,9 @@
 
 ### Data cube
 
-This extension contains the residuals of the fit compared to the original data for each pixel. The dimensions are as following:
+This extension contains the residuals of the fit compared to the original data for each pixel. The dimensions are as follows:
 
-- Lambda , X , Y , Time
+- Lambda, X, Y, Time
 
 
 ### Keywords
