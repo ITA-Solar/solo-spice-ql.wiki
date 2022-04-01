@@ -22,7 +22,7 @@
 
 ### Data cube
 
-This extension contains the original data from the level 2 file, but rearranged so that XCFIT_BLOCK can read it. The dimensions are as following:
+This extension contains the wavelength for each pixel. The dimensions are as following:
 
 - Lambda , X , Y , Time
 
