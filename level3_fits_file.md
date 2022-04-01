@@ -29,15 +29,15 @@ The following links describe the level 3 specific keywords.
 
 ### [[Extension 0 - Results (Fit components and parameters)|level3_fits_file_ext0]]
 ### [[Extension 1 - Data|level3_fits_file_ext1]]
-## [[Extension 2 - Lambda|level3_fits_file_ext2]]
-## [[Extension 3 - Residuals|level3_fits_file_ext3]]
-## [[Extension 4 - Weights|level3_fits_file_ext4]]
-## [[Extension 5 - Includes|level3_fits_file_ext5]]
-## [[Extension 6 - Constants|level3_fits_file_ext6]]
+### [[Extension 2 - Lambda|level3_fits_file_ext2]]
+### [[Extension 3 - Residuals|level3_fits_file_ext3]]
+### [[Extension 4 - Weights|level3_fits_file_ext4]]
+### [[Extension 5 - Includes|level3_fits_file_ext5]]
+### [[Extension 6 - Constants|level3_fits_file_ext6]]
 
 
 ## Structure of a level 2 SPICE FITS file
 
 The following link contains the main header of level 2 SPICE FITS file.
 
-### [[[Level 2 FITS file|level2_fits_file]]
+### [[Level 2 FITS file|level2_fits_file]]
