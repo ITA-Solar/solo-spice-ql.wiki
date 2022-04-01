@@ -1,5 +1,32 @@
 # Level 3 FITS file
 
+A level 3 SPICE FITS file consists of 7 extensions per window. All data cubes are required to recreate the analysis structure which is used as input to XCFIT_BLOCK. The keyword header of the first extension (Results) contain all the level 2 keywords describing the data plus level 3 specific keywords. Some of the level 2 keywords were adapted to the level 3 data cubes, such as WCS keywords. 
+
+
+## Creating level 3 FITS files
+
+A level 3 SPICE FITS file can be generated automatically using the following SPICE_DATA method:
+
+[[SPICE_DATA::create_l3|spice_data_create_l3]]
+```
+spice_object = spice_object(spice_file)
+spice_object->create_l3(window_index)
+```
+
+The procedure opens XCFIT_BLOCK with the result. The FIT components and its parameters can be edited/adjusted by the user in XCFIT_BLOCK. The level 3 file is then saved into the directory $SPICE_DATA/level3/
+
+
+## Reading a level 3 FITS file
+
+The easiest way to read and view a level 3 SPICE FITS file is by using [[SPICE_XFILES|spice_xfiles]]. You can search for level 3 files and by selecting one, XCFIT_BLOCK is opened.
+
+Alternatively, you can read a file also with the function [[FITS2ANA|fits2ana]] which returns an array of analysis structures. One per window.
+
+
+## Structure of a level 3 SPICE FITS file
+
+The following links describe the level 3 specific keywords.
+
 ## [[Extension 0 - Results (Fit components and parameters)|level3_fits_file_ext0]]
 ## [[Extension 1 - Data|level3_fits_file_ext1]]
 ## [[Extension 2 - Lambda|level3_fits_file_ext2]]
