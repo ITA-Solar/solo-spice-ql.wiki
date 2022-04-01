@@ -38,6 +38,6 @@ The following links describe the level 3 specific keywords.
 
 ## Structure of a level 2 SPICE FITS file
 
-The following link contains the main header of level 2 SPICE FITS file.
+The following link contains the main header of a level 2 SPICE FITS file.
 
 ### [[Level 2 FITS file|level2_fits_file]]
