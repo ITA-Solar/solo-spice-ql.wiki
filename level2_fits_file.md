@@ -1,6 +1,7 @@
 # Level 2 FITS file
 
-solo_L2_spice-n-ras_20220326T031318_V01_100663899-000.fits
+Keywords taken from the main header of the file:
+`solo_L2_spice-n-ras_20220326T031318_V01_100663899-000.fits`.
 
 SIMPLE  =                    T / Written by IDL:  Wed Mar 30 18:10:01 2022      
 BITPIX  =                  -32 / Real*4 (floating point)                        
