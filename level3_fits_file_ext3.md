@@ -1,13 +1,13 @@
-# Level 3 FITS file
+# Level 3 FITS file - Extension 3 (Residuals)
 
-- [Level 3 FITS file](#level-3-fits-file)
+- [Level 3 FITS file - Extension 3 (Residuals)](#level-3-fits-file---extension-3--residuals-)
   * [[[Extension 0 - Results (Fit components and parameters)|level3_fits_file_ext0]]](#--extension-0---results--fit-components-and-parameters--level3-fits-file-ext0--)
-  * [Extension 1 - Data](#extension-1---data)
+  * [[[Extension 1 - Data|level3_fits_file_ext1]]](#--extension-1---data-level3-fits-file-ext1--)
+  * [[[Extension 2 - Lambda|level3_fits_file_ext2]]](#--extension-2---lambda-level3-fits-file-ext2--)
+  * [Extension 3 - Residuals](#extension-3---residuals)
     + [Data cube](#data-cube)
     + [Keywords](#keywords)
     + [World Coordinate System (WCS) keywords](#world-coordinate-system--wcs--keywords)
-  * [[[Extension 2 - Lambda|level3_fits_file_ext2]]](#--extension-2---lambda-level3-fits-file-ext2--)
-  * [[[Extension 3 - Residuals|level3_fits_file_ext3]]](#--extension-3---residuals-level3-fits-file-ext3--)
   * [[[Extension 4 - Weights|level3_fits_file_ext4]]](#--extension-4---weights-level3-fits-file-ext4--)
   * [[[Extension 5 - Includes|level3_fits_file_ext5]]](#--extension-5---includes-level3-fits-file-ext5--)
   * [[[Extension 6 - Constants|level3_fits_file_ext6]]](#--extension-6---constants-level3-fits-file-ext6--)
