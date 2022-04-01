@@ -1,6 +1,6 @@
-# Level 3 FITS file
+# Level 3 FITS file - Extension 1 (Data)
 
-- [Level 3 FITS file](#level-3-fits-file)
+- [Level 3 FITS file - Extension 1 (Data)](#level-3-fits-file---extension-1--data-)
   * [[[Extension 0 - Results (Fit components and parameters)|level3_fits_file_ext0]]](#--extension-0---results--fit-components-and-parameters--level3-fits-file-ext0--)
   * [Extension 1 - Data](#extension-1---data)
     + [Data cube](#data-cube)
