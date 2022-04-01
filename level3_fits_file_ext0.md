@@ -104,9 +104,9 @@ NWIN_L2 =                    4 / Total number of windows (incl. db and int win)
                                                                                 
 ### Keywords valid for this HDU (WINDOW0_77.05)
                                                                                 
-**BTYPE   = ' '          / Type of data**                                   
-**UCD     = ' ' / Unified Content Descriptors v1.23**           
-**BUNIT   = ' '         / Physical units of calibrated data**              
+BTYPE   = ' '          / Type of data                                   
+UCD     = ' ' / Unified Content Descriptors v1.23           
+BUNIT   = ' '         / Physical units of calibrated data              
 
                                                                  
 ### World Coordinate System (WCS) keywords
