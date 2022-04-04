@@ -27,7 +27,7 @@ If $SPICE_DATA or 'top_dir' contains multiple paths, then this keyword allows yo
 ### count_file
 Set this keyword to a named variable that receives an integer containing the number of matching files.
 ### count_seq
-Set this keyword to a named variable that receives An integer containing the number of matching sequences, only non-zero if 'sequence' is set.
+Set this keyword to a named variable that receives an integer containing the number of matching sequences, only non-zero if 'sequence' is set.
 ### sequence
 If set, then all files of the sequence that the found files belong to will be returned, i.e. the time window to be searched is expanded to include files outside of the given time window, but only sequences (= Spice observations) that have at least one file in the given time window are returned. If set and 'time_end' is provided, the returned value will be a LIST in which each element is a string or string array with paths to SPICE FITS files that belong to the same sequence.
 ### all
