@@ -1,6 +1,6 @@
 # FITS2ANA
 
-FITS2ANA reads a FITS file and returns ana structure(s). The input FITS file must contain all the necessary extensions and keywords. ANA2FITS creates the correct FITS files. An ANA structure is used by e.g. XCFIT_BLOCK, it is created by e.g. MK_ANALYSIS.
+FITS2ANA reads a FITS file and returns ana structure(s). The input FITS file must contain all the necessary extensions and keywords. [[ANA2FITS|ana2fits]] creates the correct FITS files. An ANA structure is used by e.g. XCFIT_BLOCK, it is created by e.g. MK_ANALYSIS.
 
 ## Syntax
 `anas = fits2ana(fitsfile [ ,titles=titles])`
