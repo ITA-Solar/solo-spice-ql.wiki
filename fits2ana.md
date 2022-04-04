@@ -14,4 +14,4 @@ Name and path to a FITS file (e.g. SPICE level 3 file)
 
 ## Keywords
 ### titles
-Set this keyword to a named variable that receives the keyword EXTNAML2 for each window in a string array.
+Set this keyword to a named variable that receives the keyword EXTNAML2 for each window in a string array. The strings will be empty if this keyword does not exist.
