@@ -53,16 +53,6 @@ ANALABEL = Label of ANA
 ANAHISTO = History of ANA  
 COMPCNT = Number of fit components
 
-All datacubes belonging to the ANA:
-- Result (fit parameters + Chi^2 , X , Y , time) (in this extension)
-- Fit (struct, number of fit components) (as keywords in this extension)
-- Data (lambda, X, Y, time)
-- Lambda (lambda , X , Y , time)
-- Residual (lambda , X , Y , time)
-- Weights (lambda , X , Y , time)
-- Include (fit components, X, Y, time)
-- Const (fit parameters, X, Y, time)
-
 RESEXT   = Name of result extension  
 DATAEXT  = Name of data input extension  
 LAMBDEXT = Name of lambda extension  
