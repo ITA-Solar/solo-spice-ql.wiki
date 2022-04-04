@@ -27,7 +27,7 @@ setenv SPICE_DATA "~/spice_data"
 ```
 Update SolarSoft to include the SPICE tools:
 ```
-ssw_upgrade, /so, /spice, iris, /spawn
+ssw_upgrade, /so, /spice, /iris, /spawn
 ```
 
 
