@@ -17,6 +17,7 @@ terje.fredvik@astro.uio.no
 - [File Management Utilities](#file-management-utilities)
 - [Currently Planned Software](#currently-planned-software)
 - [Level 3 Data Products](#level-3-data-products)
+- [SPICE unspecific tools](#spice-unspecific-tools)
 - [For Developers](#for-developers)
 
 ## Setup
