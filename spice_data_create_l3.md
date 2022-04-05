@@ -10,7 +10,7 @@ A FITS file under $SPICE_DATA/level3/
 
 ## Arguments
 ### window_index
-A scalar integer, giving the index of the window to be analysed. Default is all windows.
+A scalar integer or an array of integers, giving the index/indices of the window(s) to be analysed. Default is all windows.
 
 ## Keywords
 ### approximated_slit
