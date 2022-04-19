@@ -83,6 +83,7 @@ IDL> obj->help
 ## File Management Utilities
 
 There are several useful tools to manage SPICE files:
+* [[SPICE_WGET_FILES|spice_wget_files]]: This tool mirrors SPICE FITS files from Oslo and cleans up any old files no longer on the server.
 * [[SPICE_INGEST|spice_ingest]]: This tool will move your downloaded SPICE FITS files to the appropriate location in your $SPICE_DATA path.
 * [[SPICE_INGEST_REORDER|spice_ingest_reorder]]: This routine can be used to reorder your SPICE files.
 * [[SPICE_FIND_FILE|spice_find_file]]: This program is also used by [[SPICE_XFILES|spice_xfiles]]. It is a very flexible tool to search for files on your local hard drive.
