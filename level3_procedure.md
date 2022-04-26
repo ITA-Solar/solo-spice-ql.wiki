@@ -4,14 +4,14 @@
 - [Level 3 FITS file creation procedure](#level-3-fits-file-creation-procedure)
   * [Public wikipage](#public-wikipage)
   * [Overview of procedure](#overview-of-procedure)
-  * [1: Preparing data cube](#1--preparing-data-cube)
-  * [2: Generating initial fit parameters (adef)](#2--generating-initial-fit-parameters--adef-)
-  * [3: Create an ANA structure](#3--create-an-ana-structure)
-  * [4: Fitting parameters to data (optional)](#4--fitting-parameters-to-data--optional-)
-  * [5: Calling XCFIT_BLOCK (optional)](#5--calling-xcfit-block--optional-)
-  * [6: Create FITS headers](#6--create-fits-headers)
-  * [7: Write FITS file](#7--write-fits-file)
-  * [8: Move file to correct place](#8--move-file-to-correct-place)
+  * [1: Preparing data cube](https://github.com/ITA-Solar/solo-spice-ql/wiki/level3_procedure#1-preparing-data-cube)
+  * [2: Generating initial fit parameters (adef)](https://github.com/ITA-Solar/solo-spice-ql/wiki/level3_procedure#2-generating-initial-fit-parameters-adef)
+  * [3: Create an ANA structure](https://github.com/ITA-Solar/solo-spice-ql/wiki/level3_procedure#3-create-an-ana-structure)
+  * [4: Fitting parameters to data (optional)](https://github.com/ITA-Solar/solo-spice-ql/wiki/level3_procedure#4-fitting-parameters-to-data-optional)
+  * [5: Calling XCFIT_BLOCK (optional)](https://github.com/ITA-Solar/solo-spice-ql/wiki/level3_procedure#5-calling-xcfit_block-optional)
+  * [6: Create FITS headers](https://github.com/ITA-Solar/solo-spice-ql/wiki/level3_procedure#6-create-fits-headers)
+  * [7: Write FITS file](https://github.com/ITA-Solar/solo-spice-ql/wiki/level3_procedure#7-write-fits-file)
+  * [8: Move file to correct place](https://github.com/ITA-Solar/solo-spice-ql/wiki/level3_procedure#8-move-file-to-correct-place)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
