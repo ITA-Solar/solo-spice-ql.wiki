@@ -70,10 +70,25 @@ Second part : [generate_adef](https://github.com/ITA-Solar/solo-spice-ql/blob/de
 - procedure `mk_comp_poly` is used to create parameter components for fit.
 
 
-## 3: Fitting parameters to data
+## 3: Create an ANA structure
+
+[spice_data::xcfit_block](https://github.com/ITA-Solar/solo-spice-ql/blob/a0ec80d47fe1f1191752a76f0b9fc2a3959bd546/objects/spice_data__define.pro#L188).
+
+```
+  ana = mk_analysis(LAMbda, DAta, WeighTS, adef, MISS, RESULT, RESIDual, INCLUDE, CONST)
+```
+
+
+
+## 4: Fitting parameters to data )(optional)
 
 This is done using cfit_block in [spice_data::xcfit_block](https://github.com/ITA-Solar/solo-spice-ql/blob/a0ec80d47fe1f1191752a76f0b9fc2a3959bd546/objects/spice_data__define.pro#L195).
 
 ```
   cfit_block, analysis=ana, quiet=quiet, /double, /x_face, smart=1
 ```
+
+
+## 5: Calling XCFIT_BLOCK (optional)
+
+The ANA structure is then used to call xcfit_block, where the user can inspect and edit the results.
