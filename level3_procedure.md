@@ -67,4 +67,4 @@ Second part : [generate_adef](https://github.com/ITA-Solar/solo-spice-ql/blob/de
 
 - Gauss peaks are estimated with procedure `gt_peaks`.
 - Other parameters are calculated between line 50 and 75.
-- procedure 'mk_comp_poly' is used to create parameter components for fit.
+- procedure `mk_comp_poly` is used to create parameter components for fit.
