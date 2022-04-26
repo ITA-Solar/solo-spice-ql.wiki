@@ -47,4 +47,11 @@ spice_object->create_l3, window_index, approximated_slit=approximated_slit, no_f
 
 ## Preparing data cube
 
-The first thing to do before creating level 3 files, is to prepare the data cube, so that cfit_block can read it. This happens in the method [spice_data::xcfit_block](https://github.com/ITA-Solar/solo-spice-ql/blob/a0ec80d47fe1f1191752a76f0b9fc2a3959bd546/objects/spice_data__define.pro#L142)
+The first thing to do before creating level 3 files, is to prepare the data cube, so that cfit_block can read it. This happens in the method [spice_data::xcfit_block](https://github.com/ITA-Solar/solo-spice-ql/blob/a0ec80d47fe1f1191752a76f0b9fc2a3959bd546/objects/spice_data__define.pro#L142) between **line 142 and 174**.
+
+This involves transposing the data cube so that lambda is in the first dimension.
+
+
+## Generating initial fit parameters (adef)
+
+[spice_data::xcfit_block](https://github.com/ITA-Solar/solo-spice-ql/blob/a0ec80d47fe1f1191752a76f0b9fc2a3959bd546/objects/spice_data__define.pro#L176) between **line 176 and 182**. And in [generate_adef](https://github.com/ITA-Solar/solo-spice-ql/blob/develop/utils/generate_adef.pro).
