@@ -6,3 +6,45 @@ I created a few wikipages about level 3 FITS files. They are all linked from thi
 
 [[Description of a level 3 SPICE FITS file|level3_fits_file]]
 
+
+## Overview of procedure
+
+```
+spice_object->create_l3, window_index, approximated_slit=approximated_slit, no_fitting=no_fitting, no_widget=no_widget
+
+  for iwindow=0,N_ELEMENTS(window_index)-1 do begin
+
+    ana = spice_object->xcfit_block(window_index[iwindow], approximated_slit=approximated_slit, no_fitting=no_fitting, $
+      no_widget=no_widget)
+    if size(ana, /type) NE 8 then continue
+
+    if iwindow gt 0 then extension=1 else extension=0
+
+    headers = spice_ana2fitshdr(ana, header_l2=spice_object->get_header(window_index[iwindow], /string), $
+      extension=extension, filename_l3=filename_l3, n_windows=N_ELEMENTS(window_index), $
+      HISTORY=HISTORY, LAMBDA=LAMBDA, INPUT_DATA=INPUT_DATA, WEIGHTS=WEIGHTS, $
+      FIT=FIT, RESULT=RESULT, RESIDUAL=RESIDUAL, INCLUDE=INCLUDE, $
+      CONST=CONST, FILENAME_ANA=FILENAME_ANA, DATASOURCE=DATASOURCE, $
+      DEFINITION=DEFINITION, MISSING=MISSING, LABEL=LABEL)
+
+    if iwindow eq 0 then file = filepath(filename_l3, /tmp)
+
+    writefits, file, RESULT, *headers[0], append=extension
+    writefits, file, INPUT_DATA, *headers[1], /append
+    writefits, file, LAMBDA, *headers[2], /append
+    writefits, file, RESIDUAL, *headers[3], /append
+    writefits, file, WEIGHTS, *headers[4], /append
+    writefits, file, INCLUDE, *headers[5], /append
+    writefits, file, CONST, *headers[6], /append
+
+    d= readfits(file,h)
+
+  endfor ; iwindow=0,N_ELEMENTS(window_index)-1
+
+  spice_ingest, file, destination=destination, file_moved=file_moved, files_found=files_found, /force
+```
+
+
+## Preparing data cube
+
+The first thing to do before creating level 3 files, is to prepare the data cube, so that cfit_block can read it. This happens in the method spice_data::xcfit_block
