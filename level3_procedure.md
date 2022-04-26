@@ -45,14 +45,14 @@ spice_object->create_l3, window_index, approximated_slit=approximated_slit, no_f
 ```
 
 
-## Preparing data cube
+## 1: Preparing data cube
 
 The first thing to do before creating level 3 files, is to prepare the data cube, so that cfit_block can read it. This happens in the method [spice_data::xcfit_block](https://github.com/ITA-Solar/solo-spice-ql/blob/a0ec80d47fe1f1191752a76f0b9fc2a3959bd546/objects/spice_data__define.pro#L142) between **line 142 and 174**.
 
 This involves transposing the data cube so that lambda is in the first dimension.
 
 
-## Generating initial fit parameters (adef)
+## 2: Generating initial fit parameters (adef)
 
 First part : [spice_data::xcfit_block](https://github.com/ITA-Solar/solo-spice-ql/blob/a0ec80d47fe1f1191752a76f0b9fc2a3959bd546/objects/spice_data__define.pro#L176) between **line 176 and 182**. 
 
@@ -68,3 +68,12 @@ Second part : [generate_adef](https://github.com/ITA-Solar/solo-spice-ql/blob/de
 - Gauss peaks are estimated with procedure `gt_peaks`.
 - Other parameters are calculated between line 50 and 75.
 - procedure `mk_comp_poly` is used to create parameter components for fit.
+
+
+## 3: Fitting parameters to data
+
+This is done using cfit_block in [spice_data::xcfit_block](https://github.com/ITA-Solar/solo-spice-ql/blob/a0ec80d47fe1f1191752a76f0b9fc2a3959bd546/objects/spice_data__define.pro#L195).
+
+```
+  cfit_block, analysis=ana, quiet=quiet, /double, /x_face, smart=1
+```
