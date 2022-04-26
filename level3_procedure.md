@@ -54,4 +54,13 @@ This involves transposing the data cube so that lambda is in the first dimension
 
 ## Generating initial fit parameters (adef)
 
-[spice_data::xcfit_block](https://github.com/ITA-Solar/solo-spice-ql/blob/a0ec80d47fe1f1191752a76f0b9fc2a3959bd546/objects/spice_data__define.pro#L176) between **line 176 and 182**. And in [generate_adef](https://github.com/ITA-Solar/solo-spice-ql/blob/develop/utils/generate_adef.pro).
+First part : [spice_data::xcfit_block](https://github.com/ITA-Solar/solo-spice-ql/blob/a0ec80d47fe1f1191752a76f0b9fc2a3959bd546/objects/spice_data__define.pro#L176) between **line 176 and 182**. 
+
+```
+  detector = self->get_header_info('DETECTOR', window_index)
+  widmin_pixels = (detector EQ 'SW') ? 7.8 : 9.4 ;; Fludra et al., A&A Volume 656, 2021
+  widmin = widmin_pixels * self->get_header_info('CDELT3', window_index)
+```
+
+
+Second part : [generate_adef](https://github.com/ITA-Solar/solo-spice-ql/blob/develop/utils/generate_adef.pro).
