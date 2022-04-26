@@ -64,3 +64,7 @@ First part : [spice_data::xcfit_block](https://github.com/ITA-Solar/solo-spice-q
 
 
 Second part : [generate_adef](https://github.com/ITA-Solar/solo-spice-ql/blob/develop/utils/generate_adef.pro).
+
+- Gauss peaks are estimated with procedure `gt_peaks`.
+- Other parameters are calculated between line 50 and 75.
+- procedure 'mk_comp_poly' is used to create parameter components for fit.
