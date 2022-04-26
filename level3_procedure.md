@@ -1,5 +1,21 @@
 # Level 3 FITS file creation procedure
 
+
+- [Level 3 FITS file creation procedure](#level-3-fits-file-creation-procedure)
+  * [Public wikipage](#public-wikipage)
+  * [Overview of procedure](#overview-of-procedure)
+  * [1: Preparing data cube](#1--preparing-data-cube)
+  * [2: Generating initial fit parameters (adef)](#2--generating-initial-fit-parameters--adef-)
+  * [3: Create an ANA structure](#3--create-an-ana-structure)
+  * [4: Fitting parameters to data (optional)](#4--fitting-parameters-to-data--optional-)
+  * [5: Calling XCFIT_BLOCK (optional)](#5--calling-xcfit-block--optional-)
+  * [6: Create FITS headers](#6--create-fits-headers)
+  * [7: Write FITS file](#7--write-fits-file)
+  * [8: Move file to correct place](#8--move-file-to-correct-place)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
+
 ## Public wikipage
 
 I created a few wikipages about level 3 FITS files. They are all linked from this start page:
