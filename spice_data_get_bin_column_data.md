@@ -10,4 +10,4 @@ Array of structure of type:
 
 ## Arguments
 ### tags
-One or more column tags (e.g. 'MIRRPOS'). If not provided, all columns will be returned.
+One or more column tags (e.g. 'MIRRPOS') as a scalar string or string array. If not provided, all columns will be returned.
