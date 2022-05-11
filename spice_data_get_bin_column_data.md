@@ -1,13 +1,14 @@
-# SPICE_DATA::get_bin_column_data
-This method returns the content of one or more columns found in the binary extension table. If the given tag does not exist, the same structure is returned with empty strings.
+# SPICE_DATA::get_bintable_data
+This method returns the content of one or more columns found in the binary extension table. If the given tag does not exist, the same structure is returned with empty fields, except the tag 'TTYPE' is populated with the provided ttype. When requesting the data of only one TTYPE, one can set the keyword VALUES_ONLY to receive the data only as an array, instead of the structure.
 
 ## Syntax
-`data = Obj->get_bin_column_data([tags])`
+`data = Obj->get_bintable_data([ttypes] [, /values_only])`
 
 ## Return Value
-Array of structure of type:
-`{wcsn:'', form:'', type:'', dim:'', unit:'', unit_desc:'', dmin:'', dmax:'', desc:'', values:ptr_new()}`
+array of structure of type:
+`{wcsn:'', tform:'', ttype:'', tdim:'', tunit:'', tunit_desc:'', tdmin:'', tdmax:'', tdesc:'', extension:'', values:ptr_new()}`
+or the data only, i.e. an array of numbers.
 
 ## Arguments
-### tags
+### ttypes
 One or more column tags (e.g. 'MIRRPOS') as a scalar string or string array. If not provided, all columns will be returned.
