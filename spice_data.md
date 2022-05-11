@@ -23,7 +23,7 @@ IDL> obj->help
 * [[SPICE_DATA::descale_array|spice_data_descale_array]]
 * [[SPICE_DATA::get_window_index|spice_data_get_window_index]]
 * [[SPICE_DATA::get_window_position|spice_data_help]]
-* [[SPICE_DATA::get_header_keyword|spice_data_help]]
+* [[SPICE_DATA::get_header_keyword|spice_data_get_header_keyword]]
 * [[SPICE_DATA::get_header|spice_data_help]]
 * [[SPICE_DATA::get_number_windows|spice_data_help]]
 * [[SPICE_DATA::get_title|spice_data_help]]
