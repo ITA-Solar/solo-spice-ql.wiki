@@ -61,4 +61,4 @@ IDL> obj->help
 * [[SPICE_DATA::read_file|spice_data_help]]
 * [[SPICE_DATA::get_filename|spice_data_help]]
 * [[SPICE_DATA::get_bintable_ttypes |spice_data_get_bintable_ttypes]]
-* [[SPICE_DATA::get_bin_column_data|spice_data_get_bin_column_data]]
+* [[SPICE_DATA::get_bintable_data|spice_data_get_bintable_data]]
