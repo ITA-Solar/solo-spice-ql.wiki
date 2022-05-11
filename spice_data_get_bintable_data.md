@@ -5,10 +5,14 @@ This method returns the content of one or more columns found in the binary exten
 `data = Obj->get_bintable_data([ttypes] [, /values_only])`
 
 ## Return Value
-array of structure of type:
-`{wcsn:'', tform:'', ttype:'', tdim:'', tunit:'', tunit_desc:'', tdmin:'', tdmax:'', tdesc:'', extension:'', values:ptr_new()}`
+array of structure of type:  
+`{wcsn:'', tform:'', ttype:'', tdim:'', tunit:'', tunit_desc:'', tdmin:'', tdmax:'', tdesc:'', extension:'', values:ptr_new()}`  
 or the data only, i.e. an array of numbers.
 
 ## Arguments
 ### ttypes
-One or more column tags (e.g. 'MIRRPOS') as a scalar string or string array. If not provided, all columns will be returned.
+One or more column TTYPES (e.g. 'MIRRPOS') as a scalar string or string array. If not provided, all columns will be returned.
+
+## Keywords
+### values_only
+If set then only the values in the binary table extension is returned as an array, not the default output structure with metadata. This keyword is ignored if more than one TTYPE have been provided. If the desired TTYPE does not exist, a !NULL is returned.
