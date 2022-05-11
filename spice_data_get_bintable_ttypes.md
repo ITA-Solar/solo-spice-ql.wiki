@@ -1,4 +1,4 @@
-# SPICE_DATA:: get_bintable_ttypes
+# SPICE_DATA::get_bintable_ttypes
 This method returns a list of column ttypes that can be found in the binary extension table.
 
 ## Syntax
