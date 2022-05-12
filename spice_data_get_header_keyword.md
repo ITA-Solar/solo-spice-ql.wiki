@@ -18,4 +18,4 @@ The index of the window this keyword belongs to.
 ### exists
 Set this to a named variable. This variable will be set to 1, if the keyword exists, 0 otherwise.
 ### variable_values
-Set this to a named variable. This variable will contain the variable values for this keyword, if this keyword is present in the binary table extension 'VARIABLE-KEYWORDS', otherwise !NULL. Calls the method spice_data::get_bintable_data with the VALUES_ONLY keyword set.
+Set this to a named variable. This variable will contain the variable values for this keyword, if this keyword is present in the binary table extension 'VARIABLE-KEYWORDS', otherwise !NULL. Calls the method [[SPICE_DATA::get_bintable_data|spice_data_get_bintable_data]] with the VALUES_ONLY keyword set.
