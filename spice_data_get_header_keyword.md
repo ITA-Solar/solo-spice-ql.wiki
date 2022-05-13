@@ -5,7 +5,7 @@ This method returns the specified keyword from the given window, if the keyword 
 `keyword_value = Obj-> get_header_keyword(keyword, window_index [, /missing_value] [, exists=exists] [, variable_values=variable_values])`
 
 ## Return Value
-Returns either the keyword value, the MISSING_VALUE or !NULL.
+Returns either the scalar keyword value, the MISSING_VALUE if provided or !NULL otherwise.
 
 ## Arguments
 ### keyword
