@@ -1,1 +1,1 @@
-This is a test
+This is the contents of index.html
