@@ -4,5 +4,8 @@
 * [New front end](https://sdc.uio.no/svo/0.01pre-beta) feedback?
 * Wiki structure/conversion to HTML/duplication of information
 * [IDL coding style?](coding_style)
+* Separate, general PRITS repo wiki (for things like coding style)?
+  ** Both IDL and JavaScript
+  ** Code contribution to SolarSoft's "PRITS package (includes SOLARNET)"?
 
 The Level 3 discussion is a must, then we'll see what more we can fit in/have prepared for, in random order🙄
