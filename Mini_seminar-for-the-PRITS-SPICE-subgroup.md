@@ -1,0 +1,8 @@
+# Agenda
+
+* [Level 3 FITS file creation](level3_procedure)
+* [New front end](https://sdc.uio.no/svo/0.01pre-beta) feedback?
+* [Wiki structure/conversion to HTML/duplication of information]
+* [Coding style?](coding_style)
+
+The Level 3 discussion is a must, then we'll see what more we can fit in/have prepared for, in random order🙄
