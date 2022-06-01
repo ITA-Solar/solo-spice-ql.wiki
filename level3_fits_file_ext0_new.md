@@ -75,8 +75,6 @@ All keywords from the level 2 file are included in this extension's header. Howe
 
 ### Keywords describing each parameter in a component
 
-new: PR -> P
-
     PNAMEnna = Name of parameter a (letter) for component nn  
     PDESCnna = Description of parameter a (letter) for component nn  
     PINITnna = Initial value of parameter a (letter) for component nn  
