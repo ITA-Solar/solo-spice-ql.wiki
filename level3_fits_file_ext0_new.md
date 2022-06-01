@@ -53,13 +53,13 @@ All keywords from the level 2 file are included in this extension's header. Howe
     ANA_HIST = History of ANA  
     NCOMP    = Number of fit components
 
-    RESEXT   = Name of result extension  
-    DATAEXT  = Name of data input extension  
-    LAMBDEXT = Name of lambda extension  
-    RESIDEXT = Name of residual extension  
-    WGTEXT   = Name of weights extension  
-    INCLEXT  = Name of include extension  
-    CONSTEXT = Name of const extension  
+    * RESEXT   = 'V01_50331981-000 ext01 results'                            /  Name of result extension  
+    * DATAEXT  = 'V01_50331981-000 ext01 data'                               /  Name of data input extension  
+    * LAMBDEXT = 'V01_50331981-000 ext01 lambda'                             /  Name of lambda extension  
+    * RESIDEXT = 'V01_50331981-000 ext01 residuals'                          /  Name of residual extension  
+    * WGTEXT   = 'V01_50331981-000 ext01 weights'                            /  Name of weights extension  
+    * INCLEXT  = 'V01_50331981-000 ext01 include'                            /  Name of include extension  
+    * CONSTEXT = 'V01_50331981-000 ext01 constants'                          /  Name of const extension  
 
                                                             
 ### Keywords describing each component
