@@ -38,6 +38,7 @@ Fit parameters include the Chi-squared parameter as the last parameter.
 All keywords from the level 2 file are included in this extension's header. However, we describe here only the keywords that were added or edited in the process of creating the level 3 file. Click here to view a [[level 2 SPICE FITS file|level2_fits_file]].
 
 EXTNAME = 'Results of ANA for OBS 50331981-000_01' /  Extension name            
+new: EXTNAME = 'V01_50331981-000 ext01 results' /  Extension name            
 FILENAME= 'solo_L3_spice-n-sit_20210425T224556_V01_50331981-000.fits' /  Filename  
 EXTNAML2= 'FLT02_Two Window_OB_ID_254_' /  Extension name in level 2 file       
 FILENAL2= 'solo_L2_spice-n-sit_20210425T224556_V01_50331981-000.fits' /  Level 2 filename  
