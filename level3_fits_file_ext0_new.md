@@ -1,4 +1,4 @@
-# Level 3 FITS file - Extension 0 (Results)
+# Level 3 FITS file - Extension 0 (Results) NEW
 
 - [Level 3 FITS file - Extension 0 (Results)](#level-3-fits-file---extension-0--results-)
   * [Extension 0 - Results (Fit components and parameters)](#extension-0---results--fit-components-and-parameters-)
@@ -37,22 +37,21 @@ Fit parameters include the Chi-squared parameter as the last parameter.
 
 All keywords from the level 2 file are included in this extension's header. However, we describe here only the keywords that were added or edited in the process of creating the level 3 file. Click here to view a [[level 2 SPICE FITS file|level2_fits_file]].
 
-EXTNAME = 'Results of ANA for OBS 50331981-000_01' /  Extension name            
-new: EXTNAME = 'V01_50331981-000 ext01 results' /  Extension name            
-FILENAME= 'solo_L3_spice-n-sit_20210425T224556_V01_50331981-000.fits' /  Filename  
-EXTNAML2= 'FLT02_Two Window_OB_ID_254_' /  Extension name in level 2 file       
-FILENAL2= 'solo_L2_spice-n-sit_20210425T224556_V01_50331981-000.fits' /  Level 2 filename  
+    EXTNAME  = 'V01_50331981-000 ext01 results'                            /  Extension name              
+    FILENAME = 'solo_L3_spice-n-sit_20210425T224556_V01_50331981-000.fits' /  Filename    
+    L2EXTNAM = 'FLT02_Two Window_OB_ID_254_'                               /  Extension name in level 2 file         
+    L2FILENA = 'solo_L2_spice-n-sit_20210425T224556_V01_50331981-000.fits' /  Level 2 filename    
 
 
 ### Keywords describing the whole ANA
 
-ANAFILE = ANA filename  
-ANADSRC = Datasource of ANA  
-ANADEF = Definition of ANA  
-ANAMISS = Missing value in used data  
-ANALABEL = Label of ANA  
-ANAHISTO = History of ANA  
-COMPCNT = Number of fit components
+    ANA_FILE = ANA filename  
+    ANA_SRC  = Datasource of ANA  
+    ANA_DEF  = Definition of ANA  
+    ANA_MISS = Missing value in used data  
+    ANA_LABL = Label of ANA  
+    ANA_HIST = History of ANA  
+    NCOMP    = Number of fit components
 
 RESEXT   = Name of result extension  
 DATAEXT  = Name of data input extension  
