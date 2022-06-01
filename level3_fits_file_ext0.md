@@ -81,6 +81,7 @@ new: PR -> P
 PRNAMnna = Name of parameter a (letter) for component nn  
 PRDESnna = Description of parameter a (letter) for component nn  
 PRINInna = Initial value of parameter a (letter) for component nn  
+new: PINITnna = Initial value of parameter a (letter) for component nn  
 PRVALnna = Value of parameter a (letter) for component nn  
 PRMAXnna = Maximum value of parameter a (letter) for component nn  
 PRMINnna = Minimum value of parameter a (letter) for component nn  
@@ -89,6 +90,7 @@ new: PTRNAnna = Linear coefficient of parameter a (letter) for component nn in (
 PRTRBnna = Linear offset of parameter a (letter) for component nn in (Lambda = PRVAL * PRTRA + PRTRB)  
 new: PTRNBnna = Linear offset of parameter a (letter) for component nn in (Lambda = PRVAL * PRTRA + PRTRB)  
 PRCONnna = Indicates whether parameter a (letter) for component nn is constant  
+new: PCONSnna = Indicates whether parameter a (letter) for component nn is constant  
 
 
 ### Study parameters valid for all Obs-HDUs in this file
