@@ -53,44 +53,39 @@ All keywords from the level 2 file are included in this extension's header. Howe
     ANA_HIST = History of ANA  
     NCOMP    = Number of fit components
 
-RESEXT   = Name of result extension  
-DATAEXT  = Name of data input extension  
-LAMBDEXT = Name of lambda extension  
-RESIDEXT = Name of residual extension  
-WGTEXT   = Name of weights extension  
-INCLEXT  = Name of include extension  
-CONSTEXT = Name of const extension  
+    RESEXT   = Name of result extension  
+    DATAEXT  = Name of data input extension  
+    LAMBDEXT = Name of lambda extension  
+    RESIDEXT = Name of residual extension  
+    WGTEXT   = Name of weights extension  
+    INCLEXT  = Name of include extension  
+    CONSTEXT = Name of const extension  
 
                                                             
 ### Keywords describing each component
 
-CMPTYPnn = Type of Fit component nn ('Polynomial', 'Gauss', 'Broadened gauss', 'Voigt gauss', 'Chi-squared')  
-CMPNAMnn = Name of component nn  
-CMPSTRnn = Function string of component nn  
-CMPDESnn = Description of component nn  
-CMPMULnn = Indicates whether component nn is multiplicative  
-CMPINCnn = Indicates whether component nn is included in the fit  
-PARCNTnn = Number of parameters for component nn ((n+1) for polynomials of order n, 3 for Gauss, 5 for broadened gauss, 4 for Voigt gauss, 1 for Chi-squared)  
-new: NPARAMnn = Number of parameters for component nn ((n+1) for polynomials of order n, 3 for Gauss, 5 for broadened gauss, 4 for Voigt gauss, 1 for Chi-squared)  
+    CMPTYPnn = Type of Fit component nn ('Polynomial', 'Gauss', 'Broadened gauss', 'Voigt gauss', 'Chi-squared')  
+    CMPNAMnn = Name of component nn  
+    CMPSTRnn = Function string of component nn  
+    CMPDESnn = Description of component nn  
+    CMPMULnn = Indicates whether component nn is multiplicative  
+    CMPINCnn = Indicates whether component nn is included in the fit  
+    NPARAMnn = Number of parameters for component nn ((n+1) for polynomials of order n, 3 for Gauss, 5 for broadened gauss, 4 for Voigt gauss, 1 for Chi-squared)  
 
 
 ### Keywords describing each parameter in a component
 
 new: PR -> P
 
-PRNAMnna = Name of parameter a (letter) for component nn  
-PRDESnna = Description of parameter a (letter) for component nn  
-PRINInna = Initial value of parameter a (letter) for component nn  
-new: PINITnna = Initial value of parameter a (letter) for component nn  
-PRVALnna = Value of parameter a (letter) for component nn  
-PRMAXnna = Maximum value of parameter a (letter) for component nn  
-PRMINnna = Minimum value of parameter a (letter) for component nn  
-PRTRAnna = Linear coefficient of parameter a (letter) for component nn in (Lambda = PRVAL * PRTRA + PRTRB)  
-new: PTRNAnna = Linear coefficient of parameter a (letter) for component nn in (Lambda = PRVAL * PRTRA + PRTRB)  
-PRTRBnna = Linear offset of parameter a (letter) for component nn in (Lambda = PRVAL * PRTRA + PRTRB)  
-new: PTRNBnna = Linear offset of parameter a (letter) for component nn in (Lambda = PRVAL * PRTRA + PRTRB)  
-PRCONnna = Indicates whether parameter a (letter) for component nn is constant  
-new: PCONSnna = Indicates whether parameter a (letter) for component nn is constant  
+    PNAMEnna = Name of parameter a (letter) for component nn  
+    PDESCnna = Description of parameter a (letter) for component nn  
+    PINITnna = Initial value of parameter a (letter) for component nn  
+    PVALnna  = Value of parameter a (letter) for component nn  
+    PMAXnna  = Maximum value of parameter a (letter) for component nn  
+    PMINnna  = Minimum value of parameter a (letter) for component nn  
+    PTRNAnna = Linear coefficient of parameter a (letter) for component nn in (Lambda = PRVAL * PRTRA + PRTRB)  
+    PTRNBnna = Linear offset of parameter a (letter) for component nn in (Lambda = PRVAL * PRTRA + PRTRB)  
+    PCONSnna = Indicates whether parameter a (letter) for component nn is constant  
 
 
 ### Study parameters valid for all Obs-HDUs in this file
