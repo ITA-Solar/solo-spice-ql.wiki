@@ -64,12 +64,12 @@ All keywords from the level 2 file are included in this extension's header. Howe
                                                             
 ### Keywords describing each component
 
-    CMPTYPnn = Type of Fit component nn ('Polynomial', 'Gauss', 'Broadened gauss', 'Voigt gauss', 'Chi-squared')  
-    CMPNAMnn = Name of component nn  
-    CMPSTRnn = Function string of component nn  
-    CMPDESnn = Description of component nn  
-    CMPMULnn = Indicates whether component nn is multiplicative  
-    CMPINCnn = Indicates whether component nn is included in the fit  
+    * CMPTYPnn = Type of Fit component nn ('Polynomial', 'Gauss', 'Broadened gauss', 'Voigt gauss', 'Chi-squared')  
+    * CMPNAMnn = Name of component nn  
+    * CMPSTRnn = Function string of component nn  
+    * CMPDESnn = Description of component nn  
+    * CMPMULnn = Indicates whether component nn is multiplicative  
+    * CMPINCnn = Indicates whether component nn is included in the fit  
     NPARAMnn = Number of parameters for component nn ((n+1) for polynomials of order n, 3 for Gauss, 5 for broadened gauss, 4 for Voigt gauss, 1 for Chi-squared)  
 
 
