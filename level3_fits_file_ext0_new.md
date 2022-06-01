@@ -88,8 +88,8 @@ All keywords from the level 2 file are included in this extension's header. Howe
 
 ### Study parameters valid for all Obs-HDUs in this file
 
-NWIN    =                    4 / Number of windows in level 3 file  
-NWIN_L2 =                    4 / Total number of windows (incl. db and int win) in level 2 file  
+    NWIN    =                    4 / Number of windows in level 3 file  
+    * NWIN_L2 =                    4 / Total number of windows (incl. db and int win) in level 2 file  
                                                                                 
                                                                                 
 ### Keywords valid for this HDU (WINDOW0_77.05)
