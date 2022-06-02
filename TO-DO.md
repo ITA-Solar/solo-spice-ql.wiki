@@ -31,6 +31,7 @@
 - save files in $SPICE_DATA/user/level3/…
 - create method mk_analysis which returns ana.
 - delete  RESULT, RESIDual, INCLUDE, CONST in call to mk_analysis
+- rename some keywords, see [[here|level3_fits_file_ext0_new]
 
 
 # Pointing in SPICE FITS files
