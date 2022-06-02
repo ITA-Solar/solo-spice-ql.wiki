@@ -41,7 +41,7 @@
 # WIKI pages
 
 - complete it
-- Add short recipes 
+- Add short recipes in README and link to them from wiki
 
 
 # General
