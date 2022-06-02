@@ -2,7 +2,7 @@
 
 ## method get_header
 
-- make string array default output, change switch to struct
+- make string array default output, change the switch to struct
 
 ## General
 
@@ -14,7 +14,7 @@
 - add a button to create a level 3 file, check if it already exists, and open the old one if desired
 - create an interface for level 3 files, before opening it in xcfit_block
 - create level2/3 control window (overview of the content of level 2/3 file and create/open windows)
-- add filter for studytyp and purpose and slit_wid
+- add a filter for studytyp and purpose and slit_wid
 - incorporate somehow $SPICE_DATA/user/
 
 
@@ -35,7 +35,13 @@
 
 # Pointing in SPICE FITS files
 
-- corrections in extension
+- corrections in extension, use them
+
+
+# WIKI pages
+
+- complete it
+- Add short recipes 
 
 
 # General
