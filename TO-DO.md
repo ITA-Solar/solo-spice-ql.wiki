@@ -20,7 +20,8 @@
 
 # SPICE_XCONTROL
 
-- add mask_regions_outside_slit on/off in xcontrol and call this function before calling a ql software
+- add mask_regions_outside_slit on/off in xcontrol and call this function before calling a ql software.  
+  Or possibly add this toggle in the ql software, so that the user can toggle while looking at it. Now masking is by default on, except on xdetector.
 
 
 # Level 3 creation
@@ -42,7 +43,7 @@
 # WIKI pages
 
 - complete it
-- Add short recipes in README and link to them from wiki
+- Add short recipes in README and link to them from the wiki
 
 
 # General
