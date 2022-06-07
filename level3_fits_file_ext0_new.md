@@ -55,15 +55,17 @@ All keywords from the level 2 file are included in this extension's header. Howe
 
     RESEXT   = 'V01_50331981-000 ext01 results'                            /  Name of result extension  
     DATAEXT  = 'V01_50331981-000 ext01 data'                               /  Name of data input extension  
-    LAMBDEXT = 'V01_50331981-000 ext01 lambda'                             /  Name of lambda extension  
     RESIDEXT = 'V01_50331981-000 ext01 residuals'                          /  Name of residual extension  
-    WGTEXT   = 'V01_50331981-000 ext01 weights'                            /  Name of weights extension  
+    WGTSEXT  = 'V01_50331981-000 ext01 weights'                            /  Name of weights extension  
     INCLEXT  = 'V01_50331981-000 ext01 include'                            /  Name of include extension  
     CONSTEXT = 'V01_50331981-000 ext01 constants'                          /  Name of const extension  
 
     NXDIM    = Number of dimensions that disappeared in the analysis process
     XDIMTYnn = Coordinate type (CTYPEnn) of dimension that disappeared in the analysis process
     XDIMEXnn = Extension name of dimension that disappeared in the analysis process
+    for SPICE:
+    XDIMTY1  = 'WAVE'
+    XDIMEX1  = 'V01_50331981-000 ext01 lambda'                             /  Name of lambda extension  
 
                                                             
 ### Keywords describing each component
