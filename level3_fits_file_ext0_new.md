@@ -51,7 +51,7 @@ All keywords from the level 2 file are included in this extension's header. Howe
     ANA_MISS = Missing value in used data  
     ANA_LABL = Label of ANA  
     ANA_HIST = History of ANA  
-    NCOMP    = Number of fit components
+    ANA_NCMP = Number of fit components, Min=1, Max=99
 
     * RESEXT   = 'V01_50331981-000 ext01 results'                            /  Name of result extension  
     * DATAEXT  = 'V01_50331981-000 ext01 data'                               /  Name of data input extension  
@@ -64,13 +64,13 @@ All keywords from the level 2 file are included in this extension's header. Howe
                                                             
 ### Keywords describing each component
 
-    * CMPTYPnn = Type of Fit component nn ('Polynomial', 'Gauss', 'Broadened gauss', 'Voigt gauss', 'Chi-squared')  
-    * CMPNAMnn = Name of component nn  
-    * CMPSTRnn = Function string of component nn  
-    * CMPDESnn = Description of component nn  
-    * CMPMULnn = Indicates whether component nn is multiplicative  
-    * CMPINCnn = Indicates whether component nn is included in the fit  
-    NPARAMnn = Number of parameters for component nn ((n+1) for polynomials of order n, 3 for Gauss, 5 for broadened gauss, 4 for Voigt gauss, 1 for Chi-squared)  
+    CMPTYPnn = Type of Fit component nn ('Polynomial', 'Gauss', 'Broadened gauss', 'Voigt gauss', 'Chi-squared')  
+    CMPNAMnn = Name of component nn  
+    CMPSTRnn = Function string of component nn  
+    CMPDESnn = Description of component nn  
+    CMPMULnn = Indicates whether component nn is multiplicative  
+    CMPINCnn = Indicates whether component nn is included in the fit  
+    CMP_NPnn = Number of parameters for component nn ((n+1) for polynomials of order n, 3 for Gauss, 5 for broadened gauss, 4 for Voigt gauss, 1 for Chi-squared), Min 0, Max 27 ([ ,a,b...,z]).  
 
 
 ### Keywords describing each parameter in a component
@@ -81,15 +81,15 @@ All keywords from the level 2 file are included in this extension's header. Howe
     PVALnna  = Value of parameter a (letter) for component nn  
     PMAXnna  = Maximum value of parameter a (letter) for component nn  
     PMINnna  = Minimum value of parameter a (letter) for component nn  
-    PTRNAnna = Linear coefficient of parameter a (letter) for component nn in (Lambda = PRVAL * PRTRA + PRTRB)  
-    PTRNBnna = Linear offset of parameter a (letter) for component nn in (Lambda = PRVAL * PRTRA + PRTRB)  
+    PTRNAnna = Linear transformation coefficient A of parameter a (letter) for component nn in (e.g, Lambda = PRVALnna * PRTRAnna + PRTRBnna)  
+    PTRNBnna = Linear transformation coefficient B of parameter a (letter) for component nn in (e.g, Lambda = PRVALnna * PRTRAnna + PRTRBnna)  
     PCONSnna = Indicates whether parameter a (letter) for component nn is constant  
 
 
 ### Study parameters valid for all Obs-HDUs in this file
 
     NWIN    =                    4 / Number of windows in level 3 file  
-    * NWIN_L2 =                    4 / Total number of windows (incl. db and int win) in level 2 file  
+    NWIN_L2 =                    4 / Total number of windows (incl. db and int win) in level 2 file  
                                                                                 
                                                                                 
 ### Keywords valid for this HDU (WINDOW0_77.05)
