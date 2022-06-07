@@ -44,6 +44,8 @@ ANA structure, gauss fits parameter names, change in cfit (cfit_block)
 
 - Create method to make jpeg of each fit parameter 
   - jpeg file name: ......_WINNO_CMPNO_parameter.jpeg
+  - ........ = solo_L3_spice-n-sit_20210425T224556_V01_50331981-000
+  - drop WINNO for demonstration, and use window with CIII line
 
 
 # Pointing in SPICE FITS files
