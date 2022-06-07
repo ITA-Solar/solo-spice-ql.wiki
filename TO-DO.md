@@ -24,7 +24,7 @@
   Or possibly add this toggle in the ql software, so that the user can toggle while looking at it. Now masking is by default on, except on xdetector.
 
 
-# Level 3 creation
+# Level 3 creation (PRIORITY)
 
 - clean up method xcfit_block (several methods)
 - rename create_l3 -> create_l3_file
@@ -35,6 +35,15 @@
 - rename some keywords, see [[here|level3_fits_file_ext0_new]]
 - data cube should be the original data cube, i.e. same rekkefølge
   - reading the level 3 FITS file needs to retransform the data cube, according to XDIMTYnn keyword(s)
+
+ANA structure, gauss fits parameter names
+- Amplitude -> intensity
+- Position -> velocity (if TRANS_B is not 0), lambda otherwise
+  - find out how to get velocity through xcfit_block
+- Width -> width
+
+- Create method to make jpeg of each fit parameter 
+  - jpeg file name: ......_WINNO_CMPNO_parameter.jpeg
 
 
 # Pointing in SPICE FITS files
