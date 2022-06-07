@@ -40,6 +40,7 @@
 # Pointing in SPICE FITS files
 
 - corrections in extension, use them
+  - not done in this way, wait
 
 
 # WIKI pages
