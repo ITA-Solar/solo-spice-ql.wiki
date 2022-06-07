@@ -107,11 +107,11 @@ BUNIT   = ' '         / Physical units of calibrated data
                                                                  
 ### World Coordinate System (WCS) keywords
 
-CTYPE1  = 'FIT PARAMETER'      /  Type of 1st coordinate                        
-CNAME1  = 'Parameter'          /  Name of 1st coordinate                        
+CTYPE1  = 'PARAMETER'      /  Type of 1st coordinate (fit parameter)                        
+CNAME1  = 'Fit Parameter'          /  Name of 1st coordinate                        
 CUNIT1  = '        '           /  Units for 1st coordinate (for CRVAL1, CDELT1)  
 CRVAL1  =              1.00000 /  [] 1st coordinate of reference point          
-CDELT1  =              0.00000 /  [] Increment of 1st coord at ref point        
+CDELT1  =              1.00000 /  [] Increment of 1st coord at ref point        
 CRPIX1  =              1.00000 /  [pixel] 1st pixel index of reference point    
 PC1_1   =              1.00000 /  Default value, no rotation                    
                                                                                 
