@@ -33,6 +33,8 @@
 - create method mk_analysis which returns ana.
 - delete  RESULT, RESIDual, INCLUDE, CONST in call to mk_analysis
 - rename some keywords, see [[here|level3_fits_file_ext0_new]]
+- data cube should be the original data cube, i.e. same rekkefølge
+  - reading the level 3 FITS file needs to retransform the data cube, according to XDIMTYnn keyword(s)
 
 
 # Pointing in SPICE FITS files
