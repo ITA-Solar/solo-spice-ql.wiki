@@ -36,7 +36,7 @@
 - data cube should be the original data cube, i.e. same rekkefølge
   - reading the level 3 FITS file needs to retransform the data cube, according to XDIMTYnn keyword(s)
 
-ANA structure, gauss fits parameter names
+ANA structure, gauss fits parameter names, change in cfit (cfit_block)  
 - Amplitude -> intensity
 - Position -> velocity (if TRANS_B is not 0), lambda otherwise
   - find out how to get velocity through xcfit_block
