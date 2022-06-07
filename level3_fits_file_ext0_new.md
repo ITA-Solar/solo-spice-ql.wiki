@@ -53,13 +53,17 @@ All keywords from the level 2 file are included in this extension's header. Howe
     ANA_HIST = History of ANA  
     ANA_NCMP = Number of fit components, Min=1, Max=99
 
-    * RESEXT   = 'V01_50331981-000 ext01 results'                            /  Name of result extension  
-    * DATAEXT  = 'V01_50331981-000 ext01 data'                               /  Name of data input extension  
-    * LAMBDEXT = 'V01_50331981-000 ext01 lambda'                             /  Name of lambda extension  
-    * RESIDEXT = 'V01_50331981-000 ext01 residuals'                          /  Name of residual extension  
-    * WGTEXT   = 'V01_50331981-000 ext01 weights'                            /  Name of weights extension  
-    * INCLEXT  = 'V01_50331981-000 ext01 include'                            /  Name of include extension  
-    * CONSTEXT = 'V01_50331981-000 ext01 constants'                          /  Name of const extension  
+    RESEXT   = 'V01_50331981-000 ext01 results'                            /  Name of result extension  
+    DATAEXT  = 'V01_50331981-000 ext01 data'                               /  Name of data input extension  
+    LAMBDEXT = 'V01_50331981-000 ext01 lambda'                             /  Name of lambda extension  
+    RESIDEXT = 'V01_50331981-000 ext01 residuals'                          /  Name of residual extension  
+    WGTEXT   = 'V01_50331981-000 ext01 weights'                            /  Name of weights extension  
+    INCLEXT  = 'V01_50331981-000 ext01 include'                            /  Name of include extension  
+    CONSTEXT = 'V01_50331981-000 ext01 constants'                          /  Name of const extension  
+
+    NXDIM    = Number of dimensions that disappeared in the analysis process
+    XDIMTYnn = Coordinate type (CTYPEnn) of dimension that disappeared in the analysis process
+    XDIMEXnn = Extension name of dimension that disappeared in the analysis process
 
                                                             
 ### Keywords describing each component
