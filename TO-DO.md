@@ -2,7 +2,8 @@
 
 ## method get_header
 
-- make string array default output, change the switch to struct
+- ~~make string array default output, change the switch to struct~~
+- read in all headers, not only for the windows
 
 ## General
 
