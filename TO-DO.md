@@ -37,10 +37,10 @@
   - reading the level 3 FITS file needs to retransform the data cube, according to XDIMTYnn keyword(s)
 
 ANA structure, gauss fits parameter names, change in cfit (cfit_block)  
-- Amplitude -> intensity
-- Position -> velocity (if TRANS_B is not 0), lambda otherwise
+- ~~Amplitude -> intensity~~
+- ~~Position -> velocity (if TRANS_B is not 0), lambda otherwise~~
   - find out how to get velocity through xcfit_block
-- Width -> width
+- ~~Width -> width~~
 
 - Create method to make jpeg of each fit parameter 
   - jpeg file name: ......_WINNO_CMPNO_parameter.jpeg
