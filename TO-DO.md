@@ -5,6 +5,17 @@
 - ~~make string array default output, change the switch to struct~~
 - read in all headers, not only for the windows
 
+
+## method get_header_keyword
+
+- use fxpar instead of structure
+
+
+## method mk_analysis
+
+- init_all_cubes: initial not with value zero, but with initial value of parameters, and missing for Chi^2
+
+
 ## General
 
 - change window_index to extension_number
