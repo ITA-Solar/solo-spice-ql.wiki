@@ -143,6 +143,12 @@ PC4_4   =              1.00000 / Default value, no rotation
 PC4_2   =             10.00000 / Contribution of dim 2 to coord 4 due to roll  ; _optional, only for rasters_  
 
 
+To be done
+- Level
+- Version number of l2->l3 transformer
+  - manually changed number in code?
+  - dependent on spice_data, spice_create_l3_file, cfit_block, spice_ana2fitshdr
+
 
 ## [[Extension 1 - Data|level3_fits_file_ext1]]
 ## [[Extension 2 - Lambda|level3_fits_file_ext2]]
