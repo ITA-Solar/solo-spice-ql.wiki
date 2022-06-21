@@ -23,7 +23,6 @@
 
 # SPICE_XFILES
 
-- add a button to create a level 3 file, check if it already exists, and open the old one if desired
 - create an interface for level 3 files, before opening it in xcfit_block
 - create level2/3 control window (overview of the content of level 2/3 file and create/open windows)
 - add a filter for studytyp and purpose and slit_wid
@@ -32,6 +31,8 @@
 
 # SPICE_XCONTROL
 
+- add a button to create a level 3 file, check if it already exists, and open the old one if desired
+  - button exists now, but needs to have more options etc...
 - add mask_regions_outside_slit on/off in xcontrol and call this function before calling a ql software.  
   Or possibly add this toggle in the ql software, so that the user can toggle while looking at it. Now masking is by default on, except on xdetector.
 
