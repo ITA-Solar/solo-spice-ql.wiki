@@ -60,12 +60,15 @@ All keywords from the level 2 file are included in this extension's header. Howe
     INCLEXT  = 'V01_50331981-000 ext01 include'                            /  Name of include extension  
     CONSTEXT = 'V01_50331981-000 ext01 constants'                          /  Name of const extension  
 
-    NXDIM    = Number of dimensions that disappeared in the analysis process
-    XDIMTYnn = Coordinate type (CTYPEnn) of dimension that disappeared in the analysis process
+    NXDIM    = 1                                                           / No. of dims absorbed by analysis process
+
+    XDIMTYnn = CTYPEnn of dimension by the analysis process
     XDIMEXnn = Extension name of dimension that disappeared in the analysis process
+
     for SPICE:
-    XDIMTY1  = 'WAVE'
-    XDIMEX1  = 'V01_50331981-000 ext01 lambda'                             /  Name of lambda extension  
+
+    XDIMTY1  = 'WAVE'                                                      / Lambda dimension absorbed by fitting
+    XDIMEX1  = 'V01_50331981-000 ext01 lambda'                             / Name of lambda extension  
 
                                                             
 ### Keywords describing each component
