@@ -95,14 +95,16 @@ All keywords from the level 2 file are included in this extension's header. Howe
 ### Study parameters valid for all Obs-HDUs in this file
 
     NWIN    =                    4 / Number of windows in level 3 file  
-    NWIN_L2 =                    4 / Total number of windows (incl. db and int win) in level 2 file  
+    L2NWIN  =                    4 / Total number of windows (incl. db and int win) in level 2 file  
                                                                                 
                                                                                 
 ### Keywords valid for this HDU (WINDOW0_77.05)
                                                                                 
-BTYPE   = ' '          / Type of data                                   
-UCD     = ' ' / Unified Content Descriptors v1.23           
-BUNIT   = ' '         / Physical units of calibrated data              
+    WINNO   = 2                    / Window number (starting at 0) within this study in this level 3 file
+    L2WINNO = 2                    / Window number (starting at 0) within this study in level 2 file
+    BTYPE   = ' '                  / Type of data                                   
+    UCD     = ' '                  / Unified Content Descriptors v1.23           
+    BUNIT   = ' '                  / Physical units of calibrated data              
 
                                                                  
 ### World Coordinate System (WCS) keywords
