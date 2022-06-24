@@ -55,6 +55,7 @@ All keywords from the level 2 file are included in this extension's header. Howe
 
     RESEXT   = 'V01_50331981-000 ext01 results'                            /  Name of result extension  
     DATAEXT  = 'V01_50331981-000 ext01 data'                               /  Name of data input extension  
+    LAMBDEXT = 'V01_50331981-000 ext01 lambda'                             /  Name of lambda extension  
     RESIDEXT = 'V01_50331981-000 ext01 residuals'                          /  Name of residual extension  
     WGTSEXT  = 'V01_50331981-000 ext01 weights'                            /  Name of weights extension  
     INCLEXT  = 'V01_50331981-000 ext01 include'                            /  Name of include extension  
