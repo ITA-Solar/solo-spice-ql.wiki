@@ -45,8 +45,8 @@
 - save files in $SPICE_DATA/user/level3/…
 - ~~create method mk_analysis which returns ana.~~
 - ~~delete  RESULT, RESIDual, INCLUDE, CONST in call to mk_analysis~~
-- rename some keywords, see [[here|level3_fits_file_ext0_new]]
-- data cube should be the original data cube, i.e. same rekkefølge
+- ~~rename some keywords, see [[here|level3_fits_file_ext0_new]]~~
+- ~~data cube should be the original data cube, i.e. same rekkefølge~~
   - reading the level 3 FITS file needs to retransform the data cube, according to XDIMTYnn keyword(s)
 
 - ~~ANA structure, gauss fits parameter names, change in mk_comp_gauss~~  
@@ -58,7 +58,7 @@
 - Create method to make jpeg of each fit parameter
   - jpeg file name: ......_WINNO_CMPNO_parameter.jpeg
   - ........ = solo_L3_spice-n-sit_20210425T224556_V01_50331981-000
-  - drop WINNO for demonstration, and use window with CIII line
+  - ~~drop WINNO for demonstration, and use window with CIII line~~
 
 
 # Pointing in SPICE FITS files
