@@ -51,6 +51,6 @@ The second line will print out all available methods of the object.
 * [[SPICE_DATA::has_dumbbells|spice_data_help]]
 * [[SPICE_DATA::get_dumbbells_index|spice_data_help]]
 * [[SPICE_DATA::read_file|spice_data_help]]
-* [[SPICE_DATA::get_filename|spice_data_help]]
+* [[SPICE_DATA::get_filename|SPICE_DATA::get_filename]]
 * [[SPICE_DATA::get_bintable_ttypes |spice_data_get_bintable_ttypes]]
 * [[SPICE_DATA::get_bintable_data|spice_data_get_bintable_data]]
