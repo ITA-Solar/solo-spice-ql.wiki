@@ -86,17 +86,17 @@ There are several useful tools to manage SPICE files:
 ## Currently Planned Software
 
 The plan is to provide approximately the same functionality for SPICE data as what is already available for IRIS/EIS data. Much of this is achieved by ensuring that SPICE data are stored and handled in IDL in a similar way to data from IRIS/EIS. Nevertheless, significant changes to the existing software may be necessary to account for differences in instrument data.  
-Below is a top-level listing of functionalities, in a rough and preliminary prioritised order, with reference to corresponding heritage routines in parentheses (where appropriate). Note that not all software will necessarily be available for the first remote sensing window, hence the prioritisation is important.  
+Below is a top-level listing of functionalities, in a rough and preliminary prioritised order, with reference to corresponding heritage routines in parentheses (where appropriate). Note that not all software will necessarily be available for the first remote sensing window, hence prioritization is important.  
 In general, all functionalities in the heritage routines will be preserved as far as technically possible.
 
 * SPICE object (iris_data)
     * [[SPICE_DATA|spice_data]]
     * Implemented, continuous improvement
     ```
-    obj = obj_new('spice_data', spice_file)
+    obj = spice_data(spice_file)
     obj->help
     ```
-* Routine to read SPICE FITS file into an object (iris_obj)
+* DEPRECATED: Routine to read SPICE FITS file into an object (iris_obj)
     * [[SPICE_OBJECT|spice_object]]
     * Done (but now deprecated, use simply ``spice_data(spice_file)```)
     ```
