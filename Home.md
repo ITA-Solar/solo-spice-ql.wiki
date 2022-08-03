@@ -56,7 +56,7 @@ Coming soon:
 
 ## General Utilities
 
-* [[SPICE_GETWINDATA|spice_getwindata]]: This routine returns the SPICE data structure for one spectral window. The format is chosen to copy the Hinode/EIS routine EIS_GETWINDATA.
+* [[SPICE_GETWINDATA|SPICE_GETWINDATA]]: This routine returns the SPICE data structure for one spectral window. The format is chosen to copy the Hinode/EIS routine EIS_GETWINDATA.
 
 
 ## SPICE Data Object
@@ -119,7 +119,7 @@ In general, all functionalities in the heritage routines will be preserved as fa
     spice_xwhisker, spice_file/spice_object, line [, group_leader=group_leader, ncolors = ncolors]
     ```
 * Detector data extraction (iris_getwindata)
-    * [[SPICE_GETWINDATA|spice_getwindata]]
+    * [[SPICE_GETWINDATA|SPICE_GETWINDATA]]
     * Initial working version
     * Keywords _keep_sat_, _calib_ and _perang_ are ignored for now
     ```
