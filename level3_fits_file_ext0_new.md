@@ -63,8 +63,8 @@ All keywords from the level 2 file are included in this extension's header. Howe
 
     NXDIM    = 1                                                           / No. of dims absorbed by analysis process
 
-    XDIMTYnn = CTYPEnn of dimension by the analysis process
-    XDIMEXnn = Extension name of dimension that disappeared in the analysis process
+    XDIMTYnn = CTYPEnn of dimension nn absorbed by the fitting process
+    XDIMEXnn = Name of extension containing the analysis process
 
     for SPICE:
 
