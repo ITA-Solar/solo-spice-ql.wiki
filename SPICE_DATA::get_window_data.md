@@ -26,9 +26,9 @@ This procedure masks any y regions in a narrow slit data cube that don't contain
 slit data, i.e. pixels with contributions from parts of the
 detector that lie above/below the dumbbells,
 in the gap between the slit ends and the dumbbells, and the
-dumbbell regions themselves. The keyword is ignored for wide-slit
+dumbbell regions themselves. The masking procedure is not called for wide-slit
 observations or if window_index corresponds to a regular
-dumbbell extension.
+dumbbell extension or if NOLOAD has been set.
 ## approximated_slit
 If set, routine uses a fixed (conservative) value for the slit range, 
 i.e. does not estimate the slit length based on the position of the dumbbells.
