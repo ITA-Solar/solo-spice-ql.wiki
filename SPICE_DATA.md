@@ -10,7 +10,7 @@ The second line will print out all available methods of the object.
 ## Methods
 
 * [[SPICE_DATA::help|spice_data_help]]
-* [[SPICE_DATA::xcfit_block|spice_data_xcfit_block]]
+* [[SPICE_DATA::xcfit_block|SPICE_DATA::xcfit_block]]
 * [[SPICE_DATA::create_l3|spice_data_create_l3]]
 * [[SPICE_DATA::get_window_data|SPICE_DATA::get_window_data]]
 * [[SPICE_DATA::get_one_image|spice_data_get_one_image]]
