@@ -7,10 +7,10 @@ A level 3 SPICE FITS file consists of 7 extensions per window. All data cubes ar
 
 A level 3 SPICE FITS file can be generated automatically using the following SPICE_DATA method:
 
-[[SPICE_DATA::create_l3|spice_data_create_l3]]
+[[SPICE_DATA::create_l3_file|SPICE_DATA::create_l3_file]]
 ```
 spice_object = spice_data(spice_file)
-spice_object->create_l3(window_index)
+spice_object->create_l3_file(window_index)
 ```
 
 The procedure opens XCFIT_BLOCK with the result. The FIT components and its parameters can be edited/adjusted by the user in XCFIT_BLOCK. The level 3 file is then saved into the directory $SPICE_DATA/level3/.

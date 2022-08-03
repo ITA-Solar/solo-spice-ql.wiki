@@ -26,7 +26,7 @@ I created a few wikipages about level 3 FITS files. They are all linked from thi
 ## Overview of procedure
 
 ```
-spice_object->create_l3, window_index, approximated_slit=approximated_slit, no_fitting=no_fitting, no_widget=no_widget
+spice_object->create_l3_file, window_index, approximated_slit=approximated_slit, no_fitting=no_fitting, no_widget=no_widget
 
   for iwindow=0,N_ELEMENTS(window_index)-1 do begin
 

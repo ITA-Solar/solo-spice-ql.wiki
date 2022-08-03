@@ -11,7 +11,7 @@ The second line will print out all available methods of the object.
 
 * [[SPICE_DATA::help|spice_data_help]]
 * [[SPICE_DATA::xcfit_block|SPICE_DATA::xcfit_block]]
-* [[SPICE_DATA::create_l3|spice_data_create_l3]]
+* [[SPICE_DATA::create_l3_file|SPICE_DATA::create_l3_file]]
 * [[SPICE_DATA::get_window_data|SPICE_DATA::get_window_data]]
 * [[SPICE_DATA::get_one_image|spice_data_get_one_image]]
 * [[SPICE_DATA::descale_array|spice_data_descale_array]]

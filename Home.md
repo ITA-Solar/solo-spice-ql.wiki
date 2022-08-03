@@ -186,9 +186,9 @@ Level 3 data products will be produced in the standard data pipeline, and the se
 The output format for Level 3 data will be fits files, with individual data products stored in separate extensions that may be read using standard fits software. Direct products from line fits (intensity/velocity/widths) will be viewable and modifiable using XCFIT.
 Specialised routines for displaying secondary derived products such as temperature maps, etc., are not planned at this point.
 
-* [[SPICE_DATA::create_l3|spice_data_create_l3]]
+* [[SPICE_DATA::create_l3_file|SPICE_DATA::create_l3_file]]
     ```
-    spice_object->create_l3([window_index] [, approximated_slit=approximated_slit] [, no_fitting=no_fitting] [, no_widget=no_widget] )
+    spice_object->create_l3_file([window_index] [, approximated_slit=approximated_slit] [, no_fitting=no_fitting] [, no_widget=no_widget] )
     ```
 * [[Description of a level 3 SPICE FITS file|level3_fits_file]]
 
