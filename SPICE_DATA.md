@@ -1,15 +1,9 @@
 SPICE_DATA is an IDL object that is instantiated with a SPICE FITS file. The object includes various methods to get and/or manipulate the data and header keywords from the FITS file. The object can be created in two ways:
 ```
-IDL> obj = obj_new('spice_data', spice_file)
+IDL> obj = spice_data(spice_file)
 IDL> obj->help
 ```
 The second line will print out all available methods of the object.
-
-Alternatively, the object can be created using the function [[SPICE_OBJECT|spice_object]]:
-```
-IDL> obj = spice_object(spice_file)
-IDL> obj->help
-```
 
 ## Methods
 
@@ -57,6 +51,6 @@ IDL> obj->help
 * [[SPICE_DATA::has_dumbbells|spice_data_help]]
 * [[SPICE_DATA::get_dumbbells_index|spice_data_help]]
 * [[SPICE_DATA::read_file|spice_data_help]]
-* [[SPICE_DATA::get_filename|spice_data_help]]
+* [[SPICE_DATA::get_filename|SPICE_DATA::get_filename]]
 * [[SPICE_DATA::get_bintable_ttypes |spice_data_get_bintable_ttypes]]
 * [[SPICE_DATA::get_bintable_data|spice_data_get_bintable_data]]

@@ -9,7 +9,7 @@ A level 3 SPICE FITS file can be generated automatically using the following SPI
 
 [[SPICE_DATA::create_l3|spice_data_create_l3]]
 ```
-spice_object = spice_object(spice_file)
+spice_object = spice_data(spice_file)
 spice_object->create_l3(window_index)
 ```
 

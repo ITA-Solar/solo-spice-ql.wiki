@@ -55,17 +55,21 @@ All keywords from the level 2 file are included in this extension's header. Howe
 
     RESEXT   = 'V01_50331981-000 ext01 results'                            /  Name of result extension  
     DATAEXT  = 'V01_50331981-000 ext01 data'                               /  Name of data input extension  
+    LAMBDEXT = 'V01_50331981-000 ext01 lambda'                             /  Name of lambda extension  
     RESIDEXT = 'V01_50331981-000 ext01 residuals'                          /  Name of residual extension  
     WGTSEXT  = 'V01_50331981-000 ext01 weights'                            /  Name of weights extension  
     INCLEXT  = 'V01_50331981-000 ext01 include'                            /  Name of include extension  
     CONSTEXT = 'V01_50331981-000 ext01 constants'                          /  Name of const extension  
 
-    NXDIM    = Number of dimensions that disappeared in the analysis process
-    XDIMTYnn = Coordinate type (CTYPEnn) of dimension that disappeared in the analysis process
-    XDIMEXnn = Extension name of dimension that disappeared in the analysis process
+    NXDIM    = 1                                                           / No. of dims absorbed by analysis process
+
+    XDIMTYnn = CTYPEnn of dimension nn absorbed by the fitting process
+    XDIMEXnn = Name of extension containing the analysis process
+
     for SPICE:
-    XDIMTY1  = 'WAVE'
-    XDIMEX1  = 'V01_50331981-000 ext01 lambda'                             /  Name of lambda extension  
+
+    XDIMTY1  = 'WAVE'                                                      / Lambda dimension absorbed by fitting
+    XDIMEX1  = 'V01_50331981-000 ext01 lambda'                             / Name of lambda extension  
 
                                                             
 ### Keywords describing each component
@@ -95,14 +99,16 @@ All keywords from the level 2 file are included in this extension's header. Howe
 ### Study parameters valid for all Obs-HDUs in this file
 
     NWIN    =                    4 / Number of windows in level 3 file  
-    NWIN_L2 =                    4 / Total number of windows (incl. db and int win) in level 2 file  
+    L2NWIN  =                    4 / Total number of windows (incl. db and int win) in level 2 file  
                                                                                 
                                                                                 
 ### Keywords valid for this HDU (WINDOW0_77.05)
                                                                                 
-BTYPE   = ' '          / Type of data                                   
-UCD     = ' ' / Unified Content Descriptors v1.23           
-BUNIT   = ' '         / Physical units of calibrated data              
+    WINNO   = 2                    / Window number (starting at 0) within this study in this level 3 file
+    L2WINNO = 2                    / Window number (starting at 0) within this study in level 2 file
+    BTYPE   = ' '                  / Type of data                                   
+    UCD     = ' '                  / Unified Content Descriptors v1.23           
+    BUNIT   = ' '                  / Physical units of calibrated data              
 
                                                                  
 ### World Coordinate System (WCS) keywords

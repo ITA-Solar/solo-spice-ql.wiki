@@ -48,7 +48,7 @@ This will open a window, which lets you search your local hard disk for spice fi
     * [[SPICE_DATA::xcfit_block|spice_data_xcfit_block]]
     * Initial working version
     ```
-    ana = spice_object->xcfit_block(window_index)
+    ana = spice_data->xcfit_block(window_index)
     ```
 Coming soon:
 * “Masking” - averaging spectra over spatial regions (à la eis_mask_spectrum/pixel_mask_gui)
@@ -63,17 +63,12 @@ Coming soon:
 
 We defined a SPICE data object, called [[SPICE_DATA|spice_data]], which can be initiated with a SPICE FITS file. This object contains many methods to handle the data and the header contained in the given FITS file. It can be created using this command:
 ```
-IDL> obj = obj_new('spice_data', spice_file)
+IDL> obj = spice_data(spice_file)
 IDL> obj->help
 ```
+NOTE: It is a little-known but very handy feature of IDL objects that you can simply write ```class_name(<constructor params>)``` instead of ```obj_new('class_name',<constructor params>)```.
+
 The second line will print out all available methods of the object.
-
-Alternatively, the object can be created using the function [[SPICE_OBJECT|spice_object]]:
-```
-IDL> obj = spice_object(spice_file)
-IDL> obj->help
-```
-
 
 ## File Management Utilities
 
@@ -91,19 +86,19 @@ There are several useful tools to manage SPICE files:
 ## Currently Planned Software
 
 The plan is to provide approximately the same functionality for SPICE data as what is already available for IRIS/EIS data. Much of this is achieved by ensuring that SPICE data are stored and handled in IDL in a similar way to data from IRIS/EIS. Nevertheless, significant changes to the existing software may be necessary to account for differences in instrument data.  
-Below is a top-level listing of functionalities, in a rough and preliminary prioritised order, with reference to corresponding heritage routines in parentheses (where appropriate). Note that not all software will necessarily be available for the first remote sensing window, hence the prioritisation is important.  
+Below is a top-level listing of functionalities, in a rough and preliminary prioritised order, with reference to corresponding heritage routines in parentheses (where appropriate). Note that not all software will necessarily be available for the first remote sensing window, hence prioritization is important.  
 In general, all functionalities in the heritage routines will be preserved as far as technically possible.
 
 * SPICE object (iris_data)
     * [[SPICE_DATA|spice_data]]
     * Implemented, continuous improvement
     ```
-    obj = obj_new('spice_data', spice_file)
+    obj = spice_data(spice_file)
     obj->help
     ```
-* Routine to read SPICE FITS file into an object (iris_obj)
+* DEPRECATED: Routine to read SPICE FITS file into an object (iris_obj)
     * [[SPICE_OBJECT|spice_object]]
-    * Done
+    * Done (but now deprecated, use simply ``spice_data(spice_file)```)
     ```
     obj = spice_object(spice_file)
     obj->help
