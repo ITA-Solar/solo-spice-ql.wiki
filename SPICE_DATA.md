@@ -15,7 +15,7 @@ The second line will print out all available methods of the object.
 * [[SPICE_DATA::transform_data_for_ana|SPICE_DATA::transform_data_for_ana]]
 * [[SPICE_DATA::mk_analysis|SPICE_DATA::mk_analysis]]
 * [[SPICE_DATA::get_window_data|SPICE_DATA::get_window_data]]
-* [[SPICE_DATA::get_one_image|spice_data_get_one_image]]
+* [[SPICE_DATA::get_one_image|SPICE_DATA::get_one_image]]
 * [[SPICE_DATA::descale_array|spice_data_descale_array]]
 * [[SPICE_DATA::get_window_index|spice_data_get_window_index]]
 * [[SPICE_DATA::get_window_position|spice_data_help]]
