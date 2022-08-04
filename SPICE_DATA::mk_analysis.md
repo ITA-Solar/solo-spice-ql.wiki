@@ -3,7 +3,7 @@ in CFIT_BLOCK and XCFIT_BLOCK. Fit components are estimated and added to ANA.
 Calls [[SPICE_DATA::transform_data_for_ana|SPICE_DATA::transform_data_for_ana]].
 
 # Syntax
-`data = Obj->mk_analysis(window_index [, /no_masking] [, /approximated_slit] [, /init_all_cubes] 
+`ana = Obj->mk_analysis(window_index [, /no_masking] [, /approximated_slit] [, /init_all_cubes] 
 [, /position] [, velocity=velocity] [, /debug_plot] )`
 
 # Return Value
