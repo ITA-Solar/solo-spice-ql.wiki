@@ -9,11 +9,12 @@ The second line will print out all available methods of the object.
 
 ## Methods
 
-* [[SPICE_DATA::help|spice_data_help]]
+* [[SPICE_DATA::help|SPICE_DATA::help]]
 * [[SPICE_DATA::xcfit_block|SPICE_DATA::xcfit_block]]
 * [[SPICE_DATA::create_l3_file|SPICE_DATA::create_l3_file]]
 * [[SPICE_DATA::transform_data_for_ana|SPICE_DATA::transform_data_for_ana]]
 * [[SPICE_DATA::mk_analysis|SPICE_DATA::mk_analysis]]
+* [[SPICE_DATA::mask_regions_outside_slit|SPICE_DATA::mask_regions_outside_slit]]
 * [[SPICE_DATA::get_window_data|SPICE_DATA::get_window_data]]
 * [[SPICE_DATA::get_one_image|SPICE_DATA::get_one_image]]
 * [[SPICE_DATA::descale_array|spice_data_descale_array]]
