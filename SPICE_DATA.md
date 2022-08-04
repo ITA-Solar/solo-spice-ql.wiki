@@ -1,13 +1,13 @@
 SPICE_DATA is an IDL object that is instantiated with a SPICE FITS file. The object includes 
 various methods to get and/or manipulate the data and header keywords from the FITS file. 
-The object can be created in this ways:
+The object can be created in this way:
 ```
 IDL> obj = spice_data(spice_file)
 IDL> obj->help
 ```
 The second line will print out all available methods of the object.
 
-## Methods
+# Methods
 
 * [[SPICE_DATA::help|SPICE_DATA::help]]
 * [[SPICE_DATA::xcfit_block|SPICE_DATA::xcfit_block]]
