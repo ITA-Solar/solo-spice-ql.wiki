@@ -14,9 +14,6 @@ Integer array with 4 elements [lambda0, lambda1, y0, y1].
 The index of the window.
 
 # Keywords
-## detector
-Set this keyword to a named variable, which then will be set to either 1 or 2 
-to indicate on which detector the window is.
 ## idl_coord
 If set, the coordinates start with zero, instead of with 1.
 ## reverse_y
@@ -26,3 +23,8 @@ For dumbbells x-coordinates are flipped. If this keyword is set, the coordinates
 be flipped again, i.e. values of PXBEG3 and PXEND3 will be swapped.
 ## no_warning
 If set, warnings about x-flipping will be suppressed.
+
+# Optional Output
+## detector
+Set this keyword to a named variable, which then will be set to either 1 or 2 
+to indicate on which detector the window is.

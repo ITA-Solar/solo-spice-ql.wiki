@@ -2,10 +2,10 @@ This procedure transforms the data of a chosen window, so that it can be used
 in CFIT_BLOCK and XCFIT_BLOCK.
 
 # Syntax
-`data = Obj->transform_data_for_ana(window_index [, /no_masking] [, /approximated_slit] [, /debug_plot] 
+`spice_object->transform_data_for_ana(window_index [, /no_masking] [, /approximated_slit] [, /debug_plot] 
 [, DATA=DATA] [, LAMBDA=LAMBDA] [, WEIGHTS=WEIGHTS] [, MISSING=MISSING])`
 
-# Return Value
+# Optional Output
 ## DATA
 Data Array. Rearranged so that the spectra is on the first dimension.
 ## LAMBDA
@@ -15,7 +15,7 @@ Weights to use in the fitting process. Same dimensions as DATA. All pixels are s
 ## MISSING
 The MISSING value, used to flag missing data points,
 and parameter values at points where the fit has been
-declared as "FAILED". Set to -1000.0.
+declared as "FAILED". This is set to -1000.0 for now, because cfit_block does not handle NAN.
 
 # Arguments
 ## window_index
