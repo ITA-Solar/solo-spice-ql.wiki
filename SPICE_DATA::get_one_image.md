@@ -6,7 +6,7 @@ The array is also transposed, so that it can be directly plotted, i.e.
 array = [lambda, instrument-Y].
 
 # Syntax
-`image = spice_object->get_one_image(window_index, exposure_index, [, /nodescale] [, /debin] 
+`image = spice_object->get_one_image( window_index, exposure_index, [, /nodescale] [, /debin] 
 [, /no_masking] [, /approximated_slit] )`
 
 # Return Value

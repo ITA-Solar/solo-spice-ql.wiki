@@ -4,8 +4,8 @@ Pixels below and above the slit are set to NaN in the returned array, except if
 either 'noload' or 'no_masking' is set.
 
 # Syntax
-`data = Obj->get_window_data(window_index [, /noload] [, /nodescale] [, /no_masking] 
-[, /approximated_slit] [, /debug_plot])`
+`data = spice_object->get_window_data( window_index [, /noload] [, /nodescale] [, /no_masking] 
+[, /approximated_slit] [, /debug_plot] )`
 
 # Return Value
 Returns either the data of the window as an array or a link to the data.

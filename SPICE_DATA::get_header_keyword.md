@@ -1,7 +1,8 @@
 This method returns the specified keyword from the given window, if the keyword does not exist 'missing_value' is returned if it is provided, !NULL otherwise. This method can also return the variable values of a keyword, if it is available in the binary table extension. See keyword VARIABLE_VALUES.
 
 # Syntax
-`keyword_value = Obj-> get_header_keyword(keyword, window_index [, missing_value] [, exists=exists] [, variable_values=variable_values] [, /values_only])`
+`keyword_value = spice_object->get_header_keyword( keyword, window_index [, missing_value] 
+[, exists=exists] [, variable_values=variable_values] [, /values_only] )`
 
 # Return Value
 Returns either the scalar keyword value, the MISSING_VALUE if provided or !NULL otherwise.
@@ -9,7 +10,6 @@ Returns either the scalar keyword value, the MISSING_VALUE if provided or !NULL 
 # Arguments
 ## keyword
 The header keyword for which the value should be returned.
-
 ## window_index
 The index of the window this keyword belongs to.
 

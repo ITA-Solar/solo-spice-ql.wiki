@@ -4,8 +4,8 @@ and adds fit components to the analysis structure. After exiting xcfit_block
 by using the 'Exit' button, the routine returns the analysis structure.
 
 # Syntax
-`ana = spice_object->xcfit_block([window_index] [velocity=velocity] [, /position] 
-[, /no_masking] [, /approximated_slit]`
+`ana = spice_object->xcfit_block( [window_index] [velocity=velocity] [, /position] 
+[, /no_masking] [, /approximated_slit] )`
 
 # Return Value
 An analysis structure, which contains handles to the different data cubes, see also documentation of cfit, xcfit, cfit_block and xcfit_block.

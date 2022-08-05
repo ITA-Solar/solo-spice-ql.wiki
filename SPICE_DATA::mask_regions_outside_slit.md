@@ -53,7 +53,7 @@ y range [::get_slit_edge]
 range to NaN
 
 # Syntax
-`data = Obj->mask_regions_outside_slit(data, window_index 
+`data = spice_object->mask_regions_outside_slit( data, window_index 
 [, /approximated_slit] [, /debug_plot] )`
 
 # Return Value

@@ -3,7 +3,7 @@ and version if there is a line in the header comment beginning with '$ID: ' (com
 Then it prints out each procedure and function that has a comment line right after the definition.
 
 # Syntax
-`spice_object->help [, /description] )`
+`spice_object->help [, /description]`
 
 # Keywords
 ## description

@@ -1,7 +1,7 @@
 This method returns the content of one or more columns found in the binary extension table. If the given tag does not exist, the same structure is returned with empty fields, except the tag 'TTYPE' is populated with the provided ttype. When requesting the data of only one TTYPE, one can set the keyword VALUES_ONLY to receive the data only as an array, instead of the structure.
 
 # Syntax
-`data = Obj->get_bintable_data([ttypes] [, /values_only])`
+`data = spice_object->get_bintable_data( [ttypes] [, /values_only] )`
 
 # Return Value
 array of structure of type:  

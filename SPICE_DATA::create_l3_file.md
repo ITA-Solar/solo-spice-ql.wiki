@@ -8,8 +8,8 @@ into a level 3 FITS file and moves this file into the $SPICE_DATA directory.
 The data cube will be saved in its original untransformed configuration.
 
 # Syntax
-`l3_filename = spice_object->create_l3_file([window_index] [, /no_masking] [, /approximated_slit] 
-[, /no_fitting] [, /no_widget] [, /position] [, velocity=velocity])`
+`l3_filename = spice_object->create_l3_file( [window_index] [, /no_masking] [, /approximated_slit] 
+[, /no_fitting] [, /no_widget] [, /position] [, velocity=velocity] )`
 
 # Return Value
 The path and name of the Level 3 FITS file. And a level 3 FITS file, 

@@ -1,7 +1,7 @@
 Returns the window index/indices which contain a given wavelength or window name.
 
 # Syntax
-`array = spice_object->get_window_index(input)`
+`array = spice_object->get_window_index( input )`
 
 # Return Value
 Integer array, with as many elements as input.

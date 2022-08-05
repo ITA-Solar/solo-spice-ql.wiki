@@ -2,8 +2,8 @@ This procedure transforms the data of a chosen window, so that it can be used
 in CFIT_BLOCK and XCFIT_BLOCK.
 
 # Syntax
-`spice_object->transform_data_for_ana(window_index [, /no_masking] [, /approximated_slit] [, /debug_plot] 
-[, DATA=DATA] [, LAMBDA=LAMBDA] [, WEIGHTS=WEIGHTS] [, MISSING=MISSING])`
+`spice_object->transform_data_for_ana, window_index [, /no_masking] [, /approximated_slit] [, /debug_plot] 
+[, DATA=DATA] [, LAMBDA=LAMBDA] [, WEIGHTS=WEIGHTS] [, MISSING=MISSING]`
 
 # Optional Output
 ## DATA

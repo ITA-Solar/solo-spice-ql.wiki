@@ -3,7 +3,7 @@ The position is given as a 4-element vector, with [lambda0, lambda1, y0, y1].
 Note: y0 > y1, but lambda0 < lambda1.
 
 # Syntax
-`array = spice_object->get_window_position(window_index [, detector=detector] 
+`array = spice_object->get_window_position( window_index [, detector=detector] 
 [, /idl_coord] [, /reverse_y] [, /reverse_x] [, /no_warning] )`
 
 # Return Value
