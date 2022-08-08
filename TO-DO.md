@@ -124,3 +124,4 @@ directly into the develop branch
 - Adds method 'get_number_extensions'
 - get_header method returns now also headers that are not data windows
 - Adds method 'check_extension_index'
+- 'get_header_keyword' now uses fxpar
