@@ -1,12 +1,13 @@
-This routine returns the data of the specified window and exposure index. If 'nodescale' keyword is set,
-the function returns the data without applying 'descale_array' function.
+This routine returns the data of the specified window and exposure index. If 'noscale' keyword is set,
+the output data will not be scaled using the optional BSCALE and BZERO keywords in the 
+FITS header.
 The exposure index is in the first dimension of the 4D cube in case the study type is 'Raster',
 and in the fourth dimension if study type is 'Sit-and-stare'.
 The array is also transposed, so that it can be directly plotted, i.e.
 array = [lambda, instrument-Y].
 
 # Syntax
-`image = spice_object->get_one_image( window_index, exposure_index, [, /nodescale] [, /debin] 
+`image = spice_object->get_one_image( window_index, exposure_index, [, /noscale] [, /debin] 
 [, /no_masking] [, /approximated_slit] )`
 
 # Return Value
@@ -20,8 +21,10 @@ A scalar integer giving the index of the window to be returned.
 The index of the desired exposure.
 
 # Keywords
-## nodescale 
-If set, does not call descale_array.
+## noscale
+If present and non-zero, then the output data will not be
+scaled using the optional BSCALE and BZERO keywords in the 
+FITS header.   Default is to scale.
 ## debin
 If set, the image will be expanded if binning is GT 1, and data values
 will be divided by the binning value.

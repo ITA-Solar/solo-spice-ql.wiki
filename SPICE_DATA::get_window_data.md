@@ -4,7 +4,7 @@ Pixels below and above the slit are set to NaN in the returned array, except if
 either 'noload' or 'no_masking' is set.
 
 # Syntax
-`data = spice_object->get_window_data( window_index [, /noload] [, /nodescale] [, /no_masking] 
+`data = spice_object->get_window_data( window_index [, /noload] [, /noscale] [, /no_masking] 
 [, /approximated_slit] [, /debug_plot] )`
 
 # Return Value
@@ -18,8 +18,10 @@ The index of the desired window.
 ## noload
 If set, the data is NOT read from the file and returned as an array, 
 instead a link to the data is returned.
-## nodescale
-If set, does not call descale_array, ignored if 'load' is not set.
+## noscale
+If present and non-zero, then the output data will not be
+scaled using the optional BSCALE and BZERO keywords in the 
+FITS header.   Default is to scale.
 ## no_masking
 If set, then [[SPICE_DATA::mask_regions_outside_slit|SPICE_DATA::mask_regions_outside_slit]] will NOT be called on the data.
 This procedure masks any y regions in a narrow slit data cube that don't contain
