@@ -3,12 +3,12 @@
 ## method get_header
 
 - ~~make string array default output, change the switch to struct~~
-- read in all headers, not only for the windows
+- ~~read in all headers, not only for the windows~~
 
 
 ## method get_header_keyword
 
-- use fxpar instead of structure
+- ~~use fxpar instead of structure~~
 
 
 ## method mk_analysis
