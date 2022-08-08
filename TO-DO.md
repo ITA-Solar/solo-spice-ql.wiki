@@ -52,12 +52,12 @@
 - ~~ANA structure, gauss fits parameter names, change in mk_comp_gauss~~  
   - ~~Amplitude -> intensity~~
   - ~~Position -> velocity (if TRANS_B is not 0), lambda otherwise~~
-    - find out how to get velocity through xcfit_block
+    - ~~find out how to get velocity through xcfit_block~~
   - ~~Width -> width~~
 
-- Create method to make jpeg of each fit parameter
-  - jpeg file name: ......_WINNO_CMPNO_parameter.jpeg
-  - ........ = solo_L3_spice-n-sit_20210425T224556_V01_50331981-000
+- ~~Create method to make jpeg of each fit parameter~~
+  - ~~jpeg file name: ......_WINNO_CMPNO_parameter.jpeg~~
+  - ~~........ = solo_L3_spice-n-sit_20210425T224556_V01_50331981-000~~
   - ~~drop WINNO for demonstration, and use window with CIII line~~
 
 
