@@ -122,3 +122,5 @@ directly into the develop branch
 - Loads data directly, all assoc things removed. This should make it compatible with compressed FITS files.
 - Load all extensions and their headers, not only data windows
 - Adds method 'get_number_extensions'
+- get_header method returns now also headers that are not data windows
+- Adds method 'check_extension_index'
