@@ -23,6 +23,7 @@ The second line will print out all available methods of the object.
 * [[SPICE_DATA::get_header_keyword|SPICE_DATA::get_header_keyword]]
 * [[SPICE_DATA::get_header|SPICE_DATA::get_header]]
 * [[SPICE_DATA::get_number_windows|SPICE_DATA::get_number_windows]]
+* [[SPICE_DATA::get_number_extensions|SPICE_DATA::get_number_extensions]]
 * [[SPICE_DATA::get_title|SPICE_DATA::get_title]]
 * [[SPICE_DATA::get_obs_id|SPICE_DATA::get_obs_id]]
 * [[SPICE_DATA::get_start_time|SPICE_DATA::get_start_time]]
