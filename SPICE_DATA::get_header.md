@@ -1,14 +1,14 @@
-This method returns the header of the given window, either as a string array or as a structure.
+This method returns the header of the given extension, either as a string array or as a structure.
 
 # Syntax
-`header = spice_object->get_header( window_index [, /lower_dumbbell] [, /upper_dumbbell] [, /structure] )`
+`header = spice_object->get_header( extension_index [, /lower_dumbbell] [, /upper_dumbbell] [, /structure] )`
 
 # Return Value
-Returns either the scalar keyword value, the MISSING_VALUE if provided or !NULL otherwise.
+Returns the header as a string array or a structure.
 
 # Arguments
-## window_index
-The index of the window for which the header should be returned.
+## extension_index
+The index of the extension for which the header should be returned.
 This index will be ignored if either LOWER_DUMBBELL or UPPER_DUMBBELL is set.
 
 # Keywords

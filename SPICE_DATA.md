@@ -54,6 +54,7 @@ The second line will print out all available methods of the object.
 * [[SPICE_DATA::get_spatial_binning|SPICE_DATA::get_spatial_binning]]
 * [[SPICE_DATA::get_spectral_binning|SPICE_DATA::get_spectral_binning]]
 * [[SPICE_DATA::check_window_index|SPICE_DATA::check_window_index]]
+* [[SPICE_DATA::check_extension_index|SPICE_DATA::check_extension_index]]
 * [[SPICE_DATA::has_dumbbells|SPICE_DATA::has_dumbbells]]
 * [[SPICE_DATA::get_dumbbells_index|SPICE_DATA::get_dumbbells_index]]
 * [[SPICE_DATA::get_bintable_ttypes |SPICE_DATA::get_bintable_ttypes]]
