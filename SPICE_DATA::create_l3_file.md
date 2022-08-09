@@ -9,7 +9,7 @@ The data cube will be saved in its original untransformed configuration.
 
 # Syntax
 `l3_filename = spice_object->create_l3_file( [window_index] [, /no_masking] [, /approximated_slit] 
-[, /no_fitting] [, /no_widget] [, /position] [, velocity=velocity] )`
+[, /no_fitting] [, /no_widget] [, /position] [, velocity=velocity] [, /official_l3dir] )`
 
 # Return Value
 The path and name of the Level 3 FITS file. And a level 3 FITS file, 
@@ -48,3 +48,6 @@ Default is zero.
 ## position
 If set, then the line position is NOT represented by the velocity
 relative to a lab wavelength, but as the wavelength.
+## official_l3dir
+If set, the file will be moved to the directory $SPICE_DATA/level3, the directory
+for the official level 3 files.
