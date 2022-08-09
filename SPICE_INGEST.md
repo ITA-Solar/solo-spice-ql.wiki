@@ -21,11 +21,13 @@ If set, then the level part of the default path is omitted (e.g. $SPICE_DATA/202
 If set and 'filename' is a directory, then the program looks for spice files recurrently, i.e. in all subdirectories.
 ## help
 If set, then a help message is printed.
+## user_dir
+If set, the file(s) will be moved into $SPICE_DATA/user/ instead of $SPICE_DATA/
+
+# Optional Output
 ## destination
 Set this keyword to a named variable that receives a string array of same length than 'filename' or, in case 'filename' is a directory, of length of the number of files found in that directory. Contains the paths of each file after the move. This path is identical to its origin if the file hasn't been moved.
 ## file_moved
 Set this keyword to a named variable that receives an integer array of same length than 'destination'. Indicates which files have been moved (1=moved, 0=not moved).
 ## files_found
 Set this keyword to a named variable that receives a string array of same length than 'destination'. Contains all files that have been found, if input was a directory. Else it is identical to 'filename'.
-## user_dir
-If set, the file(s) will be moved into $SPICE_DATA/user/ instead of $SPICE_DATA/
