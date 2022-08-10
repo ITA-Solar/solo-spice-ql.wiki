@@ -68,8 +68,7 @@ instead of $SPICE_DATA/level2/2020/06/21/).
 If set, then the tree structure won't be appended to 'top_dir' (e.g. TOP_DIR/level2/ 
 instead of TOP_DIR/level2/2020/06/21/).
 ## user_dir
-If set, the procedure searches in $SPICE_DATA/user/ instead of $SPICE_DATA/.
-his keyword is ignored if TOP_DIR is provided.
+If set, the procedure searches in TOP_DIR/user/ instead of TOP_DIR/.
 ## search_subdir
 If set then the program looks for spice files recurrently, i.e. in all subdirectories.
 ## ignore_time
