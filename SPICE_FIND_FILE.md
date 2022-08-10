@@ -1,5 +1,5 @@
 # Description
-This routine returns the path(s) and name(s) of SPICE raster files that correspond to the 
+This routine returns the path(s) and name(s) of SPICE FITS files that correspond to the 
 specified time or lie within a given time window. The logic for what filename(s) is returned 
 is as follows:
 
@@ -10,6 +10,9 @@ are returned.
 If both, the end and start time are given, all files within the time window are returned or, 
 if SEQUENCE keyword is set, all SPICE observations that have at least one file within the 
 time window are returned.
+
+The routine also returns files that are compressed with gzip. These files can be used
+directly with the [[SPICE_DATA|SPICE_DATA]] object.
 
 # Syntax
 `Result = SPICE_FIND_FILE(time_start [, time_end=time_end] [, level=level] [, top_dir=top_dir] 

@@ -7,6 +7,8 @@ IDL> obj->help
 ```
 The second line will print out all available methods of the object.
 
+SPICE_DATA can also be initialised with compressed files (*.fits.gz).
+
 # Methods
 
 * [[SPICE_DATA::help|SPICE_DATA::help]]
