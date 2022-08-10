@@ -26,7 +26,7 @@
 - create an interface for level 3 files, before opening it in xcfit_block
 - create level2/3 control window (overview of the content of level 2/3 file and create/open windows)
 - add a filter for studytyp and purpose and slit_wid
-- incorporate somehow $SPICE_DATA/user/
+- ~~incorporate somehow $SPICE_DATA/user/~~
 
 
 # SPICE_XCONTROL
@@ -42,7 +42,7 @@
 - ~~clean up method xcfit_block (several methods)~~
 - ~~rename create_l3 -> create_l3_file~~
 - add keyword output_filename
-- save files in $SPICE_DATA/user/level3/…
+- ~~save files in $SPICE_DATA/user/level3/…~~
 - ~~create method mk_analysis which returns ana.~~
 - ~~delete  RESULT, RESIDual, INCLUDE, CONST in call to mk_analysis~~
 - ~~rename some keywords, see [[here|level3_fits_file_ext0_new]]~~
