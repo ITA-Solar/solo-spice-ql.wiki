@@ -125,3 +125,6 @@ directly into the develop branch
 - get_header method returns now also headers that are not data windows
 - Adds method 'check_extension_index'
 - 'get_header_keyword' now uses fxpar
+- Fits files can now be moved to the $SPICE_DATA/user/ directory. This is the default, if l3 files are generated via the SPICE_DATA object
+- spice_find_file and spice_xfiles have been adapted to include the user directory
+- SPICE_DATA, SPICE_XFILES and SPICE_GEN_CAT can now also read gz files
