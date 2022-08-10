@@ -1,5 +1,7 @@
 # Description
-This routine takes as input a SPICE filename (or list of files, or a directory) and correctly places them in the SPICE data tree, creating new directories if necessary. The environment variable SPICE_DATA needs to be defined.
+This routine takes as input a SPICE filename (or list of files, or a directory) and correctly 
+places them in the SPICE data tree, creating new directories if necessary. The environment 
+variable SPICE_DATA needs to be defined.
 
 # Syntax
 `spice_ingest, filename [, index=index] [, /force] [, /nolevel] [, /search_subdir] [, /help] 
@@ -31,3 +33,8 @@ Set this keyword to a named variable that receives a string array of same length
 Set this keyword to a named variable that receives an integer array of same length than 'destination'. Indicates which files have been moved (1=moved, 0=not moved).
 ## files_found
 Set this keyword to a named variable that receives a string array of same length than 'destination'. Contains all files that have been found, if input was a directory. Else it is identical to 'filename'.
+
+# Example
+This would move all SPICE FITS files from the current directory into the $SPICE_DATA directory:
+
+`spice_ingest, './'`
