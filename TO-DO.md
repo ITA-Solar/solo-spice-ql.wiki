@@ -128,4 +128,6 @@ directly into the develop branch
 - Fits files can now be moved to the $SPICE_DATA/user/ directory. This is the default, if l3 files are generated via the SPICE_DATA object
 - spice_find_file and spice_xfiles have been adapted to include the user directory
 - SPICE_DATA, SPICE_XFILES and SPICE_GEN_CAT can now also read gz files
+- SPICE_CAT now reads .sav file, if it doesn't exist, it creates it from the .csv file
 - SLIT_WID is now also shown in spice_xfiles
+- SPICE_XFILES has now new filters to be applied to found files (PURPOSE, STUDYTYP, SLIT_WID)
