@@ -25,7 +25,7 @@
 
 - create an interface for level 3 files, before opening it in xcfit_block
 - create level2/3 control window (overview of the content of level 2/3 file and create/open windows)
-- add a filter for studytyp and purpose and slit_wid
+- ~~add a filter for studytyp and purpose and slit_wid~~
 - ~~incorporate somehow $SPICE_DATA/user/~~
 
 
