@@ -131,3 +131,4 @@ directly into the develop branch
 - SPICE_CAT now reads .sav file, if it doesn't exist, it creates it from the .csv file
 - SLIT_WID is now also shown in spice_xfiles
 - SPICE_XFILES has now new filters to be applied to found files (PURPOSE, STUDYTYP, SLIT_WID)
+- mk_analysis initialises result cube now with initial parameter values, instead of zero
