@@ -13,7 +13,7 @@
 
 ## method mk_analysis
 
-- init_all_cubes: do not initialise with value zero, but with initial value of parameters, and missing for Chi^2
+- ~~init_all_cubes: do not initialise with value zero, but with initial value of parameters, and missing for Chi^2~~
 
 
 ## General
