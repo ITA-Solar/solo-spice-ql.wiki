@@ -45,8 +45,10 @@ will appended to the top directory.
 * `Use Date-tree-structure in path`: If activated, subfolders are added to the search 
 directory according to the given time window, the subfolders have the format `yyyy/mm/dd/`.
 * `Search subdirectories`: If activated, the search will be performed recurrently, i.e. 
-all subdirectories of the search directory are searched. This may slow down the search 
-significantly, depending on the number of subfolders.
+all subdirectories of the search directory are searched. It is recommended to activate 
+this option, when there are no subdirectories in the search folder, because this will
+increase the speed the files are found. This may slow down the search 
+significantly, if there are many subfolders.
 * `Start "user dir"`: If activated, the search will be performed in the user directory,
 which will be added between top directory and level directory.
 * `Start Search`: Clicking this button will start the search, the results will then be 
@@ -57,11 +59,16 @@ which contains information about all available (not necessarily locally) SPICE F
 The selected files will be displayed in SPICE_XFILES after closing this new window.
 
 ## Fourth row
+This row contains the filters that can be applied to the found files. You can filter
+for a specific 'Purpose' or 'Study type' or limit the displayed OBS to certain range
+of 'Slit width'.
+
+## Fifth row
 This row is a text field to display the results. Particularly, this text field will display 
 all found sequences with some information about them. Selecting one line will display all 
 files that belong to this sequence in the lowest part of the GUI.
 
-## Fifth row
+## Sixth row
 This row is a text field to display the results. Here, all files that belong to the selected 
 sequence will be shown. Double-clicking a file has the same effect as selecting a file and 
 clicking `Confirm selection`.
