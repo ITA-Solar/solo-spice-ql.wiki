@@ -42,6 +42,7 @@
 - ~~clean up method xcfit_block (several methods)~~
 - ~~rename create_l3 -> create_l3_file~~
 - add keyword output_filename
+  - ~~added instead keyword top_dir~~ I do not want to change the filenames if possible
 - ~~save files in $SPICE_DATA/user/level3/…~~
 - ~~create method mk_analysis which returns ana.~~
 - ~~delete  RESULT, RESIDual, INCLUDE, CONST in call to mk_analysis~~
@@ -132,3 +133,4 @@ directly into the develop branch
 - SLIT_WID is now also shown in spice_xfiles
 - SPICE_XFILES has now new filters to be applied to found files (PURPOSE, STUDYTYP, SLIT_WID)
 - mk_analysis initialises result cube now with initial parameter values, instead of zero
+- Adds top_dir keyword to spice_ingest and SPICE_DATA::create_l3_file, that allows moving, saving files to a user-defined directory
