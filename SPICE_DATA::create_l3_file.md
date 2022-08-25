@@ -9,11 +9,17 @@ The data cube will be saved in its original untransformed configuration.
 
 # Syntax
 `l3_filename = spice_object->create_l3_file( [window_index] [, /no_masking] [, /approximated_slit] 
-[, /no_fitting] [, /no_widget] [, /position] [, velocity=velocity] [, /official_l3dir] )`
+[, /no_fitting] [, /no_widget] [, /position] [, velocity=velocity] [, /official_l3dir] 
+[, top_dir=top_dir] )`
 
 # Return Value
 The path and name of the Level 3 FITS file. And a level 3 FITS file, 
 saved to directory $SPICE_DATA/level3/ .
+
+# Optional inputs
+## top_dir
+A path to a directory in which the file should be saved. The necessary subdirectories will
+be created (e.g. level2/2020/03/26).
 
 # Arguments
 ## window_index
