@@ -5,7 +5,7 @@ variable SPICE_DATA needs to be defined.
 
 # Syntax
 `spice_ingest, filename [, index=index] [, /force] [, /nolevel] [, /search_subdir] [, /help] 
-[, /user_dir] [, top_dir=top_dir] 
+[, /user_dir] [, top_dir=top_dir] [, dry_run=dry_run] 
 [, destination=destination] [, file_moved=file_moved] [, files_found=files_found]`
 
 # Arguments
@@ -35,6 +35,9 @@ all subdirectories.
 If set, then a help message is printed.
 ## user_dir
 If set, the file(s) will be moved into $SPICE_DATA/user/ instead of $SPICE_DATA/
+## dry_run
+If set, the file won't be moved, no directories will be created. The optional outputs 
+will be the same as if this keyword was not set.
 
 # Optional Output
 ## destination
