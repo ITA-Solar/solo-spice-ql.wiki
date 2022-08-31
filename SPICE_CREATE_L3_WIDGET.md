@@ -9,7 +9,7 @@ The widget is modal if a parent widget is provided.
 `result = spice_create_l3_widget( l2_object [, group_leader] [, window_index=window_index] 
 [, /no_masking] [, /approximated_slit] 
 [, /no_fitting] [, /no_widget] [, /position] [, velocity=velocity] 
-[, /official_l3dir] [, top_dir=top_dir] [, /save_not]`
+[, /official_l3dir] [, top_dir=top_dir] [, /save_not] [, /block_save] )`
 
 
 # Return value
@@ -72,7 +72,8 @@ for the official level 3 files.
 ## save_not
 If set, then the FITS file will not be saved. The output is otherwise the same as if
 this keyword has not been set.
-
+## block_save
+If set, then the option to save the FITS file is not shown.
 
 # Description of the GUI
 ## Row 1
