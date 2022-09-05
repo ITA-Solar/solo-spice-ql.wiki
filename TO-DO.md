@@ -1,4 +1,3 @@
-- look at initial value of fit components, make it more efficient
 
 # SPICE_DATA object
 
@@ -16,17 +15,23 @@
 ## method mk_analysis
 
 - ~~init_all_cubes: do not initialise with value zero, but with initial value of parameters, and missing for Chi^2~~
+- look at initial value of fit components, make it more efficient, possibly use moments
 
 
 ## General
 
 - change window_index to extension_number
+- make sure changed keywords are backwards-compatible. If not, keep old one, and add warning
 
 
 # SPICE_XFILES
 
-- create an interface for level 3 files, before opening it in xcfit_block
-- create level2/3 control window (overview of the content of level 2/3 file and create/open windows)
+- ~~create an interface for level 3 files, before opening it in xcfit_block~~
+  - user should not save in official directory
+- ~~create level2/3 control window (overview of the content of level 2/3 file and create/open windows)~~
+  - official l3 should not be editable
+  - let user copy windows from official to user version
+  - do not show 'other' version, but show 'other' in 3rd column if necessary
 - ~~add a filter for studytyp and purpose and slit_wid~~
 - ~~incorporate somehow $SPICE_DATA/user/~~
 
