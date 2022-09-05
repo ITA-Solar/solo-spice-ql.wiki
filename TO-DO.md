@@ -1,3 +1,5 @@
+- look at initial value of fit components, make it more efficient
+
 # SPICE_DATA object
 
 ## method get_header
