@@ -21,25 +21,25 @@
 ## General
 
 - change window_index to extension_number
-- make sure changed keywords are backwards-compatible. If not, keep old one, and add warning
+- ~~make sure changed keywords are backwards-compatible. If not, keep old one, and add warning~~
 
 
 # SPICE_XFILES
 
 - ~~create an interface for level 3 files, before opening it in xcfit_block~~
-  - user should not save in official directory
+  - ~~user should not save in official directory~~
 - ~~create level2/3 control window (overview of the content of level 2/3 file and create/open windows)~~
-  - official l3 should not be editable
-  - let user copy windows from official to user version
-  - do not show 'other' version, but show 'other' in 3rd column if necessary
+  - ~~official l3 should not be editable~~
+  - ~~let user copy windows from official to user version~~
+  - ~~do not show 'other' version, but show 'other' in 3rd column if necessary~~
 - ~~add a filter for studytyp and purpose and slit_wid~~
 - ~~incorporate somehow $SPICE_DATA/user/~~
 
 
 # SPICE_XCONTROL
 
-- add a button to create a level 3 file, check if it already exists, and open the old one if desired
-  - button exists now, but needs to have more options etc...
+- ~~add a button to create a level 3 file, check if it already exists, and open the old one if desired~~
+  - ~~button exists now, but needs to have more options etc...~~
 - add mask_regions_outside_slit on/off in xcontrol and call this function before calling a ql software.  
   Or possibly add this toggle in the ql software, so that the user can toggle while looking at it. Now masking is by default on, except on xdetector.
 
