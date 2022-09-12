@@ -1,3 +1,4 @@
+
 # SPICE_DATA object
 
 ## method get_header
@@ -14,25 +15,31 @@
 ## method mk_analysis
 
 - ~~init_all_cubes: do not initialise with value zero, but with initial value of parameters, and missing for Chi^2~~
+- look at initial value of fit components, make it more efficient, possibly use moments
 
 
 ## General
 
 - change window_index to extension_number
+- ~~make sure changed keywords are backwards-compatible. If not, keep old one, and add warning~~
 
 
 # SPICE_XFILES
 
-- create an interface for level 3 files, before opening it in xcfit_block
-- create level2/3 control window (overview of the content of level 2/3 file and create/open windows)
+- ~~create an interface for level 3 files, before opening it in xcfit_block~~
+  - ~~user should not save in official directory~~
+- ~~create level2/3 control window (overview of the content of level 2/3 file and create/open windows)~~
+  - ~~official l3 should not be editable~~
+  - ~~let user copy windows from official to user version~~
+  - ~~do not show 'other' version, but show 'other' in 3rd column if necessary~~
 - ~~add a filter for studytyp and purpose and slit_wid~~
 - ~~incorporate somehow $SPICE_DATA/user/~~
 
 
 # SPICE_XCONTROL
 
-- add a button to create a level 3 file, check if it already exists, and open the old one if desired
-  - button exists now, but needs to have more options etc...
+- ~~add a button to create a level 3 file, check if it already exists, and open the old one if desired~~
+  - ~~button exists now, but needs to have more options etc...~~
 - add mask_regions_outside_slit on/off in xcontrol and call this function before calling a ql software.  
   Or possibly add this toggle in the ql software, so that the user can toggle while looking at it. Now masking is by default on, except on xdetector.
 
@@ -134,3 +141,7 @@ directly into the develop branch
 - SPICE_XFILES has now new filters to be applied to found files (PURPOSE, STUDYTYP, SLIT_WID)
 - mk_analysis initialises result cube now with initial parameter values, instead of zero
 - Adds top_dir keyword to spice_ingest and SPICE_DATA::create_l3_file, that allows moving, saving files to a user-defined directory
+- Create new GUI 'SPICE_XCONTROL_L23', which shows an overview of a level 2 and its level 3 files, lets user create level 3 files
+- Create new GUI 'SPICE_CREATE_L3_WIDGET' to let user choose different options when creating a level 3 file
+- Create new GUI 'SPICE_OVERWRITE_L3_FILE' which pops up when user tries to overwrite level 3 file, lets user open xcontrol_l23
+- SPICE_XFILES and SPICE_XCONTROL use now the new GUIs
