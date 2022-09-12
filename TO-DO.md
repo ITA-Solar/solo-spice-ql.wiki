@@ -141,3 +141,6 @@ directly into the develop branch
 - SPICE_XFILES has now new filters to be applied to found files (PURPOSE, STUDYTYP, SLIT_WID)
 - mk_analysis initialises result cube now with initial parameter values, instead of zero
 - Adds top_dir keyword to spice_ingest and SPICE_DATA::create_l3_file, that allows moving, saving files to a user-defined directory
+- Create new GUI 'SPICE_XCONTROL_L23', which shows an overview of a level 2 and its level 3 files, lets user create level 3 files
+- Create new GUI 'SPICE_CREATE_L3_WIDGET' to let user choose different options when creating a level 3 file
+- Create new GUI 'SPICE_OVERWRITE_L3_FILE' which pops up when user tries to overwrite level 3 file, lets user open xcontrol_l23
