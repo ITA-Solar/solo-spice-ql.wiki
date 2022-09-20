@@ -1,3 +1,8 @@
+https://github.com/ITA-Solar/solo-spice-ql/pull/38
+https://github.com/ITA-Solar/solo-spice-ql/pull/40
+https://github.com/ITA-Solar/solo-spice-ql/pull/41
+https://github.com/ITA-Solar/solo-spice-ql/pull/44
+
 ## Diverse changes
 https://github.com/ITA-Solar/solo-spice-ql/pull/46
 - Replaces LOAD keyword with NOLOAD in spice_data::get_window_data
