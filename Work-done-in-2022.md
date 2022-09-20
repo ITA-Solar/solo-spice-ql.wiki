@@ -47,3 +47,6 @@ directly into the develop branch
 - Create new GUI 'SPICE_CREATE_L3_WIDGET' to let user choose different options when creating a level 3 file
 - Create new GUI 'SPICE_OVERWRITE_L3_FILE' which pops up when user tries to overwrite level 3 file, lets user open xcontrol_l23
 - SPICE_XFILES and SPICE_XCONTROL use now the new GUIs
+
+Publish all these changes
+https://github.com/ITA-Solar/solo-spice-ql/pull/56
