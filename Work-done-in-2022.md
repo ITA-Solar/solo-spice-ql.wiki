@@ -1,5 +1,5 @@
 - Adds methods to get binary table columns from SPICE FITS file
-  https://github.com/ITA-Solar/solo-spice-ql/pull/38  
+  - https://github.com/ITA-Solar/solo-spice-ql/pull/38  
 https://github.com/ITA-Solar/solo-spice-ql/pull/40  
 https://github.com/ITA-Solar/solo-spice-ql/pull/41  
 https://github.com/ITA-Solar/solo-spice-ql/pull/44  
