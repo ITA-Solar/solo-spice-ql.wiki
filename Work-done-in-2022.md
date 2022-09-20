@@ -1,8 +1,9 @@
-- Adds methods to get binary table columns from SPICE FITS file
+- New file ana2fits, Adds new tag 'nexp', documentation
   - https://github.com/ITA-Solar/solo-spice-ql/pull/38  
-https://github.com/ITA-Solar/solo-spice-ql/pull/40  
-https://github.com/ITA-Solar/solo-spice-ql/pull/41  
-https://github.com/ITA-Solar/solo-spice-ql/pull/44  
+- Compacts code for level 3 file generation
+  - https://github.com/ITA-Solar/solo-spice-ql/pull/40  
+- Adds methods to get binary table columns from SPICE FITS file
+  - https://github.com/ITA-Solar/solo-spice-ql/pull/44  
 
 ## Diverse changes
 https://github.com/ITA-Solar/solo-spice-ql/pull/46
