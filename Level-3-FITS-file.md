@@ -5,8 +5,11 @@ A level 3 SPICE FITS file consists of 7 extensions per window. All data cubes ar
 
 ## Using a GUI
 
-Level 3 SPICE FITS files can be generated using a GUI, this GUI can be opened from SPICE_XFILES or SPICE_XCONTROL.
-A bit more info...
+Level 3 SPICE FITS files can be generated using a GUI, either through SPICE_XFILES or SPICE_XCONTROL.
+
+In [[SPICE_XFILES|SPICE_XFILES]] you can click on the button 'Open file in XControl_L23', which will open [[SPICE_XCONTROL_L23|SPICE_XCONTROL_L23]]. This GUI lets you create level 3 data for single windows at a time or for whole level 2 files.
+
+In [[SPICE_XCONTROL|SPICE_XCONTROL]], there's the button 'Create level 3 files', which opens the GUI [[SPICE_CREATE_L3_WIDGET|SPICE_CREATE_L3_WIDGET]].
 
 
 
