@@ -113,13 +113,13 @@ All keywords from the level 2 file are included in this extension's header. Howe
                                                                  
 ### World Coordinate System (WCS) keywords
 
-CTYPE1  = 'PARAMETER'      /  Type of 1st coordinate (fit parameter)                        
-CNAME1  = 'Fit Parameter'          /  Name of 1st coordinate                        
-CUNIT1  = '        '           /  Units for 1st coordinate (for CRVAL1, CDELT1)  
-CRVAL1  =              1.00000 /  [] 1st coordinate of reference point          
-CDELT1  =              1.00000 /  [] Increment of 1st coord at ref point        
-CRPIX1  =              1.00000 /  [pixel] 1st pixel index of reference point    
-PC1_1   =              1.00000 /  Default value, no rotation                    
+    CTYPE1  = 'PARAMETER'      /  Type of 1st coordinate (fit parameter)                        
+    CNAME1  = 'Fit Parameter'          /  Name of 1st coordinate                        
+    CUNIT1  = '        '           /  Units for 1st coordinate (for CRVAL1, CDELT1)  
+    CRVAL1  =              1.00000 /  [] 1st coordinate of reference point          
+    CDELT1  =              1.00000 /  [] Increment of 1st coord at ref point        
+    CRPIX1  =              1.00000 /  [pixel] 1st pixel index of reference point    
+    PC1_1   =              1.00000 /  Default value, no rotation                    
                                                                                 
 CTYPE2  = 'HPLN-TAN'           /  Type of 2nd coordinate                        
 CNAME2  = 'Helioprojective longitude (Solar X) (Degenerate Dimension)' /  Name o  
