@@ -75,7 +75,11 @@ clicking `Confirm selection`.
 * `Confirm selection`: If a file has been selected, the program calls 
 [[SPICE_XCONTROL|spice_xcontrol]] with this file as input. This opens a new window, 
 showing an overview of the content of the file and options to open the different quicklook 
-softwares.
+software.
+* `Openn file in XControl_L23`: If a file has been selected, the program calls 
+[[SPICE_XCONTROL_L23|SPICE_XCONTROL_L23]] with this file as input. This opens a new window, 
+showing an overview of the content of the file and options to open, edit or create level 3 data for one 
+or more windows.
 * `Print filename to console`: If a file has been selected, its full path will be printed 
 in the console.
 
