@@ -40,8 +40,3 @@ or if it was found in the official location, i.e. under $SPICE_DATA/level3/yyyy/
 ## Column 3
 This is the column for the user's level 3 file. This level 3 file will be shown if it either was provided as input,
 or if it was found in the user subdirectory, i.e. under $SPICE_DATA/user/level3/yyyy/mm/dd/.
-
-## Column 4
-This is the column for the user's level 3 file in the user-defined directory. This level 3 file will be shown 
-if it either was provided as input, or if the `show_other` keyword was set.
-The file should be in the directory some_top_directory/level3/yyyy/mm/dd/.
