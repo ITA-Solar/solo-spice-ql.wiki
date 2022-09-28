@@ -121,32 +121,32 @@ All keywords from the level 2 file are included in this extension's header. Howe
     CRPIX1  =              1.00000 /  [pixel] 1st pixel index of reference point    
     PC1_1   =              1.00000 /  Default value, no rotation                    
                                                                                 
-CTYPE2  = 'HPLN-TAN'           /  Type of 2nd coordinate                        
-CNAME2  = 'Helioprojective longitude (Solar X) (Degenerate Dimension)' /  Name o  
-CUNIT2  = 'arcsec  '           /  Units for 2nd coordinate (for CRVAL2, CDELT2)  
-CRVAL2  =       -85.0371216134 /  [arcsec] 2nd coordinate of reference point    
-CDELT2  =        1.00000000000 /  [arcsec] Increment of 2nd coord at ref point  
-CRPIX2  =        1.00000000000 /  [pixel] 2nd pixel index of reference point    
-PC2_2   =       0.999394268335 /  Non-default value due to CROTA degrees S/C rol  
-PC2_3   =      0.0382112900591 /  Contribution of dim 3 to coord 2 due to roll  
+    CTYPE2  = 'HPLN-TAN'           /  Type of 2nd coordinate                        
+    CNAME2  = 'Helioprojective longitude (Solar X) (Degenerate Dimension)' /  Name o  
+    CUNIT2  = 'arcsec  '           /  Units for 2nd coordinate (for CRVAL2, CDELT2)  
+    CRVAL2  =       -85.0371216134 /  [arcsec] 2nd coordinate of reference point    
+    CDELT2  =        1.00000000000 /  [arcsec] Increment of 2nd coord at ref point  
+    CRPIX2  =        1.00000000000 /  [pixel] 2nd pixel index of reference point    
+    PC2_2   =       0.999394268335 /  Non-default value due to CROTA degrees S/C rol  
+    PC2_3   =      0.0382112900591 /  Contribution of dim 3 to coord 2 due to roll  
                                                                                 
-CTYPE3  = 'HPLT-TAN'           /  Type of 3rd coordinate                        
-CNAME3  = 'Helioprojective latitude (Solar Y), increases towards Solar North' /  
-CUNIT3  = 'arcsec  '           /  Units for 3rd coordinate (for CRVAL2, CDELT2)  
-CRVAL3  =       -64.5173355286 /  [arcsec] 3rd coordinate of reference point    
-CDELT3  =        1.09800000000 /  [arcsec] Increment of 3rd coord at ref point  
-CRPIX3  =        512.500000000 /  [pixel] 3rd pixel index of reference point    
-PC3_2   =     -0.0316947273392 /  Contribution of dim 2 to coord 3 due to roll  
-PC3_3   =       0.999394268335 /  Non-default value due to CROTA degrees S/C rol  
+    CTYPE3  = 'HPLT-TAN'           /  Type of 3rd coordinate                        
+    CNAME3  = 'Helioprojective latitude (Solar Y), increases towards Solar North' /  
+    CUNIT3  = 'arcsec  '           /  Units for 3rd coordinate (for CRVAL2, CDELT2)  
+    CRVAL3  =       -64.5173355286 /  [arcsec] 3rd coordinate of reference point    
+    CDELT3  =        1.09800000000 /  [arcsec] Increment of 3rd coord at ref point  
+    CRPIX3  =        512.500000000 /  [pixel] 3rd pixel index of reference point    
+    PC3_2   =     -0.0316947273392 /  Contribution of dim 2 to coord 3 due to roll  
+    PC3_3   =       0.999394268335 /  Non-default value due to CROTA degrees S/C rol  
                                                                                 
-CTYPE4  = 'UTC     '           / Type of 4th coordinate                         
-CNAME4  = 'Time    '           / Description of 4th coordinate                  
-CUNIT4  = 's       '           / Units for 4th coordinate (for CRVAL4, CDELT4)  
-CRVAL4  =       0.250000000000 / [s] 4th coord of ref point, relative to DATEREF  
-CDELT4  =        1.00000000000 / [s] Increment of 4th coord at ref point        
-CRPIX4  =              1.00000 / [pixel] 4th pixel index of reference point     
-PC4_4   =              1.00000 / Default value, no rotation                     
-PC4_2   =             10.00000 / Contribution of dim 2 to coord 4 due to roll  ; _optional, only for rasters_  
+    CTYPE4  = 'UTC     '           / Type of 4th coordinate                         
+    CNAME4  = 'Time    '           / Description of 4th coordinate                  
+    CUNIT4  = 's       '           / Units for 4th coordinate (for CRVAL4, CDELT4)  
+    CRVAL4  =       0.250000000000 / [s] 4th coord of ref point, relative to DATEREF  
+    CDELT4  =        1.00000000000 / [s] Increment of 4th coord at ref point        
+    CRPIX4  =              1.00000 / [pixel] 4th pixel index of reference point     
+    PC4_4   =              1.00000 / Default value, no rotation                     
+    PC4_2   =             10.00000 / Contribution of dim 2 to coord 4 due to roll  ; _optional, only for rasters_  
 
 
 ### To be done
