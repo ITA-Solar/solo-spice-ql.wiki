@@ -56,3 +56,7 @@ directly into the develop branch
 - SPICE_XFILES and SPICE_XCONTROL use now the new GUIs
 
 Publish all these changes ([Diverse changes](#diverse-changes), [Changes l3 FITS keywords](#changes-l3-fits-keywords), [Diverse changes 2](#diverse-changes-2), [Diverse changes 3](#diverse-changes-3) ): https://github.com/ITA-Solar/solo-spice-ql/pull/56
+
+
+- Adds toggle switches to QL software to change between masked/unmasked non-slit pixels
+  - https://github.com/ITA-Solar/solo-spice-ql/pull/57
