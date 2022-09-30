@@ -1,3 +1,4 @@
+## Early changes
 - New file ana2fits, Adds new tag 'nexp', documentation
   - https://github.com/ITA-Solar/solo-spice-ql/pull/38  
 - Compacts code for level 3 file generation
@@ -58,5 +59,6 @@ directly into the develop branch
 Publish all these changes ([Diverse changes](#diverse-changes), [Changes l3 FITS keywords](#changes-l3-fits-keywords), [Diverse changes 2](#diverse-changes-2), [Diverse changes 3](#diverse-changes-3) ): https://github.com/ITA-Solar/solo-spice-ql/pull/56
 
 
+## More changes
 - Adds toggle switches to QL software to change between masked/unmasked non-slit pixels
   - https://github.com/ITA-Solar/solo-spice-ql/pull/57
