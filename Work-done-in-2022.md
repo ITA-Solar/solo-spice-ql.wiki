@@ -62,3 +62,5 @@ Publish all these changes ([Diverse changes](#diverse-changes), [Changes l3 FITS
 ## More changes
 - Adds toggle switches to QL software to change between masked/unmasked non-slit pixels
   - https://github.com/ITA-Solar/solo-spice-ql/pull/57
+- Improves prits_tools__parcheck
+  - https://github.com/ITA-Solar/solo-spice-ql/pull/58
