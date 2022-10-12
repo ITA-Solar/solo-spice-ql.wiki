@@ -9,7 +9,7 @@ The data cube will be saved in its original untransformed configuration.
 
 # Syntax
 `l3_filename = spice_object->create_l3_file( [window_index] [, /no_masking] [, /approximated_slit] 
-[, /no_fitting] [, /no_widget] [, /position] [, velocity=velocity] [, /official_l3dir] 
+[, /no_fitting] [, /no_widget] [, /no_xcfit_block] [, /position] [, velocity=velocity] [, /official_l3dir] 
 [, top_dir=top_dir] )`
 
 # Return Value
@@ -42,7 +42,9 @@ range, i.e. does not estimate the slit length based on the position of the dumbb
 ## no_fitting
 If set, fitting won't be computed. This can still be done manually in xcfit_block.
 ## no_widget
-If set, xcfit_block will not be called.
+If set, xcfit_block and small window to stopp fitting will not be called.
+## no_xcfit_block
+If set, xcfit_block will not be called, but small window to stopp fitting will appear.
 ## VELOCITY
 Set this equal to the initial velocity if you want
 the line position represented by the velocity
