@@ -1,5 +1,3 @@
-# Level 3 FITS file - Extension 0 (Results) NEW
-
 - [Level 3 FITS file - Extension 0 (Results)](#level-3-fits-file---extension-0--results-)
   * [Extension 0 - Results (Fit components and parameters)](#extension-0---results--fit-components-and-parameters-)
     + [Data cube](#data-cube)
