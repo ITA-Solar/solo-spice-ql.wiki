@@ -4,7 +4,7 @@ places them in the SPICE data tree, creating new directories if necessary. The e
 variable SPICE_DATA needs to be defined.
 
 # Syntax
-`spice_ingest, filename [, index=index] [, /force] [, /nolevel] [, /search_subdir] [, /help] 
+`spice_ingest, filename [, path_index= path_index] [, /force] [, /nolevel] [, /search_subdir] [, /help] 
 [, /user_dir] [, top_dir=top_dir] [, dry_run=dry_run] 
 [, destination=destination] [, file_moved=file_moved] [, files_found=files_found]`
 
@@ -14,7 +14,7 @@ The name and path of a SPICE file. Can be an array of names. Or a directory (sca
 spice files in this directory will be moved.
 
 # Optional inputs
-## index
+## path_index
 If $SPICE_DATA or TOP_DIR contains multiple paths, then this keyword allows you to specify to 
 which path you send the file(s). Default is 0.
 ## top_dir
