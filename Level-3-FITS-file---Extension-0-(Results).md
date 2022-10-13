@@ -18,10 +18,10 @@
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 
-## Extension 0 - Results (Fit components and parameters)
+# Extension 0 - Results (Fit components and parameters)
 
 
-### Data cube
+## Data cube
 
 This extension contains the results of the fit, performed by CFIT_BLOCK. Each parameter for each fit component is given for each pixel, where the dimensions are as follows:
 
@@ -31,7 +31,7 @@ This extension contains the results of the fit, performed by CFIT_BLOCK. Each pa
 Fit parameters include the Chi-squared parameter as the last parameter.
 
 
-### Keywords
+## Keywords
 
 All keywords from the level 2 file are included in this extension's header. However, we describe here only the keywords that were added or edited in the process of creating the level 3 file. Click here to view a [[level 2 SPICE FITS file|level2_fits_file]].
 
@@ -41,7 +41,7 @@ All keywords from the level 2 file are included in this extension's header. Howe
     L2FILENA = 'solo_L2_spice-n-sit_20210425T224556_V01_50331981-000.fits' /  Level 2 filename    
 
 
-### Keywords describing the whole ANA
+## Keywords describing the whole ANA
 
     ANA_FILE = ANA filename  
     ANA_SRC  = Datasource of ANA  
@@ -70,7 +70,7 @@ All keywords from the level 2 file are included in this extension's header. Howe
     XDIMEX1  = 'V01_50331981-000 ext01 lambda'                             / Name of lambda extension  
 
                                                             
-### Keywords describing each component
+## Keywords describing each component
 
     CMPTYPnn = Type of Fit component nn ('Polynomial', 'Gauss', 'Broadened gauss', 'Voigt gauss', 'Chi-squared')  
     CMPNAMnn = Name of component nn  
@@ -81,7 +81,7 @@ All keywords from the level 2 file are included in this extension's header. Howe
     CMP_NPnn = Number of parameters for component nn ((n+1) for polynomials of order n, 3 for Gauss, 5 for broadened gauss, 4 for Voigt gauss, 1 for Chi-squared), Min 0, Max 27 ([ ,a,b...,z]).  
 
 
-### Keywords describing each parameter in a component
+## Keywords describing each parameter in a component
 
     PNAMEnna = Name of parameter a (letter) for component nn  
     PDESCnna = Description of parameter a (letter) for component nn  
@@ -94,13 +94,13 @@ All keywords from the level 2 file are included in this extension's header. Howe
     PCONSnna = Indicates whether parameter a (letter) for component nn is constant  
 
 
-### Study parameters valid for all Obs-HDUs in this file
+## Study parameters valid for all Obs-HDUs in this file
 
     NWIN    =                    4 / Number of windows in level 3 file  
     L2NWIN  =                    4 / Total number of windows (incl. db and int win) in level 2 file  
                                                                                 
                                                                                 
-### Keywords valid for this HDU (WINDOW0_77.05)
+## Keywords valid for this HDU (WINDOW0_77.05)
                                                                                 
     WINNO   = 2                    / Window number (starting at 0) within this study in this level 3 file
     L2WINNO = 2                    / Window number (starting at 0) within this study in level 2 file
@@ -109,7 +109,7 @@ All keywords from the level 2 file are included in this extension's header. Howe
     BUNIT   = ' '                  / Physical units of calibrated data              
 
                                                                  
-### World Coordinate System (WCS) keywords
+## World Coordinate System (WCS) keywords
 
     CTYPE1  = 'PARAMETER'      /  Type of 1st coordinate (fit parameter)                        
     CNAME1  = 'Fit Parameter'          /  Name of 1st coordinate                        
@@ -147,16 +147,16 @@ All keywords from the level 2 file are included in this extension's header. Howe
     PC4_2   =             10.00000 / Contribution of dim 2 to coord 4 due to roll  ; _optional, only for rasters_  
 
 
-### To be done
+## To be done
 - Level
 - Version number of l2->l3 transformer
   - manually changed number in code?
   - dependent on spice_data, spice_create_l3_file, cfit_block, spice_ana2fitshdr
 
 
-## [[Extension 1 - Data|level3_fits_file_ext1]]
-## [[Extension 2 - Lambda|level3_fits_file_ext2]]
-## [[Extension 3 - Residuals|level3_fits_file_ext3]]
-## [[Extension 4 - Weights|level3_fits_file_ext4]]
-## [[Extension 5 - Includes|level3_fits_file_ext5]]
-## [[Extension 6 - Constants|level3_fits_file_ext6]]
+# [[Extension 1 - Data|level3_fits_file_ext1]]
+# [[Extension 2 - Lambda|level3_fits_file_ext2]]
+# [[Extension 3 - Residuals|level3_fits_file_ext3]]
+# [[Extension 4 - Weights|level3_fits_file_ext4]]
+# [[Extension 5 - Includes|level3_fits_file_ext5]]
+# [[Extension 6 - Constants|level3_fits_file_ext6]]
