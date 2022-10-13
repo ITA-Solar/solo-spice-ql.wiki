@@ -8,12 +8,12 @@ If you find any bugs, please [report the issue](https://github.com/ITA-Solar/sol
 - [Setup](#setup)
 - [Quicklook Software](#quicklook-software)
 - [Data Analysis Software](#data-analysis-software)
-- [General Utilities](#general-utilities)
 - [SPICE Data Object](#spice-data-object)
-- [File Management Utilities](#file-management-utilities)
-- [Currently Planned Software](#currently-planned-software)
 - [Level 3 Data Products](#level-3-data-products)
+- [General Utilities](#general-utilities)
+- [File Management Utilities](#file-management-utilities)
 - [SPICE unspecific tools](#spice-unspecific-tools)
+- [Currently Planned Software](#currently-planned-software)
 - [For Developers](#for-developers)
 
 
@@ -44,6 +44,7 @@ This will open a window, which lets you search your local hard disk for spice fi
 * [[SPICE_XMAP|spice_xmap]]: This tool is used to display 2-D (or higher) data. FITS file must contain more than one exposure.
 
 Selecting a level 3 file will call [[SPICE_XCONTROL_L23|SPICE_XCONTROL_L23]], which in turn opens a new window. This gives you an overview of existing level 2 and level 3 data of the selected file.
+
 
 ## Data Analysis Software
 
