@@ -1,4 +1,4 @@
-A level 3 SPICE FITS file consists of 7 extensions per window. All data cubes are required to recreate the analysis structure which is used as input to XCFIT_BLOCK. The keyword header of the first extension (Results) contain all the level 2 keywords describing the data plus level 3 specific keywords. Some of the level 2 keywords were adapted to the level 3 data cubes, such as WCS keywords. 
+A level 3 SPICE FITS file consists of 7 extensions per window. All data cubes are required to recreate the analysis structure which is used as input to XCFIT_BLOCK. The keyword header of the first extension (Results) contain all the level 2 keywords describing the data plus level 3 specific keywords. Some of the level 2 keywords were adapted to the level 3 data cubes. 
 
 
 # Creating level 3 FITS files
