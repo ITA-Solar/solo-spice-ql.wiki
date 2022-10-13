@@ -76,7 +76,7 @@ Level 3 data products will be produced in the standard data pipeline, and the se
 The output format for Level 3 data will be fits files, with individual data products stored in separate extensions that may be read using standard fits software. Direct products from line fits (intensity/velocity/widths) will be viewable and modifiable using XCFIT.
 Specialised routines for displaying secondary derived products such as temperature maps, etc., are not planned at this point.
 
-* See here :[[Level 3 FITS file|Level-3-FITS-file]] for more details on how to create, edit and view level 3 files.
+* See here ( [[Level 3 FITS file|Level-3-FITS-file]] ) for more details on how to create, edit and view level 3 files.
 
 
 ## General Utilities
