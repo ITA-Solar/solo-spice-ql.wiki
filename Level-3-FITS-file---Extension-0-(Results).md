@@ -5,6 +5,7 @@
   * [Keywords describing each component](#keywords-describing-each-component)
   * [Keywords describing each parameter in a component](#keywords-describing-each-parameter-in-a-component)
   * [Study parameters valid for all Obs-HDUs in this file](#study-parameters-valid-for-all-obs-hdus-in-this-file)
+  * [Other keywords valid for all Obs-HDUs in this file](#other-keywords-valid-for-all-obs-hdus-in-this-file)
   * [Keywords valid for this HDU (WINDOW0_77.05)](#keywords-valid-for-this-hdu--window0-7705-)
   * [World Coordinate System (WCS) keywords](#world-coordinate-system--wcs--keywords)
   * [To be done](#to-be-done)
