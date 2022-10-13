@@ -100,6 +100,11 @@ All keywords from the level 2 file are included in this extension's header. Howe
     L2NWIN  =                    4 / Total number of windows (incl. db and int win) in level 2 file  
                                                                                 
                                                                                 
+## Other keywords valid for all Obs-HDUs in this file
+
+    LEVEL   = 'L3      '           / Data processing level     
+                                                                                
+                                                                                
 ## Keywords valid for this HDU (WINDOW0_77.05)
                                                                                 
     WINNO   = 2                    / Window number (starting at 0) within this study in this level 3 file
