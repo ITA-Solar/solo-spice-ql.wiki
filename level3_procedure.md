@@ -117,7 +117,7 @@ The FITS headers are created in [spice_ana2fitshdr](https://github.com/ITA-Solar
 
 Most interesting is the first header, where all general information about the ANA and all fit components and parameters are stored as keywords.
 
-[[Extension 0 - Results (Fit components and parameters)|level3_fits_file_ext0]]
+[[Extension 0 - Results (Fit components and parameters)|Level-3-FITS-file---Extension-0-(Results)]]
 
 
 ## 7: Write FITS file

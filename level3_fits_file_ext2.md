@@ -1,7 +1,7 @@
 # Level 3 FITS file - Extension 2 (Lambda)
 
 - [Level 3 FITS file - Extension 2 (Lambda)](#level-3-fits-file---extension-2--lambda-)
-  * [[[Extension 0 - Results (Fit components and parameters)|level3_fits_file_ext0]]](#--extension-0---results--fit-components-and-parameters--level3-fits-file-ext0--)
+  * [[[Extension 0 - Results (Fit components and parameters)|Level-3-FITS-file---Extension-0-(Results)]]](#--extension-0---results--fit-components-and-parameters--level3-fits-file-ext0--)
   * [[[Extension 1 - Data|level3_fits_file_ext1]]](#--extension-1---data-level3-fits-file-ext1--)
   * [Extension 2 - Lambda](#extension-2---lambda)
     + [Data cube](#data-cube)
@@ -15,7 +15,7 @@
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 
-## [[Extension 0 - Results (Fit components and parameters)|level3_fits_file_ext0]]
+## [[Extension 0 - Results (Fit components and parameters)|Level-3-FITS-file---Extension-0-(Results)]]
 ## [[Extension 1 - Data|level3_fits_file_ext1]]
 ## Extension 2 - Lambda
 
