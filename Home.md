@@ -47,7 +47,6 @@ Selecting a level 3 file will call [[SPICE_XCONTROL_L23|SPICE_XCONTROL_L23]], wh
 
 * SPICE wrapper for xcfit (Interactive line fitting)
     * [[SPICE_DATA::xcfit_block|SPICE_DATA::xcfit_block]]
-    * Initial working version
     ```
     ana = spice_data->xcfit_block(window_index)
     ```
