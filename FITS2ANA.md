@@ -1,5 +1,5 @@
 FITS2ANA reads a FITS file and returns ana structure(s). The input FITS file must contain all the necessary 
-extensions and keywords. [[ANA2FITS|ana2fits]] creates the correct FITS files. An ANA structure is used by 
+extensions and keywords. [[ANA2FITS|ANA2FITS]] creates the correct FITS files. An ANA structure is used by 
 e.g. XCFIT_BLOCK, it is created by e.g. MK_ANALYSIS.
 
 If the FITS file is a SPICE level 3 file, the data will be rearranged, so that XCFIT_BLOCK can use it. 
