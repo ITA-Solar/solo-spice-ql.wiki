@@ -24,7 +24,7 @@
 This extension contains the original data from the level 2 file. [[FITS2ANA|FITS2ANA]] will rearrange the data cube, so that
 [[XCFIT_BLOCK|XCFIT_BLOCK]] can use it. The dimensions are as follows:
 
-- Lambda, X, Y, Time
+- X, Y, Lambda, Time
 
 
 ### Keywords
