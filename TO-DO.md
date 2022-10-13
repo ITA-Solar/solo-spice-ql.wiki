@@ -53,7 +53,7 @@
 - ~~save files in $SPICE_DATA/user/level3/…~~
 - ~~create method mk_analysis which returns ana.~~
 - ~~delete  RESULT, RESIDual, INCLUDE, CONST in call to mk_analysis~~
-- ~~rename some keywords, see [[here|level3_fits_file_ext0_new]]~~
+- ~~rename some keywords, see [[here|Level-3-FITS-file---Extension-0-(Results)_new]]~~
 - ~~data cube should be the original data cube, i.e. same rekkefølge~~
   - ~~reading the level 3 FITS file needs to retransform the data cube, according to XDIMTYnn keyword(s)~~
 
