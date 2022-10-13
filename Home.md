@@ -2,6 +2,7 @@
 
 If you find any bugs, please [report the issue](https://github.com/ITA-Solar/solo-spice-ql/issues) or send an e-mail to prits-group@astro.uio.no
 
+
 ## Table of Content
 
 - [Setup](#setup)
@@ -14,6 +15,7 @@ If you find any bugs, please [report the issue](https://github.com/ITA-Solar/sol
 - [Level 3 Data Products](#level-3-data-products)
 - [SPICE unspecific tools](#spice-unspecific-tools)
 - [For Developers](#for-developers)
+
 
 ## Setup
 In your shell startup configuration file or in IDL_STARTUP, include SPICE in the `SSW_INSTR` environment variable and define the `SPICE_DATA` environment variable:
@@ -54,11 +56,6 @@ Coming soon:
 * “Masking” - averaging spectra over spatial regions (à la eis_mask_spectrum/pixel_mask_gui)
 
 
-## General Utilities
-
-* [[SPICE_GETWINDATA|SPICE_GETWINDATA]]: This routine returns the SPICE data structure for one spectral window. The format is chosen to copy the Hinode/EIS routine EIS_GETWINDATA.
-
-
 ## SPICE Data Object
 
 We defined a SPICE data object, called [[SPICE_DATA|spice_data]], which can be initiated with a SPICE FITS file. This object contains many methods to handle the data and the header contained in the given FITS file. It can be created using this command:
@@ -69,6 +66,26 @@ IDL> obj->help
 NOTE: It is a little-known but very handy feature of IDL objects that you can simply write ```class_name(<constructor params>)``` instead of ```obj_new('class_name',<constructor params>)```.
 
 The second line will print out all available methods of the object.
+
+
+## Level 3 Data Products
+
+Level 2 data for SPICE will be fully-calibrated data-sets, with instrumental effects removed. Level 3 data products will be physical quantities derived from integrated emission line intensities. For example, temperature, density and FIP bias maps. The first step in generating such maps will be automatic Gaussian fitting of the observed emission lines. This will be done with the CFIT software in Solarsoft.
+Level 3 data products will be produced in the standard data pipeline, and the set of products will be determined by the SPICE consortium. It will be possible for users to run the pipeline, starting at level 1, with modified parameters, flatfields, etc. when desired.
+The output format for Level 3 data will be fits files, with individual data products stored in separate extensions that may be read using standard fits software. Direct products from line fits (intensity/velocity/widths) will be viewable and modifiable using XCFIT.
+Specialised routines for displaying secondary derived products such as temperature maps, etc., are not planned at this point.
+
+* [[SPICE_DATA::create_l3_file|SPICE_DATA::create_l3_file]]
+    ```
+    spice_object->create_l3_file([window_index] [, approximated_slit=approximated_slit] [, no_fitting=no_fitting] [, no_widget=no_widget] )
+    ```
+* [[Description of a level 3 SPICE FITS file|level3_fits_file]]
+
+
+## General Utilities
+
+* [[SPICE_GETWINDATA|SPICE_GETWINDATA]]: This routine returns the SPICE data structure for one spectral window. The format is chosen to copy the Hinode/EIS routine EIS_GETWINDATA.
+
 
 ## File Management Utilities
 
@@ -81,6 +98,14 @@ There are several useful tools to manage SPICE files:
 * [[SPICE_GEN_CAT|spice_gen_cat]]: This program creates a file called spice_catalog.txt in the $SPICE_DATA/ directory (but other paths can be specified), with various information on the content of the files found in the directory hierarchy below that path.
 * [[SPICE_FILE2INFO|spice_file2info]]: This routine takes as input a SPICE filename (or list of files) and extracts information from the filename.
 * [[SPICE_REMOVE_OLD_FILES|spice_remove_old_files]]: Remove earlier versions of SPICE fits files.
+
+
+## SPICE unspecific tools
+
+* [[ANA2FITS|ana2fits]]
+    * This procedures saves all information of one or more ANA structures into a FITS file. ANA structures are used in CFIT, CFit_BLOCK, XCFIT, XCFIT_BLOCK.
+* [[FITS2ANA|fits2ana]]
+    * This function reads a FITS file that was written by ANA2FITS and returns one or more ANA structures.
 
 
 ## Currently Planned Software
@@ -177,28 +202,6 @@ In general, all functionalities in the heritage routines will be preserved as fa
     ```
 * Display EUI/PHI images similar to IRIS SJI images (iris_raster_browser)
 * Display STIX data similar to GOES data (iris_raster_browser)
-
-
-## Level 3 Data Products
-
-Level 2 data for SPICE will be fully-calibrated data-sets, with instrumental effects removed. Level 3 data products will be physical quantities derived from integrated emission line intensities. For example, temperature, density and FIP bias maps. The first step in generating such maps will be automatic Gaussian fitting of the observed emission lines. This will be done with the CFIT software in Solarsoft.
-Level 3 data products will be produced in the standard data pipeline, and the set of products will be determined by the SPICE consortium. It will be possible for users to run the pipeline, starting at level 1, with modified parameters, flatfields, etc. when desired.
-The output format for Level 3 data will be fits files, with individual data products stored in separate extensions that may be read using standard fits software. Direct products from line fits (intensity/velocity/widths) will be viewable and modifiable using XCFIT.
-Specialised routines for displaying secondary derived products such as temperature maps, etc., are not planned at this point.
-
-* [[SPICE_DATA::create_l3_file|SPICE_DATA::create_l3_file]]
-    ```
-    spice_object->create_l3_file([window_index] [, approximated_slit=approximated_slit] [, no_fitting=no_fitting] [, no_widget=no_widget] )
-    ```
-* [[Description of a level 3 SPICE FITS file|level3_fits_file]]
-
-
-## SPICE unspecific tools
-
-* [[ANA2FITS|ana2fits]]
-    * This procedures saves all information of one or more ANA structures into a FITS file. ANA structures are used in CFIT, CFit_BLOCK, XCFIT, XCFIT_BLOCK.
-* [[FITS2ANA|fits2ana]]
-    * This function reads a FITS file that was written by ANA2FITS and returns one or more ANA structures.
 
 
 ## For Developers
