@@ -33,7 +33,7 @@ All quicklook software can be accessed through the GUI [[SPICE_XFILES|spice_xfil
 ```
 IDL> spice_xfiles
 ```
-This will open a window, which lets you search your local hard disk for spice files. Selecting a file will call [[SPICE_XCONTROL|spice_xcontrol]], which in turn opens a new window. In this window you'll get an overview of the content of the selected FITS file, and you can access the different quicklook software, which are:
+This will open a window, which lets you search your local hard disk for spice files. Selecting a level 2 file will call [[SPICE_XCONTROL|spice_xcontrol]], which in turn opens a new window. In this window you'll get an overview of the content of the selected FITS file, and you can access the different quicklook software, which are:
 
 * [[SPICE_XDETECTOR|spice_xdetector]]: This tool displays the windows superimposed on the whole SPICE detector.
 * [[SPICE_RASTER_BROWSER|spice_raster_browser]]: This routine is used to browse 3D SPICE data-cubes.
@@ -41,6 +41,7 @@ This will open a window, which lets you search your local hard disk for spice fi
 * [[SPICE_XWHISKER|spice_xwhisker]]: This tool is used to display 2-D spectroscopic data as whisker plots (images), i.e. Intensity[wavelength, y]. FITS file must contain more than one exposure.
 * [[SPICE_XMAP|spice_xmap]]: This tool is used to display 2-D (or higher) data. FITS file must contain more than one exposure.
 
+Selecting a level 3 file will call [[SPICE_XCONTROL_L23|SPICE_XCONTROL_L23]], which in turn opens a new window. This gives you an overview of existing level 2 and level 3 data of the selected file.
 
 ## Data Analysis Software
 
