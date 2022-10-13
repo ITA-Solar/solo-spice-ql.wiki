@@ -36,7 +36,7 @@ Multiple level 3 files can be created by using the procedure [[SPICE_CREATE_L3_D
 
 The easiest way to read and view a level 3 SPICE FITS file is by using [[SPICE_XFILES|spice_xfiles]]. You can search for level 3 files and by selecting one, XCFIT_BLOCK is opened.
 
-Alternatively, you can read a file also with the function [[FITS2ANA|fits2ana]] which returns an array of analysis structures, one per window.
+Alternatively, you can read a file also with the function [[FITS2ANA|FITS2ANA]] which returns an array of analysis structures, one per window.
 
 
 # Structure of a level 3 SPICE FITS file

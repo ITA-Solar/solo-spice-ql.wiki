@@ -101,7 +101,7 @@ There are several useful tools to manage SPICE files:
 
 * [[ANA2FITS|ana2fits]]
     * This procedures saves all information of one or more ANA structures into a FITS file. ANA structures are used in CFIT, CFit_BLOCK, XCFIT, XCFIT_BLOCK.
-* [[FITS2ANA|fits2ana]]
+* [[FITS2ANA|FITS2ANA]]
     * This function reads a FITS file that was written by ANA2FITS and returns one or more ANA structures.
 
 
