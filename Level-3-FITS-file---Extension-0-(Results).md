@@ -154,7 +154,6 @@ All keywords from the level 2 file are included in this extension's header. Howe
 
 
 ## To be done
-- Level
 - Version number of l2->l3 transformer
   - manually changed number in code?
   - dependent on spice_data, spice_create_l3_file, cfit_block, spice_ana2fitshdr
