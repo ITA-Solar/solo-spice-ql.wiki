@@ -15,6 +15,8 @@ In [[SPICE_XCONTROL|SPICE_XCONTROL]], there's the button 'Create level 3 files',
 
 ## Programmatically
 
+### Single file
+
 A level 3 SPICE FITS file can be generated automatically using the following SPICE_DATA method:
 
 [[SPICE_DATA::create_l3_file|SPICE_DATA::create_l3_file]]
@@ -24,6 +26,10 @@ spice_object->create_l3_file(window_index)
 ```
 
 The procedure opens XCFIT_BLOCK with the result. The FIT components and its parameters can be edited/adjusted by the user in XCFIT_BLOCK. The level 3 file is then saved into the directory $SPICE_DATA/level3/.
+
+### Multiple files
+
+Multiple level 3 files can be created by using the procedure [[SPICE_CREATE_L3_DRIVER|SPICE_CREATE_L3_DRIVER]]. This tool allows to select all level 2 files within a certain time window, and create level 3 files for all of them. Additionally, one can also create overview images from the level 3 data.
 
 
 # Reading a level 3 FITS file
