@@ -25,7 +25,7 @@ spice_object = spice_data(spice_file)
 spice_object->create_l3_file(window_index)
 ```
 
-The procedure opens XCFIT_BLOCK with the result. The FIT components and its parameters can be edited/adjusted by the user in XCFIT_BLOCK. The level 3 file is then saved into the directory $SPICE_DATA/level3/.
+The procedure opens XCFIT_BLOCK with the result. The FIT components and its parameters can be edited/adjusted by the user in XCFIT_BLOCK. The level 3 file is then saved into the directory $SPICE_DATA/user/level3/.
 
 ### Multiple files
 
