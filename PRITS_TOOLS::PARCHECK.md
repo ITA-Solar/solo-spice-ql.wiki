@@ -6,9 +6,6 @@ This routine checks whether a parameter fulfills some criteria. It checks the da
 # Syntax
 `prits_tools.parcheck, parameter, parnum, name, types, valid_ndims [, default=default] [, maxval=maxval] [, minval=minval] [, valid_nelements=valid_nelements] [, /optional] [, structure_name=structure_name] [, object_name=object_name] [, disallow_subclasses] [, result=result]`
 
-# Return value
-This blabla returns a string or a number.
-
 # Arguments
 ## arg1
 Some required input.
