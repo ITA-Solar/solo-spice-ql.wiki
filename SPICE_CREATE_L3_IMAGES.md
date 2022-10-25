@@ -7,33 +7,17 @@ It will create these images per fit parameter of each fit component for each win
 - 1 PNG image without any axis of height 64 pixels. (image_type='64')
 
 # Syntax
-`result = function(arg1, arg2 [, optArg1] [, optInput=optInput] [, optOutput=optOutput] 
-[, /keyword1] )`
-
-or
-
-`procedure, arg1, arg2 [, optArg1] [, optInput=optInput] [, optOutput=optOutput] 
-[, /keyword1]`
+`spice_create_l3_images, l3_file, out_dir [,/NO_TREE_STRUCT]`
 
 # Return value
-This blabla returns a string or a number.
+Writes jpeg and png files with images into out_dir.
 
 # Arguments
-## arg1
-Some required input.
-## arg2
-Some required input.
-
-# Optional Input
-## optArg1
-Some optional input.
-## optInput
-Some optional input, as a keyword.
-
-# Optional Output
-## optOutput
-Some optional output, as a keyword.
+## l3_file
+The full path to the level 3 SPICE FITS file.
+## out_dir
+The directory in which the images should be saved to.
 
 # Keywords
-## keyword1
-If set, then something weird happens
+## NO_TREE_STRUCT
+If set, then the date tree structure won't be appended to OUT_DIR (e.g. OUT_DIR/ instead of OUT_DIR/2020/06/21/).
