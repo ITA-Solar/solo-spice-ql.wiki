@@ -36,40 +36,35 @@ A string array containing the full paths and names of the created level 3 files.
 If set, then all files of the sequence that the found level 2 files belong to will be returned, i.e. the time window to be searched is expanded to include files outside of the given time window, but only sequences (= Spice observations) that have at least one file in the given time window are returned. 
 
 If set and 'time_end' is provided, the returned value will be a LIST in which each element is a string or string array with paths to SPICE FITS files that belong to the same sequence.
-## ALL:      If set, then all filenames for the specified day will be returned.
-;               Ignored if TIME_END is provided or if NO_TREE_STRUCT or SEQUENCE is set.
-;     NO_LEVEL: If set, then the level part of the default path is omitted
-;               (e.g. $SPICE_DATA/2020/06/21/ instead of $SPICE_DATA/level2/2020/06/21/).
-;               This keyword is ignored for the calculation of the resulting level 3 filepath.
-;     NO_TREE_STRUCT: If set, then the tree structure won't be appended to TOP_DIR
-;               (e.g. TOP_DIR/level2/ instead of TOP_DIR/level2/2020/06/21/)
-;     USER_DIR: If set, the procedure searches and saves in TOP_DIR/user/ instead of TOP_DIR/.
-;     SEARCH_SUBDIR: If set then the program looks for spice level 2 files recurrently,
-;               i.e. in all subdirectories
-;     IGNORE_TIME: If set, TIME_START and TIME_END are ignored, and all files will be
-;               returned. Ignored if NO_TREE_STRUCT is not set.
-;               This keyword is used by spice_xfiles, it makes it possible to return
-;               all files that are stored locally
-;     no_masking: If set, then SPICE_DATA::mask_regions_outside_slit will NOT be called on the data.
-;               This procedure masks any y regions in a narrow slit data cube that don't contain
-;               slit data, i.e. pixels with contributions from parts of the
-;               detector that lie above/below the dumbbells,
-;               in the gap between the slit ends and the dumbbells, and the
-;               dumbbell regions themselves. The masking procedure is not called for wide-slit
-;               observations or if window_index corresponds to a regular
-;               dumbbell extension.
-;     approximated_slit: If set, routine uses a fixed (conservative) value for the slit
-;               range, i.e. does not estimate the slit length based on the position of the dumbbells.
-;     no_fitting: If set, fitting won't be computed. This can still be done manually in xcfit_block.
-;     no_widget:  If set, xcfit_block and small window to stopp fitting will not be called.
-;     show_xcfit_block: If set, xcfit_block will be called, for each data window before saving.
-;               This is ignored if NO_WIDGET has been set.
-;     position: If set, then the line position is NOT represented by the velocity
-;               relative to a lab wavelength, but as the wavelength.
-;     official_l3dir: If set, the file will be moved to the directory $SPICE_DATA/level3, the directory
-;               for the official level 3 files, instead of $SPICE_DATA/user/level3.
-;     CREATE_IMAGES: If set, then images from the level 3 data will be created.
-;               This will call spice_create_l3_images.
-;     SEARCH_LEVEL3: If set, the procedure will search level 3 SPICE FITS files, instead of level 2,
-;               and not create level 3 file, but only the images, if CREATE_IMAGES has been set.
-;     NO_OVERWRITE: If set, then level 3 files won't be regenerated if they already exist.
+## ALL
+If set, then all filenames for the specified day will be returned. Ignored if TIME_END is provided or if NO_TREE_STRUCT or SEQUENCE is set.
+## NO_LEVEL
+If set, then the level part of the default path is omitted (e.g. $SPICE_DATA/2020/06/21/ instead of $SPICE_DATA/level2/2020/06/21/). This keyword is ignored for the calculation of the resulting level 3 filepath.
+## NO_TREE_STRUCT
+If set, then the tree structure won't be appended to TOP_DIR (e.g. TOP_DIR/level2/ instead of TOP_DIR/level2/2020/06/21/)
+## USER_DIR
+If set, the procedure searches and saves in TOP_DIR/user/ instead of TOP_DIR/.
+## SEARCH_SUBDIR
+If set then the program looks for spice level 2 files recurrently, i.e. in all subdirectories
+## IGNORE_TIME
+If set, TIME_START and TIME_END are ignored, and all files will be returned. Ignored if NO_TREE_STRUCT is not set. This keyword is used by spice_xfiles, it makes it possible to return all files that are stored locally
+## no_masking
+If set, then SPICE_DATA::mask_regions_outside_slit will NOT be called on the data. This procedure masks any y regions in a narrow slit data cube that don't contain slit data, i.e. pixels with contributions from parts of the detector that lie above/below the dumbbells, in the gap between the slit ends and the dumbbells, and the dumbbell regions themselves. The masking procedure is not called for wide-slit observations or if window_index corresponds to a regular dumbbell extension.
+## approximated_slit
+If set, routine uses a fixed (conservative) value for the slit range, i.e. does not estimate the slit length based on the position of the dumbbells.
+## no_fitting:
+If set, fitting won't be computed. This can still be done manually in xcfit_block.
+## no_widget
+If set, xcfit_block and small window to stopp fitting will not be called.
+## show_xcfit_block
+If set, xcfit_block will be called, for each data window before saving. This is ignored if NO_WIDGET has been set.
+## position
+If set, then the line position is NOT represented by the velocity relative to a lab wavelength, but as the wavelength.
+## official_l3dir
+If set, the file will be moved to the directory $SPICE_DATA/level3, the directory for the official level 3 files, instead of $SPICE_DATA/user/level3.
+## CREATE_IMAGES
+If set, then images from the level 3 data will be created. This will call spice_create_l3_images.
+## SEARCH_LEVEL3
+If set, the procedure will search level 3 SPICE FITS files, instead of level 2, and not create level 3 file, but only the images, if CREATE_IMAGES has been set.
+## NO_OVERWRITE
+If set, then level 3 files won't be regenerated if they already exist.
