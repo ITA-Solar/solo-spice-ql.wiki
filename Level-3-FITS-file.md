@@ -34,7 +34,7 @@ Multiple level 3 files can be created by using the procedure [[SPICE_CREATE_L3_D
 
 # Reading a level 3 FITS file
 
-The easiest way to read and view a level 3 SPICE FITS file is by using [[SPICE_XFILES|spice_xfiles]]. You can search for level 3 files and by selecting one, XCFIT_BLOCK is opened.
+The easiest way to read and view a level 3 SPICE FITS file is by using [[SPICE_XFILES|spice_xfiles]]. You can search for level 3 files and by selecting one, [SPICE_XCONTROL_L23|SPICE_XCONTROL_L23]] is opened.
 
 Alternatively, you can read a file also with the function [[FITS2ANA|FITS2ANA]] which returns an array of analysis structures, one per window.
 
@@ -43,7 +43,7 @@ Alternatively, you can read a file also with the function [[FITS2ANA|FITS2ANA]] 
 
 The following links describe the level 3 specific keywords.
 
-### [[Extension 0 - Results (Fit components and parameters)|Level-3-FITS-file---Extension-0-(Results)_new]]
+### [[Extension 0 - Results (Fit components and parameters)|Level-3-FITS-file---Extension-0-(Results)]]
 ### [[Extension 1 - Data|level3_fits_file_ext1]]
 ### [[Extension 2 - Lambda|level3_fits_file_ext2]]
 ### [[Extension 3 - Residuals|level3_fits_file_ext3]]
