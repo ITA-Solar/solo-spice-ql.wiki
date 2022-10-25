@@ -63,7 +63,7 @@ If set, then the line position is NOT represented by the velocity relative to a 
 ## official_l3dir
 If set, the file will be moved to the directory $SPICE_DATA/level3, the directory for the official level 3 files, instead of $SPICE_DATA/user/level3.
 ## CREATE_IMAGES
-If set, then images from the level 3 data will be created. This will call spice_create_l3_images.
+If set, then images from the level 3 data will be created. This will call [[SPICE_CREATE_L3_IMAGES| SPICE_CREATE_L3_IMAGES]].
 ## SEARCH_LEVEL3
 If set, the procedure will search level 3 SPICE FITS files, instead of level 2, and not create level 3 file, but only the images, if CREATE_IMAGES has been set.
 ## NO_OVERWRITE
