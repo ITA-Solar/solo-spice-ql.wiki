@@ -1,3 +1,6 @@
+Source code: [fits2ana.pro](https://github.com/ITA-Solar/solo-spice-ql/blob/develop/utils/fits2ana.pro)
+
+# Description
 FITS2ANA reads a FITS file and returns ana structure(s). The input FITS file must contain all the necessary 
 extensions and keywords. [[ANA2FITS|ANA2FITS]] creates the correct FITS files. An ANA structure is used by 
 e.g. XCFIT_BLOCK, it is created by e.g. MK_ANALYSIS.
