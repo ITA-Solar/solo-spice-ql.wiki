@@ -52,7 +52,7 @@ Number, scalar or 2-element vector. Checks whether the input parameter has the e
 ## STRUCTURE_NAME
 String, scalar or vector. If the input parameter is of type 8 (STRUCT), the name of the structure is checked against STRUCTURE_NAME.
 ## OBJECT_NAME
-String, scalar or vector. If the input parameter is of type 11 (OBJREF), the name of the object is checked against OBJECT_NAME, objects inheriting from the given OBJECT_NAME are also allowed by default, except if DISALLOW_SUBCLASS keyword is set.
+String, scalar or vector. If the input parameter is of type 11 (OBJREF), the name of the object is checked against OBJECT_NAME, objects inheriting from the given OBJECT_NAME are also allowed by default, except if DISALLOW_SUBCLASSES keyword is set.
 
 # Optional Output
 ## RESULT
@@ -61,12 +61,5 @@ Receives the error messages (string array). If present, no error message is prin
 # Keywords
 ## OPTIONAL
 If set, then parameter is optional, i.e. it can also be UNDEFINED, same as adding UNDEFINED to TYPES, or setting first element of VALID_NELEMENTS to zero, or providing a default.
-## DISALLOW_SUBCLASS
+## DISALLOW_SUBCLASSES
 If set, then objects inheriting from given OBJECT_NAME are not allowed.
-
-
-
-;
-;               
-;
-;              : 
