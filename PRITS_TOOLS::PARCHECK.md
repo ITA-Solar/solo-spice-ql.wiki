@@ -63,3 +63,9 @@ Receives the error messages (string array). If present, no error message is prin
 If set, then parameter is optional, i.e. it can also be UNDEFINED, same as adding UNDEFINED to TYPES, or setting first element of VALID_NELEMENTS to zero, or providing a default.
 ## DISALLOW_SUBCLASSES
 If set, then objects inheriting from given OBJECT_NAME are not allowed.
+
+# Restrictions
+LIST, HASH, DICTIONARY and ORDEREDHASH always have dimension 1, except if they are empty. A 1-dimensional array of those will also have dimension 1.
+
+# Side effects
+If an error in the parameter is found, a message is printed and a RETALL issued, except if the keyword RESULT is present.
