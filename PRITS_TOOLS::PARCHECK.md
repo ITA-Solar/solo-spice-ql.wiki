@@ -1,4 +1,4 @@
-[prits_tools__parcheck.pro](https://github.com/ITA-Solar/solo-spice-ql/blob/develop/prits-tools/prits_tools__parcheck.pro)
+Source code: [prits_tools__parcheck.pro](https://github.com/ITA-Solar/solo-spice-ql/blob/develop/prits-tools/prits_tools__parcheck.pro)
 
 Class: [[PRITS_TOOLS|PRITS_TOOLS]]
 
