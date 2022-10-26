@@ -10,19 +10,19 @@ This routine checks whether a parameter fulfills some criteria. It checks the da
 ## PARAMETER
 Parameter passed to the routine.
 ## PARNUM
-Integer parameter number.This information will be used in a possible error message. If set to zero the parameter is assumed to be a keyword.
+Integer parameter number. This information will be used in a possible error message. If set to zero the parameter is assumed to be a keyword.
 ## NAME
 The name of the parameter. This information will be used in a possible error message.
 ## TYPES
 Integer or string, scalar or vector of valid types:
-  - 0 - undefined
-  - 1 - byte        2 - int      3 - long
-  - 4 - float       5 - double   6 - complex
-7 - string      8 - struct   9 - dcomplex
-12 - uint       13 - ulong   14 - long64
-15 - ulong64
-10 - pointer
-11 - objref (any object, including 'list', 'hash', 'dictionary' and 'orderedhash')
+  - 0 = undefined
+  - 1 = byte        2 = int      3 = long
+  - 4 = float       5 = double   6 = complex
+  - 7 = string      8 = struct   9 = complex
+  - 12 = uint       13 = ulong   14 = long64
+  - 15 = ulong64
+  - 10 = pointer
+  - 11 = objref (any object, including 'list', 'hash', 'dictionary' and 'orderedhash')
 Additional valid string types, which signify a collection of valid types: (in paranthesis are the valid type numbers that are included)
 
 ;    - unsigned (1, 12, 13, 15)
