@@ -1,3 +1,6 @@
+https://github.com/ITA-Solar/solo-spice-ql/blob/develop/prits-tools/prits_tools__write_image_real_size.pro[prits_tools__write_image_real_size.pro]
+Class: [[PRITS_TOOLS|PRITS_TOOLS]]
+
 # Description
 This routine creates an image of the data including optional axis titles and ranges. The focus of this procedure is the size of the data image. The size of the image is calculated so that the data image itself has the exact desired size, by default the same size as the input data array, so that each pixel in the data array is represented by one pixel in the output file. The size of the image can be manipulated with the keywords SCALE_FACTOR, HEIGHT and WIDTH. The image can be saved in different file formats.
 
