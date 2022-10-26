@@ -1,3 +1,7 @@
+[prits_tools__parcheck.pro](https://github.com/ITA-Solar/solo-spice-ql/blob/develop/prits-tools/prits_tools__parcheck.pro)
+
+Class: [[PRITS_TOOLS|PRITS_TOOLS]]
+
 # Description
 Routine to check user parameters to a procedure or function.
 
