@@ -1,6 +1,6 @@
 This procedure saves the content of one or more ANA structures into one FITS file. The FITS file will contain 7 extension per ANA, where the first contains the results, and the fit components as header keywords. The resulting FITS file can be converted into one or more ANA structures with the procedure [[FITS2ANA|FITS2ANA]].
 
-The structure and keywords will be the same as a [[SPICE level 3 FITS file|level3_fits_file]] except that it won't have any of the level 2 keywords.
+The structure and keywords will be the same as a [[SPICE level 3 FITS file|Level-3-FITS-file#structure-of-a-level-3-spice-fits-file]] except that it won't have any of the level 2 keywords.
 
 # Syntax
 `ana2fits, ana, filename_out=filename_out [, HISTORY=HISTORY] [, LAMBDA=LAMBDA] [, INPUT_DATA=INPUT_DATA] [, WEIGHTS=WEIGHTS] [, FIT=FIT] [, RESULT=RESULT] [, RESIDUAL=RESIDUAL] [, INCLUDE=INCLUDE] [, CONST=CONST] [, FILENAME_ANA=FILENAME_ANA] [, DATASOURCE=DATASOURCE] [, DEFINITION=DEFINITION] [, MISSING=MISSING] [, LABEL=LABEL]`
