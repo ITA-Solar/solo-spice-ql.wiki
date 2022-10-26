@@ -61,10 +61,8 @@ This keyword specifies the quality index, in the range of 0 (terrible) to 100 (e
 ## _EXTRA
 Extra keywords sent to PIH and through it to PLOT and to WRITE_IMAGE and through it to WRITE_BMP, WRITE_GIF, WRITE_JPEG, WRITE_PNG, WRITE_PPM, WRITE_SRF, WRITE_TIFF and WRITE_JPEG2000.
 
-# Optional Output
-## optOutput
-Some optional output, as a keyword.
-
 # Keywords
-## keyword1
-If set, then something weird happens
+## SHOW_PLOT
+If set, then the image is shown on the screen and not saved into a file.
+## REVERSE_COLORTABLE
+If set, then the colors of the given color table are reversed. Useful for e.g. ColorBrewer Schemes.
