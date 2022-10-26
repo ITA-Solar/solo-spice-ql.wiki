@@ -37,14 +37,14 @@ Multiple level 3 files can be created by using the procedure [[SPICE_CREATE_L3_D
 
 ## Level 3 images
 
-The level 3 data can be saved as images. These images are created from level 3 FITS files with the tool [[SPICE_CREATE_L3_IMAGES|SPICE_CREATE_L3_IMAGES]]. These images can also be created with the above mentioned [[SPICE_CREATE_L3_DRIVER|SPICE_CREATE_L3_DRIVER]].
+The level 3 data can be saved as images. These images are created from level 3 FITS files with the tool [[SPICE_CREATE_L3_IMAGES|SPICE_CREATE_L3_IMAGES]]. These images can also be created with the above-mentioned [[SPICE_CREATE_L3_DRIVER|SPICE_CREATE_L3_DRIVER]].
 
 
 
 
 # Reading a level 3 FITS file
 
-The easiest way to read and view a level 3 SPICE FITS file is by using [[SPICE_XFILES|spice_xfiles]]. You can search for level 3 files and by selecting one, [SPICE_XCONTROL_L23|SPICE_XCONTROL_L23]] is opened.
+The easiest way to read and view a level 3 SPICE FITS file is by using [[SPICE_XFILES|spice_xfiles]]. You can search for level 3 files and by selecting one, [[SPICE_XCONTROL_L23|SPICE_XCONTROL_L23]] is opened.
 
 Alternatively, you can read a file also with the function [[FITS2ANA|FITS2ANA]] which returns an array of analysis structures, one per window.
 
