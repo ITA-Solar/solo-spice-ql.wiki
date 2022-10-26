@@ -41,15 +41,32 @@ Even more valid string types:
 Integer, scalar or vector, giving number of allowed dimensions. For scalar values, the number of dimensions is zero.
 
 # Optional Input
-## optArg1
-Some optional input.
-## optInput
-Some optional input, as a keyword.
+## DEFAULT
+If parameter is undefined, then DEFAULT will be returned.
+## MINVAL
+Minimum value for the parameter. Checked against MIN([parameter]).
+## MAXVAL
+Maximum value for the parameter. Checked against MAX([parameter]).
+## VALID_NELEMENTS
+Number, scalar or 2-element vector. Checks whether the input parameter has the exact number of elements, or, if VALID_NELEMENT is a 2-element vector, is within a range of number of elements. If the first element of VALID_NELEMENTS is zero, then this implies that UNDEFINED parameters are allowed.
+## STRUCTURE_NAME
+String, scalar or vector. If the input parameter is of type 8 (STRUCT), the name of the structure is checked against STRUCTURE_NAME.
+## OBJECT_NAME
+String, scalar or vector. If the input parameter is of type 11 (OBJREF), the name of the object is checked against OBJECT_NAME, objects inheriting from the given OBJECT_NAME are also allowed by default, except if DISALLOW_SUBCLASS keyword is set.
 
 # Optional Output
-## optOutput
-Some optional output, as a keyword.
+## RESULT
+Receives the error messages (string array). If present, no error message is printed out and procedure returns to caller without stopping.
 
 # Keywords
-## keyword1
-If set, then something weird happens
+## OPTIONAL
+If set, then parameter is optional, i.e. it can also be UNDEFINED, same as adding UNDEFINED to TYPES, or setting first element of VALID_NELEMENTS to zero, or providing a default.
+## DISALLOW_SUBCLASS
+If set, then objects inheriting from given OBJECT_NAME are not allowed.
+
+
+
+;
+;               
+;
+;              : 
