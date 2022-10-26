@@ -15,9 +15,6 @@
 * [[SPICE_GEN_CAT|spice_gen_cat]]: This program creates a file called spice_catalog.txt in the $SPICE_DATA/ directory (but other paths can be specified), with various information on the content of the files found in the directory hierarchy below that path.
 * [[SPICE_FILE2INFO|spice_file2info]]: This routine takes as input a SPICE filename (or list of files) and extracts information from the filename.
 * [[SPICE_REMOVE_OLD_FILES|spice_remove_old_files]]: Remove earlier versions of SPICE fits files.
-* [[ANA2FITS|ANA2FITS]]
-    * This procedures saves all information of one or more ANA structures into a FITS file. ANA structures are used in CFIT, CFit_BLOCK, XCFIT, XCFIT_BLOCK.
-* [[FITS2ANA|FITS2ANA]]
-    * This function reads a FITS file that was written by ANA2FITS and returns one or more ANA structures.
-* [[PRITS_TOOLS|PRITS_TOOLS]]
-    * This is a collection of various, useful tools.
+* [[ANA2FITS|ANA2FITS]]: This procedures saves all information of one or more ANA structures into a FITS file. ANA structures are used in CFIT, CFit_BLOCK, XCFIT, XCFIT_BLOCK.
+* [[FITS2ANA|FITS2ANA]]: This function reads a FITS file that was written by ANA2FITS and returns one or more ANA structures.
+* [[PRITS_TOOLS|PRITS_TOOLS]]: This is a collection of various, useful tools.
