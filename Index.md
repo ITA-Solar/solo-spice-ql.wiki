@@ -12,13 +12,27 @@
 * spice_calc_margin
 * [[SPICE_CAT|spice_cat]]: This program allows filtering/sorting/selection of the contents in spice_catalog.txt which contains information about all available (not necessarily locally) SPICE FITS   files. This tool can also be called from within [[SPICE_XFILES\|spice_xfiles]].
 * spice_center_overlay_window.pro
+* spice_center_window.pro
+* spice_create_l3_driver.pro
+* spice_create_l3_images.pro
+* spice_create_l3_widget.pro
 * [[SPICE_DATA\|spice_data]]
+* spice_default.pro
 * [[SPICE_FILE2INFO\|spice_file2info]]: This routine takes as input a SPICE filename (or list of files) and extracts information from the filename.
 * [[SPICE_FIND_FILE\|spice_find_file]]: This program is also used by SPICE_XFILES. It is a very flexible tool to search for files on your local hard drive.
 * [[SPICE_GEN_CAT\|spice_gen_cat]]: This program creates a file called spice_catalog.txt in the $SPICE_DATA/ directory (but other paths can be specified), with various information on the content of the files found in the directory hierarchy below that path.
+* spice_get_calldetails.pro
+* spice_get_object.pro
+* spice_get_screen_size.pro
 * [[SPICE_GETWINDATA\|SPICE_GETWINDATA]]
 * [[SPICE_INGEST_REORDER\|spice_ingest_reorder]]: This routine can be used to reorder your SPICE files.
 * [[SPICE_INGEST\|spice_ingest]]: This tool will move your downloaded SPICE FITS files to the appropriate location in your $SPICE_DATA path.
+* spice_inline_text.pro
+* spice_keyword_info.pro
+* spice_mk_comp_gauss.pro
+* spice_modal_message.pro
+* spice_object.pro
+* spice_overwrite_l3_file.pro
 * [[SPICE_RASTER_BROWSER\|spice_raster_browser]]: This routine is used to browse 3D SPICE data-cubes.
 * [[SPICE_REMOVE_OLD_FILES\|spice_remove_old_files]]: Remove earlier versions of SPICE fits files.
 * [[SPICE_WGET_FILES\|spice_wget_files]]: This tool mirrors SPICE FITS files from Oslo and cleans up any old files no longer on the server.
