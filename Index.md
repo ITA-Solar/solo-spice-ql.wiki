@@ -13,8 +13,8 @@
 * [[SPICE_CAT|spice_cat]]: This program allows filtering/sorting/selection of the contents in spice_catalog.txt which contains information about all available (not necessarily locally) SPICE FITS   files. This tool can also be called from within [[SPICE_XFILES\|spice_xfiles]].
 * spice_center_overlay_window.pro
 * spice_center_window.pro
-* spice_create_l3_driver.pro
-* spice_create_l3_images.pro
+* [[SPICE_CREATE_L3_DRIVER|SPICE_CREATE_L3_DRIVER]]
+* [[SPICE_CREATE_L3_IMAGES|SPICE_CREATE_L3_IMAGES]]
 * spice_create_l3_widget.pro
 * [[SPICE_DATA\|spice_data]]
 * spice_default.pro
@@ -34,14 +34,13 @@
 * spice_object.pro
 * spice_overwrite_l3_file.pro
 * [[SPICE_RASTER_BROWSER\|spice_raster_browser]]: This routine is used to browse 3D SPICE data-cubes.
+* spice_read_cat.pro
 * [[SPICE_REMOVE_OLD_FILES\|spice_remove_old_files]]: Remove earlier versions of SPICE fits files.
 * [[SPICE_WGET_FILES\|spice_wget_files]]: This tool mirrors SPICE FITS files from Oslo and cleans up any old files no longer on the server.
+* [[SPICE_XCONTROL_L23|SPICE_XCONTROL_L23]]
+* spice_xcontrol.pro
 * [[SPICE_XDETECTOR\|spice_xdetector]]: This tool displays the windows superimposed on the whole SPICE detector.
 * [[SPICE_XFILES\|spice_xfiles]]
 * [[SPICE_XMAP\|spice_xmap]]: This tool is used to display 2-D (or higher) data. FITS file must contain more than one exposure.
 * [[SPICE_XRASTER\|spice_xraster]]: This tool displays all exposures of the selected windows in a row.
 * [[SPICE_XWHISKER\|spice_xwhisker]]: This tool is used to display 2-D spectroscopic data as whisker plots (images), i.e. Intensity[wavelength, y]. FITS file must contain more than one exposure.
-* [[SPICE_CREATE_L3_IMAGES|SPICE_CREATE_L3_IMAGES]]
-* [[SPICE_CREATE_L3_DRIVER|SPICE_CREATE_L3_DRIVER]]
-* [[SPICE_XCONTROL_L23|SPICE_XCONTROL_L23]]
-* [[Level 2 FITS file|level2_fits_file]]
