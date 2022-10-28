@@ -68,9 +68,9 @@
   - ~~........ = solo_L3_spice-n-sit_20210425T224556_V01_50331981-000~~
   - ~~drop WINNO for demonstration, and use window with CIII line~~
 
-- Write method to create l3 files and jpeg images
-  - Write a wrapper to create multiple l3 files and optionally images
-  - Write general tool to make images from l3 files
+- ~~Write method to create l3 files and jpeg images~~
+  - ~~Write a wrapper to create multiple l3 files and optionally images~~
+  - ~~Write general tool to make images from l3 files~~
 
 
 # Pointing in SPICE FITS files
