@@ -64,3 +64,6 @@ Publish all these changes ([Diverse changes](#diverse-changes), [Changes l3 FITS
   - https://github.com/ITA-Solar/solo-spice-ql/pull/57
 - Improves prits_tools__parcheck
   - https://github.com/ITA-Solar/solo-spice-ql/pull/58
+- Creates a tool to write images in pixel perfect size. 'prits_tools::write_image_real_size'
+- Adapts tool to write level 3 images to use new tool. 'spice_create_l3_images'
+- Creates a l3 creator driver. 'spice_create_l3_driver'
