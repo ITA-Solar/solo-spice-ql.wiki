@@ -37,10 +37,10 @@
 * spice_read_cat.pro
 * [[SPICE_REMOVE_OLD_FILES\|spice_remove_old_files]]: Remove earlier versions of SPICE fits files.
 * [[SPICE_WGET_FILES\|spice_wget_files]]: This tool mirrors SPICE FITS files from Oslo and cleans up any old files no longer on the server.
-* [[SPICE_XCONTROL_L23|SPICE_XCONTROL_L23]]
-* spice_xcontrol.pro
+* [[SPICE_XCONTROL_L23|SPICE_XCONTROL_L23]]: GUI to view/edit a level 3 file.
+* [[SPICE_XCONTROL|spice_xcontrol]]: GUI to view a level 2 file.
 * [[SPICE_XDETECTOR\|spice_xdetector]]: This tool displays the windows superimposed on the whole SPICE detector.
-* [[SPICE_XFILES\|spice_xfiles]]
+* [[SPICE_XFILES\|spice_xfiles]]: GUI to search and open SPICE FITS files.
 * [[SPICE_XMAP\|spice_xmap]]: This tool is used to display 2-D (or higher) data. FITS file must contain more than one exposure.
 * [[SPICE_XRASTER\|spice_xraster]]: This tool displays all exposures of the selected windows in a row.
 * [[SPICE_XWHISKER\|spice_xwhisker]]: This tool is used to display 2-D spectroscopic data as whisker plots (images), i.e. Intensity[wavelength, y]. FITS file must contain more than one exposure.
