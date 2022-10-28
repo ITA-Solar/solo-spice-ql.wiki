@@ -2,9 +2,9 @@
 * cdscongrid
 * [[FITS2ANA\|FITS2ANA]]: This function reads a FITS file that was written by ANA2FITS and returns one or more ANA structures.
 * generate_adef
-* [[Level 2 FITS file|level2_fits_file]]
-* [[Level 3 FITS file\|Level-3-FITS-file]]
-* oslo_fits_util__define
+* [[Level 2 FITS file|level2_fits_file]]: Level 2 FITS header
+* [[Level 3 FITS file\|Level-3-FITS-file]]: Level 3 FITS file description and of how to create and read, view and edit one.
+* oslo_fits_util__define: FITS header manipulation tool
 * [[PRITS_TOOLS\|PRITS_TOOLS]]: This is a collection of various, useful tools.
 * rget
 * shadow_check
