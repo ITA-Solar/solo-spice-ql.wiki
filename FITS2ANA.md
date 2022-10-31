@@ -24,7 +24,7 @@ Name and path to a FITS file (e.g. SPICE level 3 file)
 # Optional Output
 ## headers_results
 A pointer array, containing the headers of the results extensions as string arrays.
-headers_data: A pointer array, containing the headers of the data extensions as string arrays.
+## headers_data: A pointer array, containing the headers of the data extensions as string arrays.
 ## headers_lambda
 A pointer array, containing the headers of the lambda extensions as string arrays.
 ## headers_residuals
