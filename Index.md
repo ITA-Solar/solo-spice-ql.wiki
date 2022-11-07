@@ -20,6 +20,7 @@
 * spice_default.pro
 * [[SPICE_FILE2INFO\|spice_file2info]]: This routine takes as input a SPICE filename (or list of files) and extracts information from the filename.
 * [[SPICE_FIND_FILE\|spice_find_file]]: This program is also used by SPICE_XFILES. It is a very flexible tool to search for files on your local hard drive.
+* [[SPICE_FIND_OBSERVATIONS|SPICE_FIND_OBSERVATIONS]]: This routine searches the SPICE catalog to find observations where the specified pointing falls within the SPICE field-of-view at the specified date/time or range.
 * [[SPICE_GEN_CAT\|spice_gen_cat]]: This program creates a file called spice_catalog.txt in the $SPICE_DATA/ directory (but other paths can be specified), with various information on the content of the files found in the directory hierarchy below that path.
 * spice_get_calldetails.pro
 * spice_get_object.pro
