@@ -18,6 +18,8 @@ Location in arcseconds of the feature to be searched for.
 Name of the catalog file to read in.  Defaults to $SPICE_DATA/spice_catalog.csv.
 ## margin
 Margin in arcseconds to apply to the SPICE raster values.  Default is no margin.
+## dateref
+Reference date/time for the STONYHURST and EARTH options.  If not passed, then the central time given by the DATE parameter is used.
 
 # Optional Output
 ## count
