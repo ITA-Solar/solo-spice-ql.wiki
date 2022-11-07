@@ -10,7 +10,7 @@ The result of the function is a list of filenames matching the search criteria. 
 # Arguments
 ## Date
 Date/time to search.  Can be a single value, or a range of values.  Note that if only the date is passed, the time is assumed to be '00:00:00'.  See the example above for how this affects searching over a range of dates.
-## SolarX. SolarY
+## SolarX, SolarY
 Location in arcseconds of the feature to be searched for.
 
 # Optional Input
@@ -22,6 +22,13 @@ Margin in arcseconds to apply to the SPICE raster values.  Default is no margin.
 # Optional Output
 ## count
 Returns the number of matching files found.
+## errmsg
+If defined and passed, then any error messages will be returned to the user in this parameter rather than being handled by the IDL MESSAGE utility. If no errors are encountered, then a null string is returned.  In order to use this feature, the string ERRMSG must be defined first, e.g.,
+```
+ERRMSG = ''
+RESULT = SPICE_FIND_OBSERVATIONS(ERRMSG=ERRMSG, ... )
+IF ERRMSG NE '' THEN ...
+```
 
 # Keywords
 ## carrington
