@@ -1,5 +1,3 @@
-# Level 2 FITS file
-
 Keywords taken from the main header of the file:
 `solo_L2_spice-n-ras_20220326T031318_V01_100663899-000.fits`.
 
