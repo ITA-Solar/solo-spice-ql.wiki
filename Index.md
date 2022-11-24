@@ -1,11 +1,11 @@
-* [[ANA2FITS\|ANA2FITS]]: This procedure saves all information of one or more ANA structures into a FITS file. ANA structures are used in CFIT, CFit_BLOCK, XCFIT, and XCFIT_BLOCK.
+* [[ANA2FITS|ANA2FITS]]: This procedure saves all information of one or more ANA structures into a FITS file. ANA structures are used in CFIT, CFit_BLOCK, XCFIT, and XCFIT_BLOCK.
 * cdscongrid
-* [[FITS2ANA\|FITS2ANA]]: This function reads a FITS file that was written by ANA2FITS and returns one or more ANA structures.
+* [[FITS2ANA|FITS2ANA]]: This function reads a FITS file that was written by ANA2FITS and returns one or more ANA structures.
 * generate_adef
 * [[Level 2 FITS file|level2_fits_file]]: Level 2 FITS header
-* [[Level 3 FITS file\|Level-3-FITS-file]]: Level 3 FITS file description and of how to create and read, view and edit one.
+* [[Level 3 FITS file|Level-3-FITS-file]]: Level 3 FITS file description and of how to create and read, view and edit one.
 * oslo_fits_util__define: FITS header manipulation tool
-* [[PRITS_TOOLS\|PRITS_TOOLS]]: This is a collection of various, useful tools.
+* [[PRITS_TOOLS|PRITS_TOOLS]]: This is a collection of various, useful tools.
 * rget
 * shadow_check
 * spice_br_panel
@@ -16,9 +16,9 @@
 * [[SPICE_CREATE_L3_DRIVER|SPICE_CREATE_L3_DRIVER]]
 * [[SPICE_CREATE_L3_IMAGES|SPICE_CREATE_L3_IMAGES]]
 * spice_create_l3_widget.pro
-* [[SPICE_DATA\|spice_data]]
+* [[SPICE_DATA|spice_data]]
 * spice_default.pro
-* [[SPICE_FILE2INFO\|spice_file2info]]: This routine takes as input a SPICE filename (or list of files) and extracts information from the filename.
+* [[SPICE_FILE2INFO|spice_file2info]]: This routine takes as input a SPICE filename (or list of files) and extracts information from the filename.
 * [[SPICE_FIND_FILE|spice_find_file]]: This program is also used by SPICE_XFILES. It is a very flexible tool to search for files on your local hard drive.
 * [[SPICE_FIND_OBSERVATIONS|SPICE_FIND_OBSERVATIONS]]: This routine searches the SPICE catalog to find observations where the specified pointing falls within the SPICE field-of-view at the specified date/time or range.
 * [[SPICE_GEN_CAT|spice_gen_cat]]: This program creates a file called spice_catalog.txt in the $SPICE_DATA/ directory (but other paths can be specified), with various information on the content of the files found in the directory hierarchy below that path.
@@ -38,11 +38,11 @@
 * [[SPICE_RASTER_BROWSER|spice_raster_browser]]: This routine is used to browse 3D SPICE data-cubes.
 * spice_read_cat.pro
 * [[SPICE_REMOVE_OLD_FILES\|spice_remove_old_files]]: Remove earlier versions of SPICE fits files.
-* [[SPICE_WGET_FILES\|spice_wget_files]]: This tool mirrors SPICE FITS files from Oslo and cleans up any old files no longer on the server.
+* [[SPICE_WGET_FILES|spice_wget_files]]: This tool mirrors SPICE FITS files from Oslo and cleans up any old files no longer on the server.
 * [[SPICE_XCONTROL_L23|SPICE_XCONTROL_L23]]: GUI to view/edit a level 3 file.
 * [[SPICE_XCONTROL|spice_xcontrol]]: GUI to view a level 2 file.
-* [[SPICE_XDETECTOR\|spice_xdetector]]: This tool displays the windows superimposed on the whole SPICE detector.
-* [[SPICE_XFILES\|spice_xfiles]]: GUI to search and open SPICE FITS files.
-* [[SPICE_XMAP\|spice_xmap]]: This tool is used to display 2-D (or higher) data. FITS file must contain more than one exposure.
-* [[SPICE_XRASTER\|spice_xraster]]: This tool displays all exposures of the selected windows in a row.
-* [[SPICE_XWHISKER\|spice_xwhisker]]: This tool is used to display 2-D spectroscopic data as whisker plots (images), i.e. Intensity[wavelength, y]. FITS file must contain more than one exposure.
+* [[SPICE_XDETECTOR|spice_xdetector]]: This tool displays the windows superimposed on the whole SPICE detector.
+* [[SPICE_XFILES|spice_xfiles]]: GUI to search and open SPICE FITS files.
+* [[SPICE_XMAP|spice_xmap]]: This tool is used to display 2-D (or higher) data. FITS file must contain more than one exposure.
+* [[SPICE_XRASTER|spice_xraster]]: This tool displays all exposures of the selected windows in a row.
+* [[SPICE_XWHISKER|spice_xwhisker]]: This tool is used to display 2-D spectroscopic data as whisker plots (images), i.e. Intensity[wavelength, y]. FITS file must contain more than one exposure.
