@@ -4,7 +4,7 @@ Calls [[SPICE_DATA::transform_data_for_ana|SPICE_DATA::transform_data_for_ana]].
 
 # Syntax
 `ana = spice_object->mk_analysis( window_index [, /no_masking] [, /approximated_slit] [, /init_all_cubes] 
-[, /position] [, velocity=velocity] [, /debug_plot] )`
+[, /position] [, velocity=velocity] [, /no_line_list] [, /debug_plot] )`
 
 # Return Value
 This procedure returns an ANA structure, which can be used in CFIT_BLOCK and XCFIT_BLOCK.
@@ -41,6 +41,8 @@ Default is zero.
 ## position
 If set, then the line position is NOT represented by the velocity
 relative to a lab wavelength, but as the wavelength.
+## no_line_list
+If set, then no predefined line list will be used to define gaussian fit components. By default, the list returned by the function spice_line_list() will be used.
 ## debug_plot
 If set, make plots to illustrate which part of the window is being masked.
 This keyword is ignored if NO_MASKING is set.
