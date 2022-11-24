@@ -3,6 +3,8 @@ Source code: [ana2fits.pro](https://github.com/ITA-Solar/solo-spice-ql/blob/deve
 # Description
 This procedure saves the content of one or more ANA structures into one FITS file. The FITS file will contain 7 extension per ANA, where the first contains the results, and the fit components as header keywords. The resulting FITS file can be converted into one or more ANA structures with the procedure [[FITS2ANA|FITS2ANA]].
 
+It is possible to call this procedure multiple times with the same filepath_out, if in these cases the EXTENSION keyword is set, the windows will be appended to the existing FITS file. However, one needs to **MAKE SURE THAT THE HEADER KEYWORD "NWIN" IS CORRECTLY SET**. See description of n_windows for more details.
+
 The structure and keywords will be the same as a [[SPICE level 3 FITS file|Level-3-FITS-file#structure-of-a-level-3-spice-fits-file]] except that it won't have any of the level 2 keywords.
 
 # Syntax
