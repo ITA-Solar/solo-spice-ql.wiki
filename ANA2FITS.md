@@ -11,7 +11,7 @@ The structure and keywords will be the same as a [[SPICE level 3 FITS file|Level
 # Arguments
 ## ana
 The name and path of an ANA file or an ANA object. If this is not provided, then all of the optional inputs must be provided. If more than one ANA should be saved into one FITS file, then 'ana' must be provided as an array of either file paths or objects.
-### filepath_out
+## filepath_out
 Full path and filename of the resulting FITS file.
 ## data_id
 A string vector of same length as 'ana', or if 'ana' is not provided scalar string. These strings are used to identify the data, i.e. they will be used in the extension names of the FITS file. Each dataset will get 7 extensions, which all have the same ID, but the extension name will be 'data_id'+' '+extension_type (='results', 'data', 'lambda', 'residuals', 'weights', 'includes', 'constants'). Default is the dataset numbers.
