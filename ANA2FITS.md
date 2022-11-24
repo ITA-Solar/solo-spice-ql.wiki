@@ -6,7 +6,10 @@ This procedure saves the content of one or more ANA structures into one FITS fil
 The structure and keywords will be the same as a [[SPICE level 3 FITS file|Level-3-FITS-file#structure-of-a-level-3-spice-fits-file]] except that it won't have any of the level 2 keywords.
 
 # Syntax
-`ana2fits, ana, filepath_out= filepath_out [, data_id=data_id] [, HISTORY=HISTORY] [, LAMBDA=LAMBDA] [, INPUT_DATA=INPUT_DATA] [, WEIGHTS=WEIGHTS] [, FIT=FIT] [, RESULT=RESULT] [, RESIDUAL=RESIDUAL] [, INCLUDE=INCLUDE] [, CONST=CONST] [, FILENAME_ANA=FILENAME_ANA] [, DATASOURCE=DATASOURCE] [, DEFINITION=DEFINITION] [, MISSING=MISSING] [, LABEL=LABEL] [, /EXTENSION]`
+`ana2fits, ana, filepath_out= filepath_out [, data_id=data_id] [n_windows=n_windows] [, winno=winno] [, HISTORY=HISTORY] [, LAMBDA=LAMBDA] [, INPUT_DATA=INPUT_DATA] [, WEIGHTS=WEIGHTS] [, FIT=FIT] [, RESULT=RESULT] [, RESIDUAL=RESIDUAL] [, INCLUDE=INCLUDE] [, CONST=CONST] [, FILENAME_ANA=FILENAME_ANA] [, DATASOURCE=DATASOURCE] [, DEFINITION=DEFINITION] [, MISSING=MISSING] [, LABEL=LABEL] [, /EXTENSION]`
+
+# OUTPUTS:
+This procedure saves one or more ANA structures as FITS files.
 
 # Arguments
 ## ana
@@ -21,6 +24,11 @@ A string vector of same length as 'ana', or if 'ana' is not provided scalar stri
 If set, then the first ANA's result array will be an extension, i.e. this should be set if the FITS file already exists and data should be appended. If not set, the first ANA's result array will be the primary header.
 
 # Optional Inputs/Outputs
+## n_windows
+Total number of windows that will be included in this FITS file. By default, this will be the number of 'ana' structures provided, or 1 in case ana is not provided. But if you call this procedure mutliple times with the same filepath_out and EXTENSION keyword set, the procedure can not know what the final total number of windows will be, and thus the header keyword 'NWIN' in the result extension will have the wrong number. This will cause problems when reading the FITS file with FITS2ANA. It is therefore highly recommended to provide this number, when it is planned to add windows to the FITS file in different sessions.
+## winno
+Window number (starting at 0) of the first 'ana' provided within this study in this FITS file. Default is zero. If you call this procedure mutliple times with the same filepath_out and EXTENSION keyword set, you can define here what the index of the currently provided first 'ana' should be. This will be set in the header keyword 'WINNO' in the result extension. A wrong number in this keyword won't create any problems when reading the FITS file with FITS2ANA.
+
 All of the following optional inputs must be provided if 'ana' is not provided. If 'ana' is provided, they will be overwritten and can be used as output.
 ## HISTORY
 A string array.
@@ -50,3 +58,10 @@ A string.
 The MISSING value, used to flag missing data points, and parameter values at points where the fit has been declared as "FAILED".
 ## LABEL
 A string.
+
+# RESTRICTIONS:
+It is possible to call this procedure multiple times with the same filepath_out, if in these cases the EXTENSION keyword is set, the windows will be appended to the existing FITS file. However, one needs to 
+
+**MAKE SURE THAT THE HEADER KEYWORD "NWIN" IS CORRECTLY SET.**
+
+See description of n_windows for more details.
