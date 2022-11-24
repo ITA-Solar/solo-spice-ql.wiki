@@ -9,7 +9,7 @@ The data cube will be saved in its original untransformed configuration.
 
 # Syntax
 `l3_filename = spice_object->create_l3_file( [window_index] [, /no_masking] [, /approximated_slit] 
-[, /no_fitting] [, /no_widget] [, /no_xcfit_block] [, /position] [, velocity=velocity] [, /official_l3dir] 
+[, /no_fitting] [, /no_widget] [, /no_xcfit_block] [, /position] [, velocity=velocity] [, /no_line_list] [, /official_l3dir] 
 [, top_dir=top_dir] )`
 
 # Return Value
@@ -56,6 +56,8 @@ Default is zero.
 ## position
 If set, then the line position is NOT represented by the velocity
 relative to a lab wavelength, but as the wavelength.
+## no_line_list
+If set, then no predefined line list will be used to define gaussian fit components. By default, the list returned by the function spice_line_list() will be used.
 ## official_l3dir
 If set, the file will be moved to the directory $SPICE_DATA/level3, the directory
 for the official level 3 files.
