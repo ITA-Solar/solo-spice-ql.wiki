@@ -20,6 +20,18 @@ saved to directory $SPICE_DATA/level3/ .
 ## top_dir
 A path to a directory in which the file should be saved. The necessary subdirectories will
 be created (e.g. level2/2020/03/26).
+## VELOCITY
+Set this equal to the initial velocity if you want
+the line position represented by the velocity
+relative to a lab wavelength - the lab wavelength
+is taken from the supplied POSITION, i.e., INT_POS_FWHM(1), which is
+calculated/estimated within the procedure 'generate_adef'.
+This input is ignored if /POSITION is set.
+Default is zero.
+## TOP_DIR
+A path to a directory in which the file should be saved. The necessary subdirectories will be created (e.g. level2/2020/06/21).
+## PATH_INDEX
+If $SPICE_DATA contains multiple paths, then this keyword allows you to specify to which path you send the file. Default is 0.
 
 # Arguments
 ## window_index
@@ -45,14 +57,6 @@ If set, fitting won't be computed. This can still be done manually in xcfit_bloc
 If set, xcfit_block and small window to stopp fitting will not be called.
 ## no_xcfit_block
 If set, xcfit_block will not be called, but small window to stopp fitting will appear.
-## VELOCITY
-Set this equal to the initial velocity if you want
-the line position represented by the velocity
-relative to a lab wavelength - the lab wavelength
-is taken from the supplied POSITION, i.e., INT_POS_FWHM(1), which is
-calculated/estimated within the procedure 'generate_adef'.
-This input is ignored if /POSITION is set.
-Default is zero.
 ## position
 If set, then the line position is NOT represented by the velocity
 relative to a lab wavelength, but as the wavelength.
@@ -61,3 +65,11 @@ If set, then no predefined line list will be used to define gaussian fit compone
 ## official_l3dir
 If set, the file will be moved to the directory $SPICE_DATA/level3, the directory
 for the official level 3 files.
+## save_not
+If set, then the FITS file will not be saved. The output is the path and name of the level 3 FITS file, if it would have been saved.
+
+# OPTIONAL OUTPUTS:
+## all_ana
+Array of ana structure, number of elements is the same as number of windows in the FITS file.
+## all_result_headers
+A pointer array, containing the headers of the results extensions as string arrays.
