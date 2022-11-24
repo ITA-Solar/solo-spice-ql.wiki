@@ -30,12 +30,12 @@
 * [[SPICE_INGEST|spice_ingest]]: This tool will move your downloaded SPICE FITS files to the appropriate location in your $SPICE_DATA path.
 * spice_inline_text.pro
 * spice_keyword_info.pro
-8 [[SPICE_LINE_LISTSPICE_LINE_LIST]]
+* [[SPICE_LINE_LIST|SPICE_LINE_LIST]]
 * spice_mk_comp_gauss.pro
 * spice_modal_message.pro
 * spice_object.pro
 * spice_overwrite_l3_file.pro
-* [[SPICE_RASTER_BROWSER\|spice_raster_browser]]: This routine is used to browse 3D SPICE data-cubes.
+* [[SPICE_RASTER_BROWSER|spice_raster_browser]]: This routine is used to browse 3D SPICE data-cubes.
 * spice_read_cat.pro
 * [[SPICE_REMOVE_OLD_FILES\|spice_remove_old_files]]: Remove earlier versions of SPICE fits files.
 * [[SPICE_WGET_FILES\|spice_wget_files]]: This tool mirrors SPICE FITS files from Oslo and cleans up any old files no longer on the server.
