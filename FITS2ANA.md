@@ -15,7 +15,7 @@ Since the data block is stored as the original data block from level 2.
 
 # Return Value
 Array of ANA structures, number of elements is the same as number of windows in the FITS file. 
-Output is scalar if there is only one window.
+Output is scalar if there is only one window. Output is scalar if there is only one window.
 
 # Arguments
 ## fitsfile
