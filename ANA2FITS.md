@@ -6,13 +6,14 @@ This procedure saves the content of one or more ANA structures into one FITS fil
 The structure and keywords will be the same as a [[SPICE level 3 FITS file|Level-3-FITS-file#structure-of-a-level-3-spice-fits-file]] except that it won't have any of the level 2 keywords.
 
 # Syntax
-`ana2fits, ana, filename_out=filename_out [, HISTORY=HISTORY] [, LAMBDA=LAMBDA] [, INPUT_DATA=INPUT_DATA] [, WEIGHTS=WEIGHTS] [, FIT=FIT] [, RESULT=RESULT] [, RESIDUAL=RESIDUAL] [, INCLUDE=INCLUDE] [, CONST=CONST] [, FILENAME_ANA=FILENAME_ANA] [, DATASOURCE=DATASOURCE] [, DEFINITION=DEFINITION] [, MISSING=MISSING] [, LABEL=LABEL]`
+`ana2fits, ana, filepath_out= filepath_out [, data_id=data_id] [, HISTORY=HISTORY] [, LAMBDA=LAMBDA] [, INPUT_DATA=INPUT_DATA] [, WEIGHTS=WEIGHTS] [, FIT=FIT] [, RESULT=RESULT] [, RESIDUAL=RESIDUAL] [, INCLUDE=INCLUDE] [, CONST=CONST] [, FILENAME_ANA=FILENAME_ANA] [, DATASOURCE=DATASOURCE] [, DEFINITION=DEFINITION] [, MISSING=MISSING] [, LABEL=LABEL]`
 
 # Arguments
 ## ana
 The name and path of an ANA file or an ANA object. If this is not provided, then all of the optional inputs must be provided. If more than one ANA should be saved into one FITS file, then 'ana' must be provided as an array of either file paths or objects.
-### filename_out
+### filepath_out
 Full path and filename of the resulting FITS file.
+## data_id: A string vector of same length as 'ana', or if 'ana' is not provided scalar string. These strings are used to identify the data, i.e. they will be used in the extension names of the FITS file. Each dataset will get 7 extensions, which all have the same ID, but the extension name will be 'data_id'+' '+extension_type (='results', 'data', 'lambda', 'residuals', 'weights', 'includes', 'constants'). Default is the dataset numbers.
 
 # Keywords
 All of the following optional inputs must be provided if 'ana' is not provided. If 'ana' is provided, they will be overwritten and can be used as output.
