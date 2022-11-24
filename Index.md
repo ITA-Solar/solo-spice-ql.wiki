@@ -19,17 +19,18 @@
 * [[SPICE_DATA\|spice_data]]
 * spice_default.pro
 * [[SPICE_FILE2INFO\|spice_file2info]]: This routine takes as input a SPICE filename (or list of files) and extracts information from the filename.
-* [[SPICE_FIND_FILE\|spice_find_file]]: This program is also used by SPICE_XFILES. It is a very flexible tool to search for files on your local hard drive.
+* [[SPICE_FIND_FILE|spice_find_file]]: This program is also used by SPICE_XFILES. It is a very flexible tool to search for files on your local hard drive.
 * [[SPICE_FIND_OBSERVATIONS|SPICE_FIND_OBSERVATIONS]]: This routine searches the SPICE catalog to find observations where the specified pointing falls within the SPICE field-of-view at the specified date/time or range.
-* [[SPICE_GEN_CAT\|spice_gen_cat]]: This program creates a file called spice_catalog.txt in the $SPICE_DATA/ directory (but other paths can be specified), with various information on the content of the files found in the directory hierarchy below that path.
+* [[SPICE_GEN_CAT|spice_gen_cat]]: This program creates a file called spice_catalog.txt in the $SPICE_DATA/ directory (but other paths can be specified), with various information on the content of the files found in the directory hierarchy below that path.
 * spice_get_calldetails.pro
 * spice_get_object.pro
 * spice_get_screen_size.pro
-* [[SPICE_GETWINDATA\|SPICE_GETWINDATA]]
-* [[SPICE_INGEST_REORDER\|spice_ingest_reorder]]: This routine can be used to reorder your SPICE files.
-* [[SPICE_INGEST\|spice_ingest]]: This tool will move your downloaded SPICE FITS files to the appropriate location in your $SPICE_DATA path.
+* [[SPICE_GETWINDATA|SPICE_GETWINDATA]]
+* [[SPICE_INGEST_REORDER|spice_ingest_reorder]]: This routine can be used to reorder your SPICE files.
+* [[SPICE_INGEST|spice_ingest]]: This tool will move your downloaded SPICE FITS files to the appropriate location in your $SPICE_DATA path.
 * spice_inline_text.pro
 * spice_keyword_info.pro
+8 [[SPICE_LINE_LISTSPICE_LINE_LIST]]
 * spice_mk_comp_gauss.pro
 * spice_modal_message.pro
 * spice_object.pro
