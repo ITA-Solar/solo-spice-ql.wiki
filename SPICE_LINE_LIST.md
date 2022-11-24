@@ -3,8 +3,8 @@ Source code: [spice_line_list.pro](https://github.com/ITA-Solar/solo-spice-ql/bl
 # Description
 This function return a list of predefined lines that should be fitted in the spectrum data. The line list has been taken from
 
-A. Fludra et al., A&A 656, A38 (2021)
-https://doi.org/10.1051/0004-6361/202141221
+A. Fludra et al., A&A 656, A38 (2021)  
+https://doi.org/10.1051/0004-6361/202141221  
 Table 1, except where stated differently
 
 # Syntax
