@@ -1,3 +1,8 @@
+Source code: [SPICE_DATA::create_l3_file](https://github.com/ITA-Solar/solo-spice-ql/blob/develop/objects/spice_data__define.pro#L178)
+
+Class: [[SPICE_DATA| SPICE_DATA]]
+
+# Description
 This routine creates a level 3 FITS file for the chosen window(s). 
 The data is arranged so that cfit_block can read it. The routine estimates 
 the positions of the main peaks and fits those to the data by calling cfit_block. 
