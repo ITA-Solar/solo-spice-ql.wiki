@@ -1,3 +1,8 @@
+Source code: [SPICE_DATA::help](https://github.com/ITA-Solar/solo-spice-ql/blob/develop/objects/spice_data__define.pro#L316)
+
+Class: [[SPICE_DATA| SPICE_DATA]]
+
+# Description
 This procedure transforms the data of a chosen window, so that it can be used
 in CFIT_BLOCK and XCFIT_BLOCK.
 
