@@ -174,7 +174,7 @@ In general, all functionalities in the heritage routines will be preserved as fa
         ncolors = ncolors]
     ```
 * Interactive line fitting (xcfit)
-    * [[SPICE_DATA::xcfit_block|spice_data_xcfit_block]]
+    * [[SPICE_DATA::xcfit_block|SPICE_DATA::xcfit_block]]
     * Initial working version
     ```
     ana = spice_object->xcfit_block(window_index)
