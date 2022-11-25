@@ -1,4 +1,4 @@
-Source code: [SPICE_DATA::help](https://github.com/ITA-Solar/solo-spice-ql/blob/develop/objects/spice_data__define.pro#L316)
+Source code: [SPICE_DATA::transform_data_for_ana](https://github.com/ITA-Solar/solo-spice-ql/blob/develop/objects/spice_data__define.pro#L316)
 
 Class: [[SPICE_DATA| SPICE_DATA]]
 
