@@ -1,3 +1,8 @@
+Source code: [SPICE_DATA:: xcfit_block](https://github.com/ITA-Solar/solo-spice-ql/blob/develop/objects/spice_data__define.pro#L161)
+
+Class: [[SPICE_DATA| SPICE_DATA]]
+
+# Description
 This routine calls xcfit_block with the data of the chosen window. The data is arranged 
 so that xcfit_block can read it. The routine also estimates the positions of the main peaks 
 and adds fit components to the analysis structure. After exiting xcfit_block 
