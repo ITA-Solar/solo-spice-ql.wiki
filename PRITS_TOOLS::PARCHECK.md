@@ -72,4 +72,4 @@ If set, then objects inheriting from given OBJECT_NAME are not allowed.
 LIST, HASH, DICTIONARY and ORDEREDHASH always have dimension 1, except if they are empty. A 1-dimensional array of those will also have dimension 1.
 
 # Side effects
-If an error in the parameter is found, a message is printed and a RETALL issued, except if the keyword RESULT is present.
+If an error in the parameter is found, an error message is printed and an exception issued, except if the keyword RESULT is present. In that case RESULT will contain the error message, and no exception is thrown.
