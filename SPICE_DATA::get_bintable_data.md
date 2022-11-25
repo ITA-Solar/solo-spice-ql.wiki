@@ -1,3 +1,8 @@
+Source code: [SPICE_DATA::get_bintable_data](https://github.com/ITA-Solar/solo-spice-ql/blob/develop/objects/spice_data__define.pro#L2296)
+
+Class: [[SPICE_DATA|SPICE_DATA]]
+
+# Description
 This method returns the content of one or more columns found in the binary extension table. If the given tag does not exist, the same structure is returned with empty fields, except the tag 'TTYPE' is populated with the provided ttype. When requesting the data of only one TTYPE, one can set the keyword VALUES_ONLY to receive the data only as an array, instead of the structure.
 
 # Syntax
