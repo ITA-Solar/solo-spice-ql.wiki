@@ -2,7 +2,7 @@
 Returns a vector containing the resolution of each dimension, or a scalar number representing the resolution of one dimension.
 
 # Syntax
-`resolution = spice_object-> get_resolution( window_index [, pixels] [, /x] [, /y] [, /lambda] [, /time] )`
+`resolution = spice_object->get_resolution( window_index [, pixels] [, /x] [, /y] [, /lambda] [, /time] )`
 
 # Return value
 This function returns either a number or a number array, depending on keywords set.
