@@ -1,3 +1,8 @@
+Source code: [SPICE_DATA::mask_regions_outside_slit](https://github.com/ITA-Solar/solo-spice-ql/blob/develop/objects/spice_data__define.pro#L886)
+
+Class: [[SPICE_DATA| SPICE_DATA]]
+
+# Description
 Returns the input data array with any pixels that are above or
 below the narrow slit region set to NaN. This method is called when
 SPICE_DATA::get_window_data is called if the no_masking keyword is NOT set.
