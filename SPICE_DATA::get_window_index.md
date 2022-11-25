@@ -1,3 +1,8 @@
+Source code: [SPICE_DATA::get_window_index](https://github.com/ITA-Solar/solo-spice-ql/blob/develop/objects/spice_data__define.pro#L1167)
+
+Class: [[SPICE_DATA| SPICE_DATA]]
+
+# Description
 Returns the window index/indices which contain a given wavelength or window name.
 
 # Syntax
