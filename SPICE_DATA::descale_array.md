@@ -1,3 +1,8 @@
+Source code: [SPICE_DATA::descale_array](https://github.com/ITA-Solar/solo-spice-ql/blob/develop/objects/spice_data__define.pro#L1139)
+
+Class: [[SPICE_DATA| SPICE_DATA]]
+
+# Description
 Descales the array, using BSCALE and BZERO keywords in the header.
 If you get the data from this object via get_window_data() while
 setting the keyword 'noload', you will have to call this method yourself.
