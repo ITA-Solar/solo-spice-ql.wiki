@@ -1,3 +1,8 @@
+Source code: [SPICE_DATA::mk_analysis](https://github.com/ITA-Solar/solo-spice-ql/blob/develop/objects/spice_data__define.pro#L382)
+
+Class: [[SPICE_DATA| SPICE_DATA]]
+
+# Description
 This procedure creates an ANA (analysis structure) with the data of a chosen window, so that it can be used
 in CFIT_BLOCK and XCFIT_BLOCK. Fit components are estimated and added to ANA.
 Calls [[SPICE_DATA::transform_data_for_ana|SPICE_DATA::transform_data_for_ana]].
