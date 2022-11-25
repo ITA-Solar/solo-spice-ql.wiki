@@ -1,3 +1,8 @@
+Source code: [SPICE_DATA::get_window_position](https://github.com/ITA-Solar/solo-spice-ql/blob/develop/objects/spice_data__define.pro#L1223)
+
+Class: [[SPICE_DATA| SPICE_DATA]]
+
+# Description
 This function returns the position of the window on the CCD, starting with 0 if idl_coord is set, 1 otherwise.
 The position is given as a 4-element vector, with [lambda0, lambda1, y0, y1].
 Note: y0 > y1, but lambda0 < lambda1.
