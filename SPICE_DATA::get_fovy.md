@@ -1,3 +1,7 @@
+Source code: [SPICE_DATA::get_fovy](https://github.com/ITA-Solar/solo-spice-ql/blob/develop/objects/spice_data__define.pro#L1994)
+
+Class: [[SPICE_DATA| SPICE_DATA]]
+
 # Description
 Returns field-of-view (FOV) in solar y direction, in arcsec. 
 To calculate the FOV, all y-coordinates of all pixels are computed, 
