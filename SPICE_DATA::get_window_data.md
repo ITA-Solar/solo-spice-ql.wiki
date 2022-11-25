@@ -1,3 +1,8 @@
+Source code: [SPICE_DATA::get_window_data](https://github.com/ITA-Solar/solo-spice-ql/blob/develop/objects/spice_data__define.pro#L981)
+
+Class: [[SPICE_DATA| SPICE_DATA]]
+
+# Description
 This method returns the data of the specified window. If 'noload' keyword is set, 
 the function returns a link to the array in the file, otherwise a copy of the array. 
 Pixels below and above the slit are set to NaN in the returned array, except if 
