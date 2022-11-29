@@ -1,33 +1,29 @@
 current [[TO-DO|TO-DO]] list
 
+
 # SPICE_DATA object
 
 ## method get_header
-
 - [x] make string array default output, change the switch to struct
 - [x] read in all headers, not only for the windows
 
 
 ## method get_header_keyword
-
 - [x] use fxpar instead of structure
 
 
 ## method mk_analysis
-
 - [x] init_all_cubes: do not initialise with value zero, but with initial value of parameters, and missing for Chi^2## method mk_analysis
 
 
 ## General
-
-- change window_index to extension_number
-- ~~make sure changed keywords are backwards-compatible. If not, keep old one, and add warning~~
+- [x] make sure changed keywords are backwards-compatible. If not, keep old one, and add warning
 
 
 # SPICE_XFILES
 
-- ~~create an interface for level 3 files, before opening it in xcfit_block~~
-  - ~~user should not save in official directory~~
+- [x] create an interface for level 3 files, before opening it in xcfit_block
+  - [x] user should not save in official directory
 - ~~create level2/3 control window (overview of the content of level 2/3 file and create/open windows)~~
   - ~~official l3 should not be editable~~
   - ~~let user copy windows from official to user version~~
