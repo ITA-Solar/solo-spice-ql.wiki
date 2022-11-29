@@ -28,16 +28,16 @@ current [[TO-DO|TO-DO]] list
   - [x] official l3 should not be editable
   - [x] let user copy windows from official to user version
   - [x] do not show 'other' version, but show 'other' in 3rd column if necessary
-- [x] dd a filter for studytyp and purpose and slit_wid
+- [x] add a filter for studytyp and purpose and slit_wid
 - [x] incorporate somehow $SPICE_DATA/user/
 
 
 # SPICE_XCONTROL
 
-- ~~add a button to create a level 3 file, check if it already exists, and open the old one if desired~~
-  - ~~button exists now, but needs to have more options etc...~~
-- ~~add mask_regions_outside_slit on/off in xcontrol and call this function before calling a ql software.~~  
-  ~~Or possibly add this toggle in the ql software, so that the user can toggle while looking at it. Now masking is by default on, except on xdetector.~~
+- [x] add a button to create a level 3 file, check if it already exists, and open the old one if desired
+  - [x] button exists now, but needs to have more options etc...
+- [x] add mask_regions_outside_slit on/off in xcontrol and call this function before calling a ql software.~~
+  - [x] Or possibly add this toggle in the ql software, so that the user can toggle while looking at it. Now masking is by default on, except on xdetector.
 
 
 # Level 3 creation (PRIORITY)
