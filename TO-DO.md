@@ -1,16 +1,14 @@
 Items that are done: [[TO-DO---done|TO-DO---done]]
 
+
 # SPICE_DATA object
 
 ## method mk_analysis
-
 - [ ] look at initial value of fit components, make it more efficient, possibly use moments
 
 
 ## General
-
-- change window_index to extension_number
-- ~~make sure changed keywords are backwards-compatible. If not, keep old one, and add warning~~
+- [ ] change window_index to extension_number
 
 
 # SPICE_XFILES
