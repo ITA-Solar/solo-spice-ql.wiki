@@ -25,7 +25,7 @@ Items that are done: [[TO-DO---done|TO-DO---done]]
 
 
 # WIKI pages
-- keep it updated
+- [ ] keep it updated
 
 
 # General
