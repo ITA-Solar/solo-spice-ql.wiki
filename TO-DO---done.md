@@ -50,20 +50,20 @@ current [[TO-DO|TO-DO]] list
 - [x] data cube should be the original data cube, i.e. same rekkefølge
   - [x] reading the level 3 FITS file needs to retransform the data cube, according to XDIMTYnn keyword(s)
 
-- ~~ANA structure, gauss fits parameter names, change in mk_comp_gauss~~  
-  - ~~Amplitude -> intensity~~
-  - ~~Position -> velocity (if TRANS_B is not 0), lambda otherwise~~
-    - ~~find out how to get velocity through xcfit_block~~
-  - ~~Width -> width~~
+- [x] ANA structure, gauss fits parameter names, change in mk_comp_gauss  
+  - [x] Amplitude -> intensity
+  - [x] Position -> velocity (if TRANS_B is not 0), lambda otherwise
+    - [x] find out how to get velocity through xcfit_block
+  - [x] Width -> width
 
-- ~~Create method to make jpeg of each fit parameter~~
-  - ~~jpeg file name: ......_WINNO_CMPNO_parameter.jpeg~~
-  - ~~........ = solo_L3_spice-n-sit_20210425T224556_V01_50331981-000~~
-  - ~~drop WINNO for demonstration, and use window with CIII line~~
+- [x] Create method to make jpeg of each fit parameter
+  - [x] jpeg file name: ......_WINNO_CMPNO_parameter.jpeg
+  - [x] ........ = solo_L3_spice-n-sit_20210425T224556_V01_50331981-000
+  - [x] drop WINNO for demonstration, and use window with CIII line
 
-- ~~Write method to create l3 files and jpeg images~~
-  - ~~Write a wrapper to create multiple l3 files and optionally images~~
-  - ~~Write general tool to make images from l3 files~~
+- [x] Write method to create l3 files and jpeg images
+  - [x] Write a wrapper to create multiple l3 files and optionally images
+  - [x] Write general tool to make images from l3 files
 
 - line fitting:
   - check results, i.e. residuals
