@@ -67,3 +67,4 @@ Publish all these changes ([Diverse changes](#diverse-changes), [Changes l3 FITS
 - Creates a tool to write images in pixel perfect size. 'prits_tools::write_image_real_size'
 - Adapts tool to write level 3 images to use new tool. 'spice_create_l3_images'
 - Creates a l3 creator driver. 'spice_create_l3_driver'
+- Line fitting done now with predefined line list, instead of peak searching. Line list is defined in spice_line_list.pro
