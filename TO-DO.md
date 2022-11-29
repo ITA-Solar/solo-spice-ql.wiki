@@ -2,21 +2,9 @@ Items that are done: [[TO-DO---done|TO-DO---done]]
 
 # SPICE_DATA object
 
-## method get_header
-
-- ~~make string array default output, change the switch to struct~~
-- ~~read in all headers, not only for the windows~~
-
-
-## method get_header_keyword
-
-- ~~use fxpar instead of structure~~
-
-
 ## method mk_analysis
 
-- ~~init_all_cubes: do not initialise with value zero, but with initial value of parameters, and missing for Chi^2~~
-- look at initial value of fit components, make it more efficient, possibly use moments
+- [ ] look at initial value of fit components, make it more efficient, possibly use moments
 
 
 ## General
