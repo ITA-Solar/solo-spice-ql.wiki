@@ -18,28 +18,25 @@ Items that are done: [[TO-DO---done|TO-DO---done]]
   - [ ] check results, i.e. residuals
   - [ ] may hav to implement some peak searching in addition to predefined lines
 
-# Pointing in SPICE FITS files
 
-- corrections in extension, use them
-  - not done in this way, wait
+# Pointing in SPICE FITS files
+- [ ] corrections in extension, use them
+  - [ ] not done in this way, wait
 
 
 # WIKI pages
-
-- complete it
-- Add short recipes in README and link to them from the wiki
+- keep it updated
 
 
 # General
+- [ ] Review routines for inclusion in prits_tools (or other prits_xxx classes):
+  - [ ] spice_*
+  - [ ] sdc_*
 
-- Review routines for inclusion in prits_tools (or other prits_xxx classes):
-  - spice_*
-  - sdc_*
+- [ ] create .sav file for catalog + .json
 
-- create .sav file for catalog + .json
-
-- make it possible to view movies using ximovie (e.g. in xwhisker, xdetector and/or directly in object)
-- implement calibration in object and/or getwindata
-- get some numbers for gain, yield and dark current for error calculation in getwindata
-- check position keywords for axis, when those are displayed in pixels (PXBEGx, PXENDx)
-- check for windows with binned data, including Intensity windows
+- [ ] make it possible to view movies using ximovie (e.g. in xwhisker, xdetector and/or directly in object)
+- [ ] implement calibration in object and/or getwindata
+- [ ] get some numbers for gain, yield and dark current for error calculation in getwindata
+- [ ] check position keywords for axis, when those are displayed in pixels (PXBEGx, PXENDx)
+- [ ] check for windows with binned data, including Intensity windows
