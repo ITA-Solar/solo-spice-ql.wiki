@@ -72,6 +72,9 @@
   - ~~Write a wrapper to create multiple l3 files and optionally images~~
   - ~~Write general tool to make images from l3 files~~
 
+- line fitting:
+  - check results, i.e. residuals
+  - may hav to implement some peak searching in addition to predefined lines
 
 # Pointing in SPICE FITS files
 
@@ -86,6 +89,10 @@
 
 
 # General
+
+- Review routines for inclusion in prits_tools (or other prits_xxx classes):
+  - spice_*
+  - sdc_*
 
 - create .sav file for catalog + .json
 
