@@ -65,20 +65,11 @@ current [[TO-DO|TO-DO]] list
   - [x] Write a wrapper to create multiple l3 files and optionally images
   - [x] Write general tool to make images from l3 files
 
-- line fitting:
-  - check results, i.e. residuals
-  - may hav to implement some peak searching in addition to predefined lines
-
-# Pointing in SPICE FITS files
-
-- corrections in extension, use them
-  - not done in this way, wait
-
 
 # WIKI pages
 
-- complete it
-- Add short recipes in README and link to them from the wiki
+- [x] complete it
+- [x] Add short recipes in README and link to them from the wiki
 
 
 # General
