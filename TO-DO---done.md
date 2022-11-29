@@ -24,12 +24,12 @@ current [[TO-DO|TO-DO]] list
 
 - [x] create an interface for level 3 files, before opening it in xcfit_block
   - [x] user should not save in official directory
-- ~~create level2/3 control window (overview of the content of level 2/3 file and create/open windows)~~
-  - ~~official l3 should not be editable~~
-  - ~~let user copy windows from official to user version~~
-  - ~~do not show 'other' version, but show 'other' in 3rd column if necessary~~
-- ~~add a filter for studytyp and purpose and slit_wid~~
-- ~~incorporate somehow $SPICE_DATA/user/~~
+- [x] create level2/3 control window (overview of the content of level 2/3 file and create/open windows)
+  - [x] official l3 should not be editable
+  - [x] let user copy windows from official to user version
+  - [x] do not show 'other' version, but show 'other' in 3rd column if necessary
+- [x] dd a filter for studytyp and purpose and slit_wid
+- [x] incorporate somehow $SPICE_DATA/user/
 
 
 # SPICE_XCONTROL
