@@ -21,7 +21,6 @@ current [[TO-DO|TO-DO]] list
 
 
 # SPICE_XFILES
-
 - [x] create an interface for level 3 files, before opening it in xcfit_block
   - [x] user should not save in official directory
 - [x] create level2/3 control window (overview of the content of level 2/3 file and create/open windows)
@@ -33,7 +32,6 @@ current [[TO-DO|TO-DO]] list
 
 
 # SPICE_XCONTROL
-
 - [x] add a button to create a level 3 file, check if it already exists, and open the old one if desired
   - [x] button exists now, but needs to have more options etc...
 - [x] add mask_regions_outside_slit on/off in xcontrol and call this function before calling a ql software.~~
@@ -41,17 +39,16 @@ current [[TO-DO|TO-DO]] list
 
 
 # Level 3 creation (PRIORITY)
-
-- ~~clean up method xcfit_block (several methods)~~
-- ~~rename create_l3 -> create_l3_file~~
-- add keyword output_filename
-  - ~~added instead keyword top_dir~~ I do not want to change the filenames if possible
-- ~~save files in $SPICE_DATA/user/level3/…~~
-- ~~create method mk_analysis which returns ana.~~
-- ~~delete  RESULT, RESIDual, INCLUDE, CONST in call to mk_analysis~~
-- ~~rename some keywords, see [[here|Level-3-FITS-file---Extension-0-(Results)_new]]~~
-- ~~data cube should be the original data cube, i.e. same rekkefølge~~
-  - ~~reading the level 3 FITS file needs to retransform the data cube, according to XDIMTYnn keyword(s)~~
+- [x] clean up method xcfit_block (several methods)
+- [x] rename create_l3 -> create_l3_file
+- [ ] add keyword output_filename
+  - [x] added instead keyword top_dir. I do not want to change the filenames if possible
+- [x] save files in $SPICE_DATA/user/level3/…
+- [x] create method mk_analysis which returns ana.
+- [x] delete  RESULT, RESIDual, INCLUDE, CONST in call to mk_analysis
+- [x] rename some keywords, see [[here|Level-3-FITS-file---Extension-0-(Results)_new]]
+- [x] data cube should be the original data cube, i.e. same rekkefølge
+  - [x] reading the level 3 FITS file needs to retransform the data cube, according to XDIMTYnn keyword(s)
 
 - ~~ANA structure, gauss fits parameter names, change in mk_comp_gauss~~  
   - ~~Amplitude -> intensity~~
