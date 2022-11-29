@@ -2,20 +2,8 @@ current [[TO-DO|TO-DO]] list
 
 # SPICE_DATA object
 
-## method get_header
-
-- [x] make string array default output, change the switch to struct
-- [x] read in all headers, not only for the windows
-
-
-## method get_header_keyword
-
-- [x] use fxpar instead of structure
-
-
 ## method mk_analysis
 
-- [x] init_all_cubes: do not initialise with value zero, but with initial value of parameters, and missing for Chi^2
 - look at initial value of fit components, make it more efficient, possibly use moments
 
 
