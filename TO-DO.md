@@ -1,4 +1,5 @@
-Items that are done: [[TO-DO---done|TO-DO---done]]
+- Items that are done: [[TO-DO---done|TO-DO---done]]
+- A more complete list of [[work done in 2022|Work-done-in-2022]]
 
 
 # SPICE_DATA object
