@@ -10,12 +10,12 @@ current [[TO-DO|TO-DO]] list
 
 ## method get_header_keyword
 
-- ~~use fxpar instead of structure~~
+- [x] use fxpar instead of structure
 
 
 ## method mk_analysis
 
-- ~~init_all_cubes: do not initialise with value zero, but with initial value of parameters, and missing for Chi^2~~
+- [x] init_all_cubes: do not initialise with value zero, but with initial value of parameters, and missing for Chi^2
 - look at initial value of fit components, make it more efficient, possibly use moments
 
 
