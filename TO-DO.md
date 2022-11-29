@@ -1,4 +1,3 @@
-
 # SPICE_DATA object
 
 ## method get_header
