@@ -38,7 +38,7 @@ A path to a directory in which the file should be saved. The necessary subdirect
 ## PATH_INDEX
 If $SPICE_DATA contains multiple paths, then this keyword allows you to specify to which path you send the file. Default is 0.
 ## progress_widget
-An object of type SPICE_CREATE_L3_PROGRESS, to display the progress of the creation.
+An object of type [[SPICE_CREATE_L3_PROGRESS|SPICE_CREATE_L3_PROGRESS]], to display the progress of the creation.
 
 # Arguments
 ## window_index
