@@ -28,3 +28,7 @@ temp_column = {
   }
 ```
 where only ttype, tag, bin_extension_name, data_extension_name and data_extension_index do get populated. The other values will be populated once the user asks for them, and the appropriate table is loaded.
+
+adfas
+dfas
+df
