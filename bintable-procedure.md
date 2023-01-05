@@ -2,7 +2,10 @@
 
 This is an internally used procedure that collects all info about present bintables in the FITS files during the initialisation of the object. So far, it looked only at VAR_KEYS in the first extension, assuming it is the same for all extensions. This will have to be changed. Also, it didn't parse the tags of the keywords but included those in the types.
 
-New:
+## New:
+
+- find VAR_KEYS in **ALL** extensions
+- parse `tag` separately
 
 Collect values from all VAR_KEYS in all data extensions. Parse the value, such
 
@@ -40,3 +43,13 @@ header_keyword_value = spice_object->get_header_keyword(keyword, extension_index
 ```
 
 This doesn't need to be changed. With the new version, it will work also with keyword=ttype without the tag. The extension_index is mandatory and it is therefore obvious which bintable is wanted, even if the same keyword exists multiple times, but each with its own tag.
+
+# spice_data::get_bintable_ttypes
+
+## Old: 
+Returns all ttypes found with spice_data::get_bintable_info, i.e.
+```
+  return, (*self.bintable_columns).ttype
+```
+
+## New:
