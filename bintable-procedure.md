@@ -1,3 +1,14 @@
+- [spice_data::get_bintable_info](#spice-data--get-bintable-info)
+  * [New:](#new-)
+- [spice_data::get_header_keyword](#spice-data--get-header-keyword)
+- [spice_data::get_bintable_ttypes](#spice-data--get-bintable-ttypes)
+  * [Old:](#old-)
+  * [New:](#new--1)
+- [spice_data::get_bintable_data](#spice-data--get-bintable-data)
+  * [New:](#new--2)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 # spice_data::get_bintable_info
 
 This is an internally used procedure that collects all info about present bintables in the FITS files during the initialisation of the object. So far, it looked only at VAR_KEYS in the first extension, assuming it is the same for all extensions. This will have to be changed. Also, it didn't parse the tags of the keywords but included those in the types.
