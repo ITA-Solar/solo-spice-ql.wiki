@@ -54,5 +54,16 @@ Returns all ttypes found with spice_data::get_bintable_info, i.e.
 
 ## New:
 Some keywords may now appear several times, e.g. RADCAL, once per extension.
-- Add keyword `extension_index` as input to this function to limit the output ???
-- Add switch to output also tag ??? If yes, how? Added to ttype? As a separate output variable?
+- Add keyword `extension_index` as input to this function to limit the output ??? E.g.:
+```
+ttypes = spice_object->get_bintable_ttypes(extension_index=extension_index)
+```
+
+- Add switch to output also tag ??? If yes, how? Added to ttype? As a separate output variable? E.g.
+```
+ttypes = spice_object->get_bintable_ttypes(/include_tag)
+  -> ttypes = ['RADCAL[Window_xxx_...]', 'RADCAL[Window_yyy_...]', 'RADCAL[Window_zzz_...]']
+ttypes = spice_object->get_bintable_ttypes(tags=tags)
+  -> ttypes = ['RADCAL', 'RADCAL', 'RADCAL']
+  -> tags = ['Window_xxx_...', 'Window_yyy_...', 'Window_zzz_...']
+```
