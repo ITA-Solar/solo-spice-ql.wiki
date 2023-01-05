@@ -14,7 +14,7 @@ temp_column = {
   wcsn:'', 
   tform:'',  
   ttype:'',  
-  flag:'',  
+  tag:'',  
   tdim:'', 
   tunit:'', 
   tunit_desc:'', 
@@ -22,7 +22,8 @@ temp_column = {
   tdmax:'', 
   tdesc:'', 
   bin_extension_name:'', 
-  
+  data_extension_name:'',
+  data_extension_index:0,
   values:ptr_new()
   }
 ```
