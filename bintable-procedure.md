@@ -1,10 +1,10 @@
-- [spice_data::get_bintable_info](#spice-dataget-bintable-info)
+- [spice_data::get_bintable_info](#spice_dataget_bintable_info)
   * [New:](#new-)
-- [spice_data::get_header_keyword](#spice-dataget-header-keyword)
+- [spice_data::get_header_keyword](#spice_dataget_header_keyword)
 - [spice_data::get_bintable_ttypes](#spice_dataget_bintable_ttypes)
   * [Old:](#old-)
   * [New:](#new--1)
-- [spice_data::get_bintable_data](#spice-dataget-bintable-data)
+- [spice_data::get_bintable_data](#spice_dataget_bintable_data)
   * [New:](#new--2)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
