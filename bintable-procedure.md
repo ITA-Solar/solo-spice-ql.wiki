@@ -1,6 +1,6 @@
 # spice_data::get_bintable_info
 
-This is an internally used procedure that collects all info about present bintables in the FITS files. So far, it looked only at VAR_KEYS in the first extension, assuming it is the same for all extensions. This will have to be changed. Also it didn't parse the tags of the keywords, but included those into the types.
+This is an internally used procedure that collects all info about present bintables in the FITS files during the initialisation of the object. So far, it looked only at VAR_KEYS in the first extension, assuming it is the same for all extensions. This will have to be changed. Also, it didn't parse the tags of the keywords but included those in the types.
 
 New:
 
