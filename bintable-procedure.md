@@ -71,3 +71,9 @@ ttypes = spice_object->get_bintable_ttypes(tags=tags)
 
 
 # spice_data::get_bintable_data
+
+`data = spice_object->get_bintable_data( [ttypes] [, /values_only] [extension_index=extension_index] )`
+
+## New:
+- keyword `extension_index` to limit/specify output.
+- ttypes may include a tag to specify output.
