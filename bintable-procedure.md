@@ -53,3 +53,6 @@ Returns all ttypes found with spice_data::get_bintable_info, i.e.
 ```
 
 ## New:
+Some keywords may now appear several times, e.g. RADCAL, once per extension.
+- Add keyword `extension_index` as input to this function to limit the output ???
+- Add switch to output also tag ??? If yes, how? Added to ttype? As a separate output variable?
