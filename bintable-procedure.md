@@ -67,3 +67,7 @@ ttypes = spice_object->get_bintable_ttypes(tags=tags)
   -> ttypes = ['RADCAL', 'RADCAL', 'RADCAL']
   -> tags = ['Window_xxx_...', 'Window_yyy_...', 'Window_zzz_...']
 ```
+
+
+
+# spice_data::get_bintable_data
