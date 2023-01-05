@@ -26,17 +26,17 @@ and put information in a structure, like this:
 temp_column = {
   wcsn:'', 
   tform:'',  
-  ttype:'',  
-  tag:'',  
+  ttype:'',   ; does no longer include the tag
+  tag:'',     ; NEW
   tdim:'', 
   tunit:'', 
   tunit_desc:'', 
   tdmin:'', 
   tdmax:'', 
   tdesc:'', 
-  bin_extension_name:'', 
-  data_extension_name:'',
-  data_extension_index:0,
+  bin_extension_name:'',    : NEW name
+  data_extension_name:'',   ; NEW
+  data_extension_index:0,   ; NEW
   values:ptr_new()
   }
 ```
