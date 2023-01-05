@@ -29,6 +29,14 @@ temp_column = {
 ```
 where only `ttype`, `tag`, `bin_extension_name`, `data_extension_name` and `data_extension_index` do get populated. The other values will be populated once the user asks for them, and the appropriate table is loaded.
 
-adfas
-dfas
-df
+Note that I separate now tag from type.
+
+
+# spice_data::get_header_keyword
+
+```
+header_keyword_value = spice_object->get_header_keyword(keyword, extension_index, missing_value, exists=exists, $
+  variable_values=variable_values, values_only=values_only)
+```
+
+This doesn't need to be changed. With the new version, it will work also with keyword=ttype without the tag. The extension_index is mandatory and it is therefore obvious which bintable is wanted, even if the same keyword exists multiple times, but each with its own tag.
