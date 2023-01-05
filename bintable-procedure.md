@@ -84,8 +84,9 @@ ttypes = spice_object->get_bintable_ttypes(tags=tags)
 # spice_data::get_bintable_data
 [Current documentation](https://github.com/ITA-Solar/solo-spice-ql/wiki/SPICE_DATA%3A%3Aget_bintable_data)
 
-`data = spice_object->get_bintable_data( [ttypes] [, /values_only] [extension_index=extension_index] )`
+`data = spice_object->get_bintable_data( [ttypes] [, /values_only] [, extension_index=extension_index] [, tag=tag] )`
 
 ## New:
 - keyword `extension_index` to limit/specify output.
-- ttypes may include a tag to specify output.
+- keyword `tag` to specify output.
+- ttypes may include a tag to specify output. Tag must be in square brackets. This is an alternative to providing the tag keyword.
