@@ -23,6 +23,10 @@
 - [ ] Remove some unnecessary keywords: ANA_SRC, ANA_FILE, ANA_DEF, ANA_LABL, PVALnna
 - [ ] ANA_MISS can be removed, missing data should be NAN, translate on in/output (ceil(min(DATA)-1)
 - [ ] ANA_HIST should go into HISTORY
+- [ ] Rename some keywords:
+  - [ ] L2FILENA -> PGFILENA
+  - [ ] L2EXTNAM -> PGEXTNAM
+  - [ ] XDIMEXn -> XDIMXTn
 
 
 # Pointing in SPICE FITS files
