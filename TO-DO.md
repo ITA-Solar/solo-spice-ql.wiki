@@ -27,6 +27,7 @@
   - [ ] L2FILENA -> PGFILENA
   - [ ] L2EXTNAM -> PGEXTNAM
   - [ ] XDIMEXn -> XDIMXTn
+- [ ] Add all P-related keywords to all extensions
 
 
 # Pointing in SPICE FITS files
