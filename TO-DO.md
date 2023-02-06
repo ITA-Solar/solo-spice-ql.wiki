@@ -19,6 +19,7 @@
   - [ ] check results, i.e. residuals
   - [ ] may hav to implement some peak searching in addition to predefined lines
 - [ ] May have to translate CMPTYPnn from and to IDL/FITS, see SOLARNET_Metadata_Recommendations_v1.6
+- [ ] Add keyword PUNITnna, containing the unit of each parameter
 
 # Pointing in SPICE FITS files
 - [ ] corrections in extension, use them
