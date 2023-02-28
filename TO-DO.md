@@ -28,6 +28,9 @@
   - [ ] L2EXTNAM -> PGEXTNAM
   - [ ] XDIMEXn -> XDIMXTn
 - [ ] Add all P-related keywords to all extensions
+- [ ] SOLARNET = 0.5 or 1
+- [ ] OBS_HDU = 2 (signals that the HDU contains SOLARNET Type P data
+- CTYPE = PARAMETER
 
 
 # Pointing in SPICE FITS files
