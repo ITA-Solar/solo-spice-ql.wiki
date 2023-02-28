@@ -30,7 +30,8 @@
 - [ ] Add all P-related keywords to all extensions
 - [ ] SOLARNET = 0.5 or 1
 - [ ] OBS_HDU = 2 (signals that the HDU contains SOLARNET Type P data
-- CTYPE = PARAMETER
+- [ ] CTYPE = PARAMETER
+- [ ] constant mask extension may be optional
 
 
 # Pointing in SPICE FITS files
