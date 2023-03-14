@@ -54,9 +54,8 @@ All keywords from the level 2 file are included in this extension's header. Howe
     CONSTEXT = 'V01_50331981-000 ext01 constants'                          /  Name of const extension  
 
     NXDIM    = 1                                                           / No. of dims absorbed by analysis process
-    LAMBDEXT = 'V01_50331981-000 ext01 lambda'                             /  Name of lambda extension  
-    XDIMTY1 = 'WAVE'               /  CTYPE of 1st dimension absorbed by analysis    
-    XDIMXT1 = 'V02_150995326-000 ext00 lambda' /  Extension name of 1st dimension absorbed by analysis
+    XDIMTY1  = 'WAVE'                                                      /  CTYPE of 1st dimension absorbed by analysis    
+    XDIMXT1  = 'V02_150995326-000 ext00 lambda'                            /  Extension name of 1st dimension absorbed by analysis
 
                                                             
 ## Keywords describing each component
