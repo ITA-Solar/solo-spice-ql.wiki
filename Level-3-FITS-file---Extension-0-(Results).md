@@ -38,37 +38,25 @@ All keywords from the level 2 file are included in this extension's header. Howe
 
     EXTNAME  = 'V01_50331981-000 ext01 results'                            /  Extension name              
     FILENAME = 'solo_L3_spice-n-sit_20210425T224556_V01_50331981-000.fits' /  Filename    
-    L2EXTNAM = 'FLT02_Two Window_OB_ID_254_'                               /  Extension name in level 2 file         
-    L2FILENA = 'solo_L2_spice-n-sit_20210425T224556_V01_50331981-000.fits' /  Level 2 filename    
+    PGEXTNAM = 'FLT02_Two Window_OB_ID_254_'                               /  Extension name in level 2 file         
+    PGFILENA = 'solo_L2_spice-n-sit_20210425T224556_V01_50331981-000.fits' /  Level 2 filename    
 
 
 ## Keywords describing the whole ANA
 
-    ANA_FILE = ANA filename  
-    ANA_SRC  = Datasource of ANA  
-    ANA_DEF  = Definition of ANA  
-    ANA_MISS = Missing value in used data  
-    ANA_LABL = Label of ANA  
-    ANA_HIST = History of ANA  
     ANA_NCMP = Number of fit components, Min=1, Max=99
 
     RESEXT   = 'V01_50331981-000 ext01 results'                            /  Name of result extension  
     DATAEXT  = 'V01_50331981-000 ext01 data'                               /  Name of data input extension  
-    LAMBDEXT = 'V01_50331981-000 ext01 lambda'                             /  Name of lambda extension  
     RESIDEXT = 'V01_50331981-000 ext01 residuals'                          /  Name of residual extension  
     WGTSEXT  = 'V01_50331981-000 ext01 weights'                            /  Name of weights extension  
     INCLEXT  = 'V01_50331981-000 ext01 include'                            /  Name of include extension  
     CONSTEXT = 'V01_50331981-000 ext01 constants'                          /  Name of const extension  
 
     NXDIM    = 1                                                           / No. of dims absorbed by analysis process
-
-    XDIMTYnn = CTYPEnn of dimension nn absorbed by the fitting process
-    XDIMEXnn = Name of extension containing the analysis process
-
-    for SPICE:
-
-    XDIMTY1  = 'WAVE'                                                      / Lambda dimension absorbed by fitting
-    XDIMEX1  = 'V01_50331981-000 ext01 lambda'                             / Name of lambda extension  
+    LAMBDEXT = 'V01_50331981-000 ext01 lambda'                             /  Name of lambda extension  
+    XDIMTY1 = 'WAVE'               /  CTYPE of 1st dimension absorbed by analysis    
+    XDIMXT1 = 'V02_150995326-000 ext00 lambda' /  Extension name of 1st dimension absorbed by analysis
 
                                                             
 ## Keywords describing each component
