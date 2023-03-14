@@ -38,8 +38,8 @@ All keywords from the level 2 file are included in this extension's header. Howe
 
     EXTNAME  = 'V01_50331981-000 ext01 results'                            /  Extension name              
     FILENAME = 'solo_L3_spice-n-sit_20210425T224556_V01_50331981-000.fits' /  Filename    
-    PGEXTNAM = 'FLT02_Two Window_OB_ID_254_'                               /  Extension name in level 2 file         
-    PGFILENA = 'solo_L2_spice-n-sit_20210425T224556_V01_50331981-000.fits' /  Level 2 filename    
+    PGEXTNAM = 'FLT02_Two Window_OB_ID_254_'                               /  Extension name in progenitor file      
+    PGFILENA = 'solo_L2_spice-n-sit_20210425T224556_V01_50331981-000.fits' /  Progenitor filename    
 
 
 ## Keywords describing the whole ANA
@@ -53,7 +53,7 @@ All keywords from the level 2 file are included in this extension's header. Howe
     INCLEXT  = 'V01_50331981-000 ext01 include'                            /  Name of include extension  
     CONSTEXT = 'V01_50331981-000 ext01 constants'                          /  Name of const extension  
 
-    NXDIM    = 1                                                           / No. of dims absorbed by analysis process
+    NXDIM    = 1                                                           /  No. of dims absorbed by analysis process
     XDIMTY1  = 'WAVE'                                                      /  CTYPE of 1st dimension absorbed by analysis    
     XDIMXT1  = 'V02_150995326-000 ext00 lambda'                            /  Extension name of 1st dimension absorbed by analysis
 
