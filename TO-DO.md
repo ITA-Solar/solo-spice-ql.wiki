@@ -33,7 +33,7 @@
   - [ ] check comment of keyword
 - [x] OBS_HDU = 2 (signals that the HDU contains SOLARNET Type P data
   - [ ] check comment of keyword
-- [ ] CTYPE = PARAMETER
+- [x] CTYPE = PARAMETER
 - [ ] constant mask extension may be optional
 
 
