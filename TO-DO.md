@@ -20,7 +20,7 @@
   - [ ] may hav to implement some peak searching in addition to predefined lines
 - [x] May have to translate CMPTYPnn from and to IDL/FITS, see SOLARNET_Metadata_Recommendations_v1.6
   - [ ] Need also translation back from FITS to IDL?
-- [ ] Add keyword PUNITnna, containing the unit of each parameter
+- [x] Add keyword PUNITnna, containing the unit of each parameter
 - [x] Remove some unnecessary keywords: ANA_SRC, ANA_FILE, ANA_DEF, ANA_LABL, PVALnna
 - [ ] ANA_MISS can be removed, missing data should be NAN, translate on in/output (ceil(min(DATA)-1)
 - [x] ANA_HIST should go into HISTORY
