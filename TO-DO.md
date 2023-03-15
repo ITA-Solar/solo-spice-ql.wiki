@@ -29,8 +29,8 @@
   - [x] L2EXTNAM -> PGEXTNAM
   - [x] XDIMEXn -> XDIMXTn
 - [ ] Add all P-related keywords to all extensions
-- [x] SOLARNET = 0.5 or 1
-  = [ ] check comment of keyword
+- [x] SOLARNET = 0.5 or 1. 
+  - [ ] check comment of keyword
 - [x] OBS_HDU = 2 (signals that the HDU contains SOLARNET Type P data
   - [ ] check comment of keyword
 - [ ] CTYPE = PARAMETER
