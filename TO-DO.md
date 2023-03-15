@@ -18,18 +18,21 @@
 - [ ] line fitting:
   - [ ] check results, i.e. residuals
   - [ ] may hav to implement some peak searching in addition to predefined lines
-- [ ] May have to translate CMPTYPnn from and to IDL/FITS, see SOLARNET_Metadata_Recommendations_v1.6
+- [x] May have to translate CMPTYPnn from and to IDL/FITS, see SOLARNET_Metadata_Recommendations_v1.6
+  - [ ] Need also translation back from FITS to IDL?
 - [ ] Add keyword PUNITnna, containing the unit of each parameter
-- [ ] Remove some unnecessary keywords: ANA_SRC, ANA_FILE, ANA_DEF, ANA_LABL, PVALnna
+- [x] Remove some unnecessary keywords: ANA_SRC, ANA_FILE, ANA_DEF, ANA_LABL, PVALnna
 - [ ] ANA_MISS can be removed, missing data should be NAN, translate on in/output (ceil(min(DATA)-1)
 - [ ] ANA_HIST should go into HISTORY
-- [ ] Rename some keywords:
-  - [ ] L2FILENA -> PGFILENA
-  - [ ] L2EXTNAM -> PGEXTNAM
-  - [ ] XDIMEXn -> XDIMXTn
+- [x] Rename some keywords:
+  - [x] L2FILENA -> PGFILENA
+  - [x] L2EXTNAM -> PGEXTNAM
+  - [x] XDIMEXn -> XDIMXTn
 - [ ] Add all P-related keywords to all extensions
-- [ ] SOLARNET = 0.5 or 1
-- [ ] OBS_HDU = 2 (signals that the HDU contains SOLARNET Type P data
+- [x] SOLARNET = 0.5 or 1
+  = [ ] check comment of keyword
+- [x] OBS_HDU = 2 (signals that the HDU contains SOLARNET Type P data
+  - [ ] check comment of keyword
 - [ ] CTYPE = PARAMETER
 - [ ] constant mask extension may be optional
 
