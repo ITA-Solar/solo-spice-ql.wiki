@@ -23,7 +23,7 @@
 - [ ] Add keyword PUNITnna, containing the unit of each parameter
 - [x] Remove some unnecessary keywords: ANA_SRC, ANA_FILE, ANA_DEF, ANA_LABL, PVALnna
 - [ ] ANA_MISS can be removed, missing data should be NAN, translate on in/output (ceil(min(DATA)-1)
-- [ ] ANA_HIST should go into HISTORY
+- [x] ANA_HIST should go into HISTORY
 - [x] Rename some keywords:
   - [x] L2FILENA -> PGFILENA
   - [x] L2EXTNAM -> PGEXTNAM
