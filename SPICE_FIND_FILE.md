@@ -17,7 +17,7 @@ directly with the [[SPICE_DATA|SPICE_DATA]] object.
 # Syntax
 `Result = SPICE_FIND_FILE(time_start [, time_end=time_end] [, level=level] [, top_dir=top_dir] 
 [, path_index=path_index] [, count_file=count_file] [, count_seq=count_seq] [, /sequence] 
-[, /all] [, /no_level] [, /no_tree_struct] [, /user_dir] [, /search_subdir] [, /ignore_time ] )`
+[, /all] [, /no_level] [, /no_tree_struct] [, /user_dir] [, /search_subdir] [, /ignore_time ] [, /remove_duplicates] )`
 
 ## Return Value
 A string or string array containing the full path to a SPICE file or files. If there are no matches, 
@@ -78,3 +78,5 @@ If set then the program looks for spice files recurrently, i.e. in all subdirect
 If set, 'time_start' and 'time_end' are ignored, and all files will be returned. 
 Ignored if 'no_tree_struct' is not set. This keyword makes it possible to return all 
 files that are stored locally.
+## REMOVE_DUPLICATES
+If set, then the procedures checks whether there are any files that have same SPIOBS, raster number and level. If yes, it keeps only the one with the highest version number.
