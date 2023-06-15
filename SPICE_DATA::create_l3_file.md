@@ -67,8 +67,14 @@ If set, xcfit_block will not be called, but small window to stopp fitting will a
 ## position
 If set, then the line position is NOT represented by the velocity
 relative to a lab wavelength, but as the wavelength.
+
 ## no_line_list
 If set, then no predefined line list will be used to define gaussian fit components. By default, the list returned by the function spice_line_list() will be used.
+
+IMPORTANT NOTE: For now, this keyword is set by default. One has to set it explicitly to zero if one wants to use the predefined line list. This implementation may change in the future.
+
+Due to instrument temperature variations the wavelength scale changes significantly during the Solar Orbiter orbit, and this variation is not accounted for in L2 files. The wavelength shift is so large that using the line list when fitting fails in many cases.
+
 ## official_l3dir
 If set, the file will be moved to the directory $SPICE_DATA/level3, the directory
 for the official level 3 files.
