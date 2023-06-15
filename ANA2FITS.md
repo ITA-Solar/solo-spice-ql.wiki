@@ -8,7 +8,7 @@ It is possible to call this procedure multiple times with the same filepath_out,
 The structure and keywords will be the same as a [[SPICE level 3 FITS file|Level-3-FITS-file#structure-of-a-level-3-spice-fits-file]] except that it won't have any of the level 2 keywords.
 
 # Syntax
-`ana2fits, ana, filepath_out= filepath_out [, data_id=data_id] [n_windows=n_windows] [, winno=winno] [, HISTORY=HISTORY] [, LAMBDA=LAMBDA] [, INPUT_DATA=INPUT_DATA] [, WEIGHTS=WEIGHTS] [, FIT=FIT] [, RESULT=RESULT] [, RESIDUAL=RESIDUAL] [, INCLUDE=INCLUDE] [, CONST=CONST] [, FILENAME_ANA=FILENAME_ANA] [, DATASOURCE=DATASOURCE] [, DEFINITION=DEFINITION] [, MISSING=MISSING] [, LABEL=LABEL] [, /EXTENSION]`
+`ana2fits, ana, filepath_out= filepath_out [, data_id=data_id] [n_windows=n_windows] [, winno=winno] [, HISTORY=HISTORY] [, LAMBDA=LAMBDA] [, INPUT_DATA=INPUT_DATA] [, WEIGHTS=WEIGHTS] [, FIT=FIT] [, RESULT=RESULT] [, RESIDUAL=RESIDUAL] [, INCLUDE=INCLUDE] [, CONST=CONST] [, FILENAME_ANA=FILENAME_ANA] [, DATASOURCE=DATASOURCE] [, DEFINITION=DEFINITION] [, MISSING=MISSING] [, LABEL=LABEL] [, /EXTENSION] [, /print_headers]`
 
 # OUTPUTS:
 This procedure saves one or more ANA structures as FITS files.
@@ -24,6 +24,8 @@ A string vector of same length as 'ana', or if 'ana' is not provided scalar stri
 # Keywords
 ## EXTENSION
 If set, then the first ANA's result array will be an extension, i.e. this should be set if the FITS file already exists and data should be appended. If not set, the first ANA's result array will be the primary header.
+## print_headers
+If set, then all headers created will be printed out.
 
 # Optional Inputs/Outputs
 ## n_windows
