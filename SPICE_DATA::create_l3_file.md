@@ -71,7 +71,7 @@ relative to a lab wavelength, but as the wavelength.
 ## no_line_list
 If set, then no predefined line list will be used to define gaussian fit components. By default, the list returned by the function spice_line_list() will be used.
 
-IMPORTANT NOTE: For now, this keyword is set by default. One has to set it explicitly to zero if one wants to use the predefined line list. This implementation may change in the future.
+**IMPORTANT NOTE:** For now, this keyword is set by default. One has to set it explicitly to zero if one wants to use the predefined line list. This implementation may change in the future.
 
 Due to instrument temperature variations the wavelength scale changes significantly during the Solar Orbiter orbit, and this variation is not accounted for in L2 files. The wavelength shift is so large that using the line list when fitting fails in many cases.
 
@@ -80,6 +80,8 @@ If set, the file will be moved to the directory $SPICE_DATA/level3, the director
 for the official level 3 files.
 ## save_not
 If set, then the FITS file will not be saved. The output is the path and name of the level 3 FITS file, if it would have been saved.
+## quiet
+If set, print messages will be suppressed.
 
 # OPTIONAL OUTPUTS:
 ## all_ana
