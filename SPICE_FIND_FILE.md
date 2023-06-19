@@ -79,4 +79,4 @@ If set, 'time_start' and 'time_end' are ignored, and all files will be returned.
 Ignored if 'no_tree_struct' is not set. This keyword makes it possible to return all 
 files that are stored locally.
 ## REMOVE_DUPLICATES
-If set, then the procedures checks whether there are any files that have same SPIOBS, raster number and level. If yes, it keeps only the one with the highest version number.
+If set, then the procedures checks whether there are any files that have same SPIOBS, raster number and level. If yes, it keeps only the one with the highest version number. This keyword is set by default if TIME_END is not provided and /ALL is not set. REMOVE_DUPLICATES has to be set to zero explicitly to get all versions of a file.
