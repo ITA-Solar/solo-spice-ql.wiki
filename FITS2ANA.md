@@ -9,7 +9,7 @@ If the FITS file is a SPICE level 3 file, the data will be rearranged, so that X
 Since the data block is stored as the original data block from level 2.
 
 # Syntax
-`anas = fits2ana( fitsfile [ ,headers_results=headers_results] [, headers_data=headers_data] 
+`anas = fits2ana( fitsfile [, windows=windows] [ ,headers_results=headers_results] [, headers_data=headers_data] 
 [, headers_lambda=headers_lambda] [, headers_residuals=headers_residuals] [, headers_weights=headers_weights] 
 [, headers_include=headers_include] [, headers_contants=headers_contants] )`
 
@@ -20,6 +20,10 @@ Output is scalar if there is only one window. Output is scalar if there is only 
 # Arguments
 ## fitsfile
 Name and path to a FITS file (e.g. SPICE level 3 file)
+
+# Optional Inputs
+## windows
+A scalar or array of indices of windows to be returned. If not provided all windows will be returned.
 
 # Optional Output
 ## headers_results
