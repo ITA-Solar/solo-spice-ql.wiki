@@ -13,6 +13,14 @@
 
 
 # Level 3 creation (PRIORITY)
+- [ ] drop extensions
+  - [ ] 1. round: residuals
+  - [ ] 2. round: lambda, instead include WCS values to recalculate lambda (but lambda is still optional and if present has priority)
+  - [ ] 3. round: include, const, weights
+    - [ ] check when saving FITS file, whether they have default values, if not save in FITS file
+  - [ ] 4. round: data? link to level 2 file or create dummy data
+- [ ] level 2 keywords should be in data extension, not in results extension
+- Do NOT assume extension number, always check extension name
 - [ ] add keyword output_filename
   - [x] added instead keyword top_dir. I do not want to change the filenames if possible
 - [ ] line fitting:
