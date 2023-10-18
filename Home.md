@@ -1,6 +1,6 @@
 # SPICE IDL Quicklook and Data Analysis Software
 
-See [Data analysis user's manual](https://spice-wiki.ias.u-psud.fr/doku.php/data:data_analysis_manual) for a general description of the SPICE data and its use. You'll also find a link to the DPDD file.
+See [Data analysis user's manual](https://spice-wiki.ias.u-psud.fr/doku.php/data:data_analysis_manual) for a general description of the SPICE data and its use. You'll also find a link to the [Data Products Description Document](https://spice-wiki.ias.u-psud.fr/lib/exe/fetch.php/documents_public:spice-uio-dpdd-0002-1.7-data_product_description_document_spicefits_.pdf) (DPDD.
 
 
 If you find any bugs in the quicklook software, please [report the issue](https://github.com/ITA-Solar/solo-spice-ql/issues) or send an e-mail to prits-group@astro.uio.no
