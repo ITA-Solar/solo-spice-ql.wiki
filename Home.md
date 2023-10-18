@@ -1,6 +1,9 @@
 # SPICE IDL Quicklook and Data Analysis Software
 
-If you find any bugs, please [report the issue](https://github.com/ITA-Solar/solo-spice-ql/issues) or send an e-mail to prits-group@astro.uio.no
+See [Data analysis user's manual](https://spice-wiki.ias.u-psud.fr/doku.php/data:data_analysis_manual) for a general description of the SPICE data and its use. You'll also find a link to the DPDD file.
+
+
+If you find any bugs in the quicklook software, please [report the issue](https://github.com/ITA-Solar/solo-spice-ql/issues) or send an e-mail to prits-group@astro.uio.no
 
 
 ## Table of Content
