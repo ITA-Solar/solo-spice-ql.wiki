@@ -21,6 +21,7 @@
   - [ ] 4. round: data? link to level 2 file or create dummy data
 - [ ] level 2 keywords should be in data extension, not in results extension
 - Do NOT assume extension number, always check extension name
+- [ ] check window size for spice_xcontrol_l23, too big on laptop -> adjust
 - [ ] add keyword output_filename
   - [x] added instead keyword top_dir. I do not want to change the filenames if possible
 - [ ] line fitting:
