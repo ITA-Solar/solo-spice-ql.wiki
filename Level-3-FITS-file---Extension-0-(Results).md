@@ -34,8 +34,6 @@ Fit parameters include the Chi-squared parameter as the last parameter.
 
 ## Keywords
 
-All keywords from the level 2 file are included in this extension's header. However, we describe here only the keywords that were added or edited in the process of creating the level 3 file. Click here to view a [[level 2 SPICE FITS file|level 2 SPICE FITS file]].
-
     SOLARNET = 1                                                           /  HDU contains SOLARNET Type P data (comment? value=0.5 or 1?)
     OBS_HDU  = 2                                                           /  HDU contains SOLARNET Type P data (comment?)
     EXTNAME  = 'V01_50331981-000 ext01 results'                            /  Extension name              
