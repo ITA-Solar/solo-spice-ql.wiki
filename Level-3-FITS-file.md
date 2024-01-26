@@ -12,7 +12,7 @@ Level 3 SPICE FITS files can be generated using a GUI, either through SPICE_XFIL
 
 In [[SPICE_XFILES|SPICE_XFILES]] you can click on the button 'Open file in XControl_L23', which will open [[SPICE_XCONTROL_L23|SPICE_XCONTROL_L23]]. This GUI lets you create level 3 data for single windows at a time or for several or all windows in a level 2 file.
 
-In [[SPICE_XCONTROL|SPICE_XCONTROL]], there's the button 'Create level 3 files', which opens the GUI [[SPICE_CREATE_L3_WIDGET|SPICE_CREATE_L3_WIDGET]].
+When opening a level 2 file in any other way from SPICE_XFILES, it will open [[SPICE_XCONTROL|SPICE_XCONTROL]]. There, you will find the button 'Create level 3 files', which opens the GUI [[SPICE_CREATE_L3_WIDGET|SPICE_CREATE_L3_WIDGET]].
 
 
 
