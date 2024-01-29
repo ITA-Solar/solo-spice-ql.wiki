@@ -98,160 +98,160 @@
            ---------------------------------------                              
            | Keywords describing fit component 2 |                              
            ---------------------------------------                              
-CMPTYP2 = 'Polynomial'         /  Type of fit component 2                       
-CMPNAM2 = 'Background'         /  Name of fit component 2                       
-CMPSTR2 = 'p0      '           /  Function string of fit component 2            
-CMPDES2 = 'This component is a polynomial of degree 0' /  Description of fit com  
-CMPMUL2 =                    0 /  Indicates whether component is multiplicative  
-CMPINC2 =                    1 /  Indicates whether component is included in fit  
-CMP_NP2 =                    1 /  Number of parameters in fit component 2       
-PNAME2A = 'c0      '           /  Name of parameter a for component 2           
-PUNIT2A = 'nm      '           /  Phys. unit of parameter a for component 2     
-PDESC2A = 'This is the coefficient for x^0' /  Description of parameter a for co  
-PINIT2A =           0.00289311 /  Initial value of parameter a for component 2  
-PMAX2A  =              30000.0 /  Maximum value of parameter a for component 2  
-PMIN2A  =              0.00000 /  Minimum value of parameter a for component 2  
-PTRA2A  =              1.00000 /  Linear coefficient A in Lambda=PVAL*PTRA+PTRB  
-PTRB2A  =              0.00000 /  Linear coefficient B in Lambda=PVAL*PTRA+PTRB  
-PCONS2A =                    0 /  1 if parameter a for component 2 is constant  
+      CMPTYP2 = 'Polynomial'         /  Type of fit component 2                       
+      CMPNAM2 = 'Background'         /  Name of fit component 2                       
+      CMPSTR2 = 'p0      '           /  Function string of fit component 2            
+      CMPDES2 = 'This component is a polynomial of degree 0' /  Description of fit com  
+      CMPMUL2 =                    0 /  Indicates whether component is multiplicative  
+      CMPINC2 =                    1 /  Indicates whether component is included in fit  
+      CMP_NP2 =                    1 /  Number of parameters in fit component 2       
+      PNAME2A = 'c0      '           /  Name of parameter a for component 2           
+      PUNIT2A = 'nm      '           /  Phys. unit of parameter a for component 2     
+      PDESC2A = 'This is the coefficient for x^0' /  Description of parameter a for co  
+      PINIT2A =           0.00289311 /  Initial value of parameter a for component 2  
+      PMAX2A  =              30000.0 /  Maximum value of parameter a for component 2  
+      PMIN2A  =              0.00000 /  Minimum value of parameter a for component 2  
+      PTRA2A  =              1.00000 /  Linear coefficient A in Lambda=PVAL*PTRA+PTRB  
+      PTRB2A  =              0.00000 /  Linear coefficient B in Lambda=PVAL*PTRA+PTRB  
+      PCONS2A =                    0 /  1 if parameter a for component 2 is constant  
                                                                                 
                                                                                 
            ---------------------------------------                              
            | Keywords describing fit component 3 |                              
            ---------------------------------------                              
-CMPTYP3 = 'Polynomial'         /  Type of component 3                           
-CMPNAM3 = 'Error of fit curve (Chi^2)' /  Name of component 3                   
-CMP_NP3 =                    1 /  Number of parameters in component 3           
-PNAME3A = 'Chi^2   '           /  Name of parameter a for component 3           
-BTYPE   = '        '           /                                                
-BUNIT   = '        '           /                                                
+      CMPTYP3 = 'Polynomial'         /  Type of component 3                           
+      CMPNAM3 = 'Error of fit curve (Chi^2)' /  Name of component 3                   
+      CMP_NP3 =                    1 /  Number of parameters in component 3           
+      PNAME3A = 'Chi^2   '           /  Name of parameter a for component 3           
+      BTYPE   = '        '           /                                                
+      BUNIT   = '        '           /                                                
                                                                                 
                                                                                 
            ------------------------------------------                           
            | World Coordinate System (WCS) keywords |                           
            ------------------------------------------                           
-WCSNAME = 'Helioprojective-cartesian' /                                         
-LONPOLE =        180.000000000 /                                                
-SPECSYS = 'TOPOCENT'           /                                                
-VELOSYS =        0.00000000000 /                                                
+      WCSNAME = 'Helioprojective-cartesian' /                                         
+      LONPOLE =        180.000000000 /                                                
+      SPECSYS = 'TOPOCENT'           /                                                
+      VELOSYS =        0.00000000000 /                                                
                                                                                 
-CTYPE1  = 'FIT PARAMETER'      /  Type of 1st coordinate                        
-CNAME1  = 'Parameter'          /  Name of 1st coordinate                        
-CUNIT1  = '        '           /  Units for 1st coordinate (for CRVAL1, CDELT1)  
-CRVAL1  =              1.00000 /  [] 1st coordinate of reference point          
-CDELT1  =              1.00000 /  [] Increment of 1st coord at ref point        
-CRPIX1  =              1.00000 /  [pixel] 1st pixel index of reference point    
-PC1_1   =        1.00000000000 /  Contribution of dim 1 to coord 1              
+      CTYPE1  = 'FIT PARAMETER'      /  Type of 1st coordinate                        
+      CNAME1  = 'Parameter'          /  Name of 1st coordinate                        
+      CUNIT1  = '        '           /  Units for 1st coordinate (for CRVAL1, CDELT1)  
+      CRVAL1  =              1.00000 /  [] 1st coordinate of reference point          
+      CDELT1  =              1.00000 /  [] Increment of 1st coord at ref point        
+      CRPIX1  =              1.00000 /  [pixel] 1st pixel index of reference point    
+      PC1_1   =        1.00000000000 /  Contribution of dim 1 to coord 1              
                                                                                 
-CTYPE2  = 'HPLN-TAN'           /  Type of 2nd coordinate                        
-CNAME2  = 'Helioprojective longitude (Solar X), increases towards Solar West' /  
-CUNIT2  = 'arcsec  '           /  Units for 2nd coordinate (for CRVAL2, CDELT2)  
-CRVAL2  =        804.994291442 /  [arcsec] 2nd coordinate of reference point    
-CDELT2  =        4.00000000000 /  [arcsec] Increment of 2nd coord at ref point  
-CRPIX2  =        64.5000000000 /  [pixel] 2nd pixel index of reference point    
-PC2_2   =       0.992262786240 /  Contribution of dim 2 to coord 2              
-PC2_3   =     -0.0340806569624 /  Contribution of dim 3 to coord 2              
+      CTYPE2  = 'HPLN-TAN'           /  Type of 2nd coordinate                        
+      CNAME2  = 'Helioprojective longitude (Solar X), increases towards Solar West' /  
+      CUNIT2  = 'arcsec  '           /  Units for 2nd coordinate (for CRVAL2, CDELT2)  
+      CRVAL2  =        804.994291442 /  [arcsec] 2nd coordinate of reference point    
+      CDELT2  =        4.00000000000 /  [arcsec] Increment of 2nd coord at ref point  
+      CRPIX2  =        64.5000000000 /  [pixel] 2nd pixel index of reference point    
+      PC2_2   =       0.992262786240 /  Contribution of dim 2 to coord 2              
+      PC2_3   =     -0.0340806569624 /  Contribution of dim 3 to coord 2              
                                                                                 
-CTYPE3  = 'HPLT-TAN'           /  Type of 3rd coordinate                        
-CNAME3  = 'Helioprojective latitude (Solar Y), increases towards Solar North' /  
-CUNIT3  = 'arcsec  '           /  Units for 3rd coordinate (for CRVAL3, CDELT3)  
-CRVAL3  =        3.06615833495 /  [arcsec] 3rd coordinate of reference point    
-CDELT3  =        1.09800000000 /  [arcsec] Increment of 3rd coord at ref point  
-CRPIX3  =        386.500000000 /  [pixel] 3rd pixel index of reference point    
-PC3_2   =       0.452296534682 /  Contribution of dim 2 to coord 3              
-PC3_3   =       0.992262786240 /  Contribution of dim 3 to coord 3              
+      CTYPE3  = 'HPLT-TAN'           /  Type of 3rd coordinate                        
+      CNAME3  = 'Helioprojective latitude (Solar Y), increases towards Solar North' /  
+      CUNIT3  = 'arcsec  '           /  Units for 3rd coordinate (for CRVAL3, CDELT3)  
+      CRVAL3  =        3.06615833495 /  [arcsec] 3rd coordinate of reference point    
+      CDELT3  =        1.09800000000 /  [arcsec] Increment of 3rd coord at ref point  
+      CRPIX3  =        386.500000000 /  [pixel] 3rd pixel index of reference point    
+      PC3_2   =       0.452296534682 /  Contribution of dim 2 to coord 3              
+      PC3_3   =       0.992262786240 /  Contribution of dim 3 to coord 3              
                                                                                 
-CTYPE4  = 'UTC     '           /  Type of 4th coordinate                        
-CNAME4  = 'Time (Degenerate Dimension)' /  Name of 4th coordinate               
-CUNIT4  = 's       '           /  Units for 4th coordinate (for CRVAL4, CDELT4)  
-CRVAL4  =        655.875000000 /  [s] 4th coordinate of reference point         
-CDELT4  =        1.00000000000 /  [s] Increment of 4th coord at ref point       
-CRPIX4  =        1.00000000000 /  [pixel] 4th pixel index of reference point    
-PC4_2   =       -10.2500000000 /  Contribution of dim 2 to coord 4              
-PC4_4   =        1.00000000000 /  Contribution of dim 4 to coord 4              
+      CTYPE4  = 'UTC     '           /  Type of 4th coordinate                        
+      CNAME4  = 'Time (Degenerate Dimension)' /  Name of 4th coordinate               
+      CUNIT4  = 's       '           /  Units for 4th coordinate (for CRVAL4, CDELT4)  
+      CRVAL4  =        655.875000000 /  [s] 4th coordinate of reference point         
+      CDELT4  =        1.00000000000 /  [s] Increment of 4th coord at ref point       
+      CRPIX4  =        1.00000000000 /  [pixel] 4th pixel index of reference point    
+      PC4_2   =       -10.2500000000 /  Contribution of dim 2 to coord 4              
+      PC4_4   =        1.00000000000 /  Contribution of dim 4 to coord 4              
                                                                                 
                                                                                 
                                                                                 
            --------------------                                                 
            | Processing steps |                                                 
            --------------------                                                 
-PRSTEP1 = 'COMPRESSION'        /   Type of processing, step 1                   
-PRPROC1 = 'JPEG Compression (On-board)' /   Name of procedure, step 1           
-PRSTEP2 = 'TELEMETRY-PARSING'  /   XML decoding, decompression if applicable, et  
-PRPROC2 = 'spice_process_telemetry.pro' /   Name of procedure, step 2           
-PRPVER2 = '03.06.01'           /   Version of procedure, step 2                 
-PRLIB2A = 'uio-spice-pipeline' /   Software library containing PRPROC2          
-PRSTEP3 = 'PIXEL-LEVEL-OFFSET-SUBTRACTION' /   Type of processing, step 3       
-PRPROC3 = 'spice_l0_to_l1.pro' /   Name of procedure, step 3                    
-PRPVER3 = '03.06.01'           /   Version of procedure, step 3                 
-PRPARA3 =                  200 /   Parameters for PRPROC3                       
-PRLIB3A = 'uio-spice-pipeline' /   Software library containing PRPROC3          
-PRSTEP4 = 'SPATIAL-COORDINATE-CORRECTION-X' /   Type of processing, step 4      
-PRPROC4 = 'correct_spice_offset_relative_to_spacecraft' /   Name of procedure, s  
-PRPVER4 = '1.0     '           /   Version of procedure, step 4                 
-PRPARA4 = 'delta_instrument_x=-65.231546' /   =T_GRAT*0.46-85.0, param for PRPRO  
-PRLIB4A = 'uio-spice-pipeline' /   Software library containing PRPROC4          
-PRSTEP5 = 'SPATIAL-COORDINATE-CORRECTION-Y' /   Type of processing, step 5      
-PRPROC5 = 'correct_spice_offset_relative_to_spacecraft' /   Name of procedure, s  
-PRPVER5 = '1.0     '           /   Version of procedure, step 5                 
-PRPARA5 = 'delta_instrument_y=-72.4' /   =constant, parameter for PRPROC5       
-PRLIB5A = 'uio-spice-pipeline' /   Software library containing PRPROC5          
-PRSTEP6 = 'DARK-SUBTRACTION'   /   Type of processing, step 6                   
-PRPROC6 = 'spice_prep_dark_offset_correction.pro' /   Name of procedure, step 6  
-PRPVER6 = '1.9     '           /   Version of procedure, step 6                 
-PRPARA6 = 'SPIOBSID_of_dark=218104052                                         &'  
-CONTINUE  'RASTERNO_of_dark=0' /   Parameters for PRPROC6                       
-PRLIB6A = 'uio-spice-pipeline' /   Software library containing PRPROC6          
-PRSTEP7 = 'FLATFIELDING'       /   Type of processing, step 7                   
-PRPROC7 = 'spice_prep_flat_field_correction.pro' /   Name of procedure, step 7  
-PRPVER7 = '1.4     '           /   Version of procedure, step 7                 
-PRPARA7 = 'ground-calibration flat field' /   Parameters for PRPROC7            
-PRLIB7A = 'uio-spice-pipeline' /   Software library containing PRPROC7          
-PRSTEP8 = 'BURN-IN-CORRECTION' /   Type of processing, step 8                   
-PRPROC8 = 'spice_prep_burnin_correction.pro' /   Name of procedure, step 8      
-PRPVER8 = '1.2     '           /   Version of procedure, step 8                 
-PRPARA8 = 'burn-in correction data version: 2023-06-15' /   Parameters for PRPRO  
-PRLIB8A = 'uio-spice-pipeline' /   Software library containing PRPROC8          
-PRSTEP9 = 'SPATIAL-SPECTRAL-DISTORTION-CORRECTION' /   Type of processing, step  
-PRPROC9 = 'spice_prep_distortion_correction.pro' /   Name of procedure, step 9  
-PRPVER9 = '2.3     '           /   Version of procedure, step 9                 
-PRPARA9 = 'distortion correction matrix version: 2021-09-08' /   Parameters for  
-PRLIB9A = 'uio-spice-pipeline' /   Software library containing PRPROC9          
-PRSTEP10= 'RADIOMETRIC-CALIBRATION' /   Type of processing, step 10             
-PRPROC10= 'spice_prep_radiometric_calibration.pro' /   Name of procedure, step 1  
-PRPVER10= '1.6     '           /   Version of procedure, step 10                
-PRPARA10= 'based on comparison to QS SUMER spectrum' /   Parameters for PRPROC10  
-PRLIB10A= 'uio-spice-pipeline' /   Software library containing PRPROC10         
+      PRSTEP1 = 'COMPRESSION'        /   Type of processing, step 1                   
+      PRPROC1 = 'JPEG Compression (On-board)' /   Name of procedure, step 1           
+      PRSTEP2 = 'TELEMETRY-PARSING'  /   XML decoding, decompression if applicable, et  
+      PRPROC2 = 'spice_process_telemetry.pro' /   Name of procedure, step 2           
+      PRPVER2 = '03.06.01'           /   Version of procedure, step 2                 
+      PRLIB2A = 'uio-spice-pipeline' /   Software library containing PRPROC2          
+      PRSTEP3 = 'PIXEL-LEVEL-OFFSET-SUBTRACTION' /   Type of processing, step 3       
+      PRPROC3 = 'spice_l0_to_l1.pro' /   Name of procedure, step 3                    
+      PRPVER3 = '03.06.01'           /   Version of procedure, step 3                 
+      PRPARA3 =                  200 /   Parameters for PRPROC3                       
+      PRLIB3A = 'uio-spice-pipeline' /   Software library containing PRPROC3          
+      PRSTEP4 = 'SPATIAL-COORDINATE-CORRECTION-X' /   Type of processing, step 4      
+      PRPROC4 = 'correct_spice_offset_relative_to_spacecraft' /   Name of procedure, s  
+      PRPVER4 = '1.0     '           /   Version of procedure, step 4                 
+      PRPARA4 = 'delta_instrument_x=-65.231546' /   =T_GRAT*0.46-85.0, param for PRPRO  
+      PRLIB4A = 'uio-spice-pipeline' /   Software library containing PRPROC4          
+      PRSTEP5 = 'SPATIAL-COORDINATE-CORRECTION-Y' /   Type of processing, step 5      
+      PRPROC5 = 'correct_spice_offset_relative_to_spacecraft' /   Name of procedure, s  
+      PRPVER5 = '1.0     '           /   Version of procedure, step 5                 
+      PRPARA5 = 'delta_instrument_y=-72.4' /   =constant, parameter for PRPROC5       
+      PRLIB5A = 'uio-spice-pipeline' /   Software library containing PRPROC5          
+      PRSTEP6 = 'DARK-SUBTRACTION'   /   Type of processing, step 6                   
+      PRPROC6 = 'spice_prep_dark_offset_correction.pro' /   Name of procedure, step 6  
+      PRPVER6 = '1.9     '           /   Version of procedure, step 6                 
+      PRPARA6 = 'SPIOBSID_of_dark=218104052                                         &'  
+      CONTINUE  'RASTERNO_of_dark=0' /   Parameters for PRPROC6                       
+      PRLIB6A = 'uio-spice-pipeline' /   Software library containing PRPROC6          
+      PRSTEP7 = 'FLATFIELDING'       /   Type of processing, step 7                   
+      PRPROC7 = 'spice_prep_flat_field_correction.pro' /   Name of procedure, step 7  
+      PRPVER7 = '1.4     '           /   Version of procedure, step 7                 
+      PRPARA7 = 'ground-calibration flat field' /   Parameters for PRPROC7            
+      PRLIB7A = 'uio-spice-pipeline' /   Software library containing PRPROC7          
+      PRSTEP8 = 'BURN-IN-CORRECTION' /   Type of processing, step 8                   
+      PRPROC8 = 'spice_prep_burnin_correction.pro' /   Name of procedure, step 8      
+      PRPVER8 = '1.2     '           /   Version of procedure, step 8                 
+      PRPARA8 = 'burn-in correction data version: 2023-06-15' /   Parameters for PRPRO  
+      PRLIB8A = 'uio-spice-pipeline' /   Software library containing PRPROC8          
+      PRSTEP9 = 'SPATIAL-SPECTRAL-DISTORTION-CORRECTION' /   Type of processing, step  
+      PRPROC9 = 'spice_prep_distortion_correction.pro' /   Name of procedure, step 9  
+      PRPVER9 = '2.3     '           /   Version of procedure, step 9                 
+      PRPARA9 = 'distortion correction matrix version: 2021-09-08' /   Parameters for  
+      PRLIB9A = 'uio-spice-pipeline' /   Software library containing PRPROC9          
+      PRSTEP10= 'RADIOMETRIC-CALIBRATION' /   Type of processing, step 10             
+      PRPROC10= 'spice_prep_radiometric_calibration.pro' /   Name of procedure, step 1  
+      PRPVER10= '1.6     '           /   Version of procedure, step 10                
+      PRPARA10= 'based on comparison to QS SUMER spectrum' /   Parameters for PRPROC10  
+      PRLIB10A= 'uio-spice-pipeline' /   Software library containing PRPROC10         
                                                                                 
-PRSTEP11= 'PEAK-FINDING'       /  Processing step type, step 11                 
-PRPROC11= 'spice_gt_peaks'     /  Name of procedure performing PRSTEP11         
-PRPVER11=                    1 /  Version of procedure PRPROC11                 
-PRLIB11 = 'solarsoft/so/spice/idl/quicklook' /  Software library containing PRPR  
+      PRSTEP11= 'PEAK-FINDING'       /  Processing step type, step 11                 
+      PRPROC11= 'spice_gt_peaks'     /  Name of procedure performing PRSTEP11         
+      PRPVER11=                    1 /  Version of procedure PRPROC11                 
+      PRLIB11 = 'solarsoft/so/spice/idl/quicklook' /  Software library containing PRPR  
                                                                                 
-PRSTEP12= 'LINE-FITTING'       /  Processing step type, step 12                 
-PRPROC12= 'spice_data::create_l3_file' /  Name of procedure performing PRSTEP12  
-PRPVER12=                    8 /  Version of procedure PRPROC12                 
-PRLIB12 = 'solarsoft/so/spice/idl/quicklook' /  Software library containing PRPR  
-PRPARA12= 'LINE_LIST = 0,                                                     &'  
-CONTINUE  'MASKING   = 1,                                                     &'  
-CONTINUE  'FITTING   = 1,                                                     &'  
-CONTINUE  'POSITION  = 0,                                                     &'  
-CONTINUE  'VELOCITY  = -999,                                                  &'  
-CONTINUE  'POSSIBLE_MANUAL_EDITING = 0' /  Parameters for PRPROC12              
-PRENV2  = 'Kernel: Linux                                                      &'  
-CONTINUE  'Kernel release number: 3.10.0-1160.90.1.el7.x86_64                 &'  
-CONTINUE  'Architecture: x86_64                                               &'  
-CONTINUE  'Host name: astro-sdc-fs.uio.no                                     &'  
-CONTINUE  'OS: Red Hat Enterprise Linux Server release 7.9 (Maipo)            &'  
-CONTINUE  'CPU: Intel(R) Xeon(R) CPU E5-2630L v4 @ 1.80GHz                    &'  
-CONTINUE  'IDL 8.8.2 (Apr 06 2022 (430118)), memory bits: 64, file offset bits&'  
-CONTINUE  ': 64      ' /   Hardware and software                                
-COMMENT FITS (Flexible Image Transport System) format is defined in 'Astronomy   
-COMMENT and Astrophysics', volume 376, page 359; bibcode 2001A&A...376..359H    
-HISTORY process_request.pro                                                     
-HISTORY spice_process_telemetry.pro                                             
-HISTORY spice_l0_to_l1.pro                                                      
-HISTORY spice_prep.pro                                                          
-HISTORY ANA: Created 26-Jan-2024 12:00:18.00                                    
-HISTORY ANA:        (/mn/stornext/u3/mawiesma/spice/solo-spice-ql/objects/spice_  
-END                                                                             
+      PRSTEP12= 'LINE-FITTING'       /  Processing step type, step 12                 
+      PRPROC12= 'spice_data::create_l3_file' /  Name of procedure performing PRSTEP12  
+      PRPVER12=                    8 /  Version of procedure PRPROC12                 
+      PRLIB12 = 'solarsoft/so/spice/idl/quicklook' /  Software library containing PRPR  
+      PRPARA12= 'LINE_LIST = 0,                                                     &'  
+      CONTINUE  'MASKING   = 1,                                                     &'  
+      CONTINUE  'FITTING   = 1,                                                     &'  
+      CONTINUE  'POSITION  = 0,                                                     &'  
+      CONTINUE  'VELOCITY  = -999,                                                  &'  
+      CONTINUE  'POSSIBLE_MANUAL_EDITING = 0' /  Parameters for PRPROC12              
+      PRENV2  = 'Kernel: Linux                                                      &'  
+      CONTINUE  'Kernel release number: 3.10.0-1160.90.1.el7.x86_64                 &'  
+      CONTINUE  'Architecture: x86_64                                               &'  
+      CONTINUE  'Host name: astro-sdc-fs.uio.no                                     &'  
+      CONTINUE  'OS: Red Hat Enterprise Linux Server release 7.9 (Maipo)            &'  
+      CONTINUE  'CPU: Intel(R) Xeon(R) CPU E5-2630L v4 @ 1.80GHz                    &'  
+      CONTINUE  'IDL 8.8.2 (Apr 06 2022 (430118)), memory bits: 64, file offset bits&'  
+      CONTINUE  ': 64      ' /   Hardware and software                                
+      COMMENT FITS (Flexible Image Transport System) format is defined in 'Astronomy   
+      COMMENT and Astrophysics', volume 376, page 359; bibcode 2001A&A...376..359H    
+      HISTORY process_request.pro                                                     
+      HISTORY spice_process_telemetry.pro                                             
+      HISTORY spice_l0_to_l1.pro                                                      
+      HISTORY spice_prep.pro                                                          
+      HISTORY ANA: Created 26-Jan-2024 12:00:18.00                                    
+      HISTORY ANA:        (/mn/stornext/u3/mawiesma/spice/solo-spice-ql/objects/spice_  
+      END                                                                             
