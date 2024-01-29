@@ -31,7 +31,7 @@
       DATE-BEG= '2023-10-06T14:20:08.886' /  Beginning of data acquisition            
       INSTRUME= 'SPICE   '           /  Instrument name                               
       OBSRVTRY= 'Solar Orbiter'      /  Observatory name                              
-      CREATOR =                    9 /  Name of creator                               
+      CREATOR = 'SDP-SPICE'          /  Name of creator                               
                                                                                 
                                                                                 
            -------------------------------------                                
