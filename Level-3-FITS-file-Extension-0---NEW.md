@@ -106,7 +106,7 @@
       CMPINC2 =                    1 /  Indicates whether component is included in fit  
       CMP_NP2 =                    1 /  Number of parameters in fit component 2       
       PNAME2A = 'c0      '           /  Name of parameter a for component 2           
-      PUNIT2A = 'nm      '           /  Phys. unit of parameter a for component 2     
+      PUNIT2A = 'W/m2/sr/nm'         /  Phys. unit of parameter a for component 2     
       PDESC2A = 'This is the coefficient for x^0' /  Description of parameter a for co  
       PINIT2A =           0.00289311 /  Initial value of parameter a for component 2  
       PMAX2A  =              30000.0 /  Maximum value of parameter a for component 2  
@@ -252,6 +252,5 @@
       HISTORY spice_process_telemetry.pro                                             
       HISTORY spice_l0_to_l1.pro                                                      
       HISTORY spice_prep.pro                                                          
-      HISTORY ANA: Created 26-Jan-2024 12:00:18.00                                    
-      HISTORY ANA:        (/mn/stornext/u3/mawiesma/spice/solo-spice-ql/objects/spice_  
+      HISTORY ANA:  > TEST_NEW > SPICE_DATA::CREATE_L3_FILE                                    
       END                                                                             
