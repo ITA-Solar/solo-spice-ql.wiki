@@ -7,6 +7,9 @@
       EXTEND  =                    T / FITS data may contain extensions               
       DATE    = '2024-01-26T12:00:46.000' /  Date and time of FITS file creation      
                                                                                 
+      SOLARNET=                    1 /  Fully/Partially/No SOLARNET compliant (1/0.5/-  
+      OBS_HDU =                    2 /  HDU contains SOLARNET Type P data             
+      
       EXTNAME = 'O II 718 - Peak results' /  Extension name                           
       FILENAME= 'solo_L3_spice-n-ras_20231006T142008_V02_218103906-017.fits' /  Filena  
       PGFILENA= 'solo_L2_spice-n-ras_20231006T142008_V05_218103906-017.fits' /  Progen  
@@ -22,8 +25,6 @@
                                                                                 
       NXDIM   =                    1 /  Number of dimensions absorbed by analysis     
       XDIMTY1 = 'WAVE    '           /  Type of 1st dim absorbed by analysis          
-      SOLARNET=                    1 /  Fully/Partially/No SOLARNET compliant (1/0.5/-  
-      OBS_HDU =                    2 /  HDU contains SOLARNET Type P data             
       NWIN    =                    1 /  Number of windows                             
       WINNO   =                    0 /  Win no (starting at 0) within this study in th  
       LEVEL   = 'L3      '           /  Data processing level                         
