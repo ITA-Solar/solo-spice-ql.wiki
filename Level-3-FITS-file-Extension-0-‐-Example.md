@@ -28,6 +28,10 @@
       WINNO   =                    0 /  Win no (starting at 0) within this study in th  
       LEVEL   = 'L3      '           /  Data processing level                         
       VERSION =                    2 /  File version number                           
+      DATE-BEG= '2023-10-06T14:20:08.886' /  Beginning of data acquisition            
+      INSTRUME= 'SPICE   '           /  Instrument name                               
+      OBSRVTRY= 'Solar Orbiter'      /  Observatory name                              
+      CREATOR =                    9 /  Name of creator                               
                                                                                 
                                                                                 
            -------------------------------------                                
