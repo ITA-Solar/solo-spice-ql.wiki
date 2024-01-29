@@ -35,8 +35,8 @@ Fit parameters include the Chi-squared parameter as the last parameter.
 
 ## Keywords
 
-    SOLARNET = 1                                                           /  HDU contains SOLARNET Type P data (comment? value=0.5 or 1?)
-    OBS_HDU  = 2                                                           /  HDU contains SOLARNET Type P data (comment?)
+    SOLARNET = SOLARNET compliant FITS file
+    OBS_HDU  = contains observational HDU SOLARNET Type P data (comment?)
     EXTNAME  = 'V01_50331981-000 ext01 results'                            /  Extension name              
     FILENAME = 'solo_L3_spice-n-sit_20210425T224556_V01_50331981-000.fits' /  Filename    
     PGEXTNAM = 'FLT02_Two Window_OB_ID_254_'                               /  Extension name in progenitor file      
