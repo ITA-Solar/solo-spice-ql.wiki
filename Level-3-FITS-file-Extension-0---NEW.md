@@ -1,5 +1,5 @@
-SIMPLE  =                    T / Written by IDL:  Fri Jan 26 12:00:46 2024      
-BITPIX  =                  -64 / Number of bits per data pixel                  
+  SIMPLE  =                    T / Written by IDL:  Fri Jan 26 12:00:46 2024      
+    BITPIX  =                  -64 / Number of bits per data pixel                  
 NAXIS   =                    3 / Number of data axes                            
 NAXIS1  =                    5 /                                                
 NAXIS2  =                  128 /                                                
