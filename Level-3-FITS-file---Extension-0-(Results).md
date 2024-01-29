@@ -159,16 +159,12 @@ during the creation of the level 3 file.
     CONTINUE  'POSITION  = 0,                                                     &'  
     CONTINUE  'VELOCITY  = -999,                                                  &'  
     CONTINUE  'POSSIBLE_MANUAL_EDITING = 0' /  Parameters for PRPROC12              
-    PRENV2  = 'Kernel: Linux                                                      &'  
-    CONTINUE  'Kernel release number: 3.10.0-1160.90.1.el7.x86_64                 &'  
-    CONTINUE  'Architecture: x86_64                                               &'  
-    CONTINUE  'Host name: astro-sdc-fs.uio.no                                     &'  
-    CONTINUE  'OS: Red Hat Enterprise Linux Server release 7.9 (Maipo)            &'  
-    CONTINUE  'CPU: Intel(R) Xeon(R) CPU E5-2630L v4 @ 1.80GHz                    &'  
-    CONTINUE  'IDL 8.8.2 (Apr 06 2022 (430118)), memory bits: 64, file offset bits&'  
-    CONTINUE  ': 64      ' /   Hardware and software                                
-    COMMENT FITS (Flexible Image Transport System) format is defined in 'Astronomy   
-    COMMENT and Astrophysics', volume 376, page 359; bibcode 2001A&A...376..359H    
+
+
+## History
+
+The history up to level 2 is included in this header. Additionally, the history of the creation of this level 3 file is added.
+
     HISTORY process_request.pro                                                     
     HISTORY spice_process_telemetry.pro                                             
     HISTORY spice_l0_to_l1.pro                                                      
