@@ -8,7 +8,6 @@
   * [World Coordinate System (WCS) keywords](#world-coordinate-system--wcs--keywords)
   * [Processing steps](#processing-steps)
   * [History](#history)
-  * [To be done](#to-be-done)
 - [[[Extension 1 - Data|level3_fits_file_ext1]]](#--extension-1---data-level3-fits-file-ext1--)
 - [[[Extension 2 - Lambda|level3_fits_file_ext2]]](#--extension-2---lambda-level3-fits-file-ext2--)
 - [[[Extension 3 - Residuals|level3_fits_file_ext3]]](#--extension-3---residuals-level3-fits-file-ext3--)
@@ -169,7 +168,6 @@ This includes a list of functions that were called to create the level 3 file. E
     HISTORY ANA:  > SPICE_CREATE_L3_DRIVER > SPICE_DATA::CREATE_L3_FILE                                    
 
 
-## To be done
 
 
 # [[Extension 1 - Data|level3_fits_file_ext1]]
