@@ -144,21 +144,21 @@ All processing steps up to level 2 are included in this header. Additionally, at
 during the creation of the level 3 file. E.g.:
 
                                                                             
-    PRSTEP11= 'PEAK-FINDING'       /  Processing step type, step 11                 
-    PRPROC11= 'spice_gt_peaks'     /  Name of procedure performing PRSTEP11         
-    PRPVER11=                    1 /  Version of procedure PRPROC11                 
-    PRLIB11 = 'solarsoft/so/spice/idl/quicklook' /  Software library containing PRPR  
+    PRSTEP11 = 'PEAK-FINDING'       /  Processing step type, step 11                 
+    PRPROC11 = 'spice_gt_peaks'     /  Name of procedure performing PRSTEP11         
+    PRPVER11 =                    1 /  Version of procedure PRPROC11                 
+    PRLIB11  = 'solarsoft/so/spice/idl/quicklook' /  Software library containing PRPR  
                                                                             
-    PRSTEP12= 'LINE-FITTING'       /  Processing step type, step 12                 
-    PRPROC12= 'spice_data::create_l3_file' /  Name of procedure performing PRSTEP12  
-    PRPVER12=                    8 /  Version of procedure PRPROC12                 
-    PRLIB12 = 'solarsoft/so/spice/idl/quicklook' /  Software library containing PRPR  
-    PRPARA12= 'LINE_LIST = 0,                                                     &'  
-    CONTINUE  'MASKING   = 1,                                                     &'  
-    CONTINUE  'FITTING   = 1,                                                     &'  
-    CONTINUE  'POSITION  = 0,                                                     &'  
-    CONTINUE  'VELOCITY  = -999,                                                  &'  
-    CONTINUE  'POSSIBLE_MANUAL_EDITING = 0' /  Parameters for PRPROC12              
+    PRSTEP12 = 'LINE-FITTING'       /  Processing step type, step 12                 
+    PRPROC12 = 'spice_data::create_l3_file' /  Name of procedure performing PRSTEP12  
+    PRPVER12 =                    8 /  Version of procedure PRPROC12                 
+    PRLIB12  = 'solarsoft/so/spice/idl/quicklook' /  Software library containing PRPR  
+    PRPARA12 = 'LINE_LIST = 0,                                                     &'  
+    CONTINUE   'MASKING   = 1,                                                     &'  
+    CONTINUE   'FITTING   = 1,                                                     &'  
+    CONTINUE   'POSITION  = 0,                                                     &'  
+    CONTINUE   'VELOCITY  = -999,                                                  &'  
+    CONTINUE   'POSSIBLE_MANUAL_EDITING = 0' /  Parameters for PRPROC12              
 
 
 ## History
