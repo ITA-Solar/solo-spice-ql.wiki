@@ -122,20 +122,20 @@ Fit parameters include the Chi-squared parameter as the last parameter.
     CTYPE3   = Type of 3rd coordinate                        
     CNAME3   = Name of 3rd coordinate  
     CUNIT3   = Units for 3rd coordinate (for CRVAL3, CDELT3)  
-    CRVAL3   =       -64.5173355286 /  [arcsec] 3rd coordinate of reference point    
-    CDELT3   =        1.09800000000 /  [arcsec] Increment of 3rd coord at ref point  
-    CRPIX3   =        512.500000000 /  [pixel] 3rd pixel index of reference point    
-    PC3_2    =     -0.0316947273392 /  Contribution of dim 2 to coord 3 due to roll  
-    PC3_3    =       0.999394268335 /  Non-default value due to CROTA degrees S/C rol  
+    CRVAL3   = [arcsec] 3rd coordinate of reference point    
+    CDELT3   = [arcsec] Increment of 3rd coord at ref point  
+    CRPIX3   = [pixel] 3rd pixel index of reference point    
+    PC3_2    = Contribution of dim 2 to coord 3 due to roll  
+    PC3_3    = Contribution of dim 3 to coord 3  
                                                                                 
-    CTYPE4   = 'UTC     '           / Type of 4th coordinate                         
-    CNAME4   = 'Time    '           / Description of 4th coordinate                  
-    CUNIT4   = 's       '           / Units for 4th coordinate (for CRVAL4, CDELT4)  
-    CRVAL4   =       0.250000000000 / [s] 4th coord of ref point, relative to DATEREF  
-    CDELT4   =        1.00000000000 / [s] Increment of 4th coord at ref point        
-    CRPIX4   =              1.00000 / [pixel] 4th pixel index of reference point     
-    PC4_4    =              1.00000 / Default value, no rotation                     
-    PC4_2    =             10.00000 / Contribution of dim 2 to coord 4 due to roll  ; _optional, only for rasters_  
+    CTYPE4   = Type of 4th coordinate                         
+    CNAME4   = Description of 4th coordinate                  
+    CUNIT4   = Units for 4th coordinate (for CRVAL4, CDELT4)  
+    CRVAL4   = [s] 4th coord of ref point, relative to DATEREF  
+    CDELT4   = [s] Increment of 4th coord at ref point        
+    CRPIX4   = [pixel] 4th pixel index of reference point     
+    PC4_2    = Contribution of dim 2 to coord 4 due to roll  ; _optional, only for rasters_  
+    PC4_4    = Contribution of dim 4 to coord 4                    
 
 
 ## To be done
