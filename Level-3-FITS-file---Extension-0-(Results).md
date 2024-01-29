@@ -96,29 +96,28 @@ Fit parameters include the Chi-squared parameter as the last parameter.
                                                                                 
 ## Keywords valid for this HDU (WINDOW0_77.05)
                                                                                 
-    BTYPE   = ' '                  / Type of data                                   
-    UCD     = ' '                  / Unified Content Descriptors v1.23           
-    BUNIT   = ' '                  / Physical units of calibrated data              
+    BTYPE   = Type of data                                   
+    BUNIT   = Physical units of calibrated data              
 
                                                                  
 ## World Coordinate System (WCS) keywords
 
-    CTYPE1  = 'PARAMETER'      /  Type of 1st coordinate (fit parameter)                        
-    CNAME1  = 'Fit Parameter'          /  Name of 1st coordinate                        
-    CUNIT1  = '        '           /  Units for 1st coordinate (for CRVAL1, CDELT1)  
-    CRVAL1  =              1.00000 /  [] 1st coordinate of reference point          
-    CDELT1  =              1.00000 /  [] Increment of 1st coord at ref point        
-    CRPIX1  =              1.00000 /  [pixel] 1st pixel index of reference point    
-    PC1_1   =              1.00000 /  Default value, no rotation                    
+    CTYPE1  = Type of 1st coordinate (fit parameter)                        
+    CNAME1  = Name of 1st coordinate                        
+    CUNIT1  = Units for 1st coordinate (for CRVAL1, CDELT1)  
+    CRVAL1  = [] 1st coordinate of reference point          
+    CDELT1  = [] Increment of 1st coord at ref point        
+    CRPIX1  = [pixel] 1st pixel index of reference point    
+    PC1_1   = Contribution of dim 1 to coord 1                    
                                                                                 
-    CTYPE2  = 'HPLN-TAN'           /  Type of 2nd coordinate                        
-    CNAME2  = 'Helioprojective longitude (Solar X) (Degenerate Dimension)' /  Name o  
-    CUNIT2  = 'arcsec  '           /  Units for 2nd coordinate (for CRVAL2, CDELT2)  
-    CRVAL2  =       -85.0371216134 /  [arcsec] 2nd coordinate of reference point    
-    CDELT2  =        1.00000000000 /  [arcsec] Increment of 2nd coord at ref point  
-    CRPIX2  =        1.00000000000 /  [pixel] 2nd pixel index of reference point    
-    PC2_2   =       0.999394268335 /  Non-default value due to CROTA degrees S/C rol  
-    PC2_3   =      0.0382112900591 /  Contribution of dim 3 to coord 2 due to roll  
+    CTYPE2  = Type of 2nd coordinate                        
+    CNAME2  = Name of 2nd coordinate  
+    CUNIT2  = Units for 2nd coordinate (for CRVAL2, CDELT2)  
+    CRVAL2  = [arcsec] 2nd coordinate of reference point    
+    CDELT2  = [arcsec] Increment of 2nd coord at ref point  
+    CRPIX2  = [pixel] 2nd pixel index of reference point    
+    PC2_2   = Contribution of dim 2 to coord 2   
+    PC2_3   = Contribution of dim 3 to coord 2  
                                                                                 
     CTYPE3  = 'HPLT-TAN'           /  Type of 3rd coordinate                        
     CNAME3  = 'Helioprojective latitude (Solar Y), increases towards Solar North' /  
