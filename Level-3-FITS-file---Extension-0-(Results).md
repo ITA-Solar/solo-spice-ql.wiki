@@ -141,7 +141,7 @@ Fit parameters include the Chi-squared parameter as the last parameter.
 ## Processing steps                                               
 
 All processing steps up to level 2 are included in this header. Additionally, at least two more processing steps are added
-during the creation of the level 3 file.
+during the creation of the level 3 file. E.g.:
 
                                                                             
     PRSTEP11= 'PEAK-FINDING'       /  Processing step type, step 11                 
@@ -164,13 +164,9 @@ during the creation of the level 3 file.
 ## History
 
 The history up to level 2 is included in this header. Additionally, the history of the creation of this level 3 file is added.
+This includes a list of functions that were called to create the level 3 file. E.g.:
 
-    HISTORY process_request.pro                                                     
-    HISTORY spice_process_telemetry.pro                                             
-    HISTORY spice_l0_to_l1.pro                                                      
-    HISTORY spice_prep.pro                                                          
     HISTORY ANA:  > SPICE_CREATE_L3_DRIVER > SPICE_DATA::CREATE_L3_FILE                                    
-    END                                                                             
 
 
 ## To be done
