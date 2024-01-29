@@ -37,26 +37,35 @@ Fit parameters include the Chi-squared parameter as the last parameter.
 
     SOLARNET = Fully/Partially/No SOLARNET compliant (1/0.5/-1)
     OBS_HDU  = HDU contains (no) observational data or SOLARNET Type P data (0/1/2)
-    EXTNAME  = 'V01_50331981-000 ext01 results'                            /  Extension name              
-    FILENAME = 'solo_L3_spice-n-sit_20210425T224556_V01_50331981-000.fits' /  Filename    
-    PGEXTNAM = 'FLT02_Two Window_OB_ID_254_'                               /  Extension name in progenitor file      
-    PGFILENA = 'solo_L2_spice-n-sit_20210425T224556_V01_50331981-000.fits' /  Progenitor filename    
+
+    EXTNAME  = Extension name              
+    FILENAME = Filename    
+    PGFILENA = Progenitor filename    
+    PARENT   = Parent filename    
+    PGEXTNAM = Extension name in progenitor file      
+
+    RESEXT   = Extension name of results extension
+    DATAEXT  = Extension name of data extension (this is a link to an external extension)
+    XDIMXT1  = Extension name of 1st dimension absorbed by analysis
+    WGTSEXT  = Extension name of weights extension
+    INCLEXT  = Extension name of include extension
+    CONSTEXT = Extension name of constant extension
+
+    NXDIM    = Number of dimensions absorbed by analysis process
+    XDIMTY1  = CTYPE of 1st dimension absorbed by analysis    
+    NWIN     = Number of windows in level 3 file  
+    WINNO    = Window number (starting at 0) within this study in this level 3 file
+    LEVEL    = Data processing level     
+    VERSION  = File version number
+    DATE-BEG = Beginning of data acquisition
+    INSTRUME = Instrument name                                                                       
+    OBSRVTRY = Observatory name
+    CREATOR  = Name of creator
 
 
 ## Keywords describing the whole ANA
 
     ANA_NCMP = Number of fit components, Min=1, Max=99
-
-    RESEXT   = 'V01_50331981-000 ext01 results'                            /  Name of result extension  
-    DATAEXT  = 'V01_50331981-000 ext01 data'                               /  Name of data input extension  
-    RESIDEXT = 'V01_50331981-000 ext01 residuals'                          /  Name of residual extension  
-    WGTSEXT  = 'V01_50331981-000 ext01 weights'                            /  Name of weights extension  
-    INCLEXT  = 'V01_50331981-000 ext01 include'                            /  Name of include extension  
-    CONSTEXT = 'V01_50331981-000 ext01 constants'                          /  Name of const extension  
-
-    NXDIM    = 1                                                           /  No. of dims absorbed by analysis process
-    XDIMTY1  = 'WAVE'                                                      /  CTYPE of 1st dimension absorbed by analysis    
-    XDIMXT1  = 'V02_150995326-000 ext00 lambda'                            /  Extension name of 1st dimension absorbed by analysis
 
                                                             
 ## Keywords describing each component
@@ -84,21 +93,9 @@ Fit parameters include the Chi-squared parameter as the last parameter.
     PCONSnna = Indicates whether parameter a (letter) for component nn is constant  
 
 
-## Study parameters valid for all Obs-HDUs in this file
-
-    NWIN    =                    4 / Number of windows in level 3 file  
-    L2NWIN  =                    4 / Total number of windows (incl. db and int win) in level 2 file  
-                                                                                
-                                                                                
-## Other keywords valid for all Obs-HDUs in this file
-
-    LEVEL   = 'L3      '           / Data processing level     
-                                                                                
                                                                                 
 ## Keywords valid for this HDU (WINDOW0_77.05)
                                                                                 
-    WINNO   = 2                    / Window number (starting at 0) within this study in this level 3 file
-    L2WINNO = 2                    / Window number (starting at 0) within this study in level 2 file
     BTYPE   = ' '                  / Type of data                                   
     UCD     = ' '                  / Unified Content Descriptors v1.23           
     BUNIT   = ' '                  / Physical units of calibrated data              
