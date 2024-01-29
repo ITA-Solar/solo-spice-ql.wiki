@@ -62,37 +62,37 @@
       PDESC1A = 'This parameter describes the amplitude of the Gaussian, in the same&'  
       CONTINUE  ';units as the data being fitted&' / Description of parameter a for   
       CONTINUE  '' / component 1                                                      
-PINIT1A =            0.0269848 /  Initial value of parameter a for component 1  
-PMAX1A  =              26.9848 /  Maximum value of parameter a for component 1  
-PMIN1A  =              0.00000 /  Minimum value of parameter a for component 1  
-PTRA1A  =              1.00000 /  Linear coefficient A in Lambda=PVAL*PTRA+PTRB  
-PTRB1A  =              0.00000 /  Linear coefficient B in Lambda=PVAL*PTRA+PTRB  
-PCONS1A =                    0 /  1 if parameter a for component 1 is constant  
-PNAME1B = 'velocity'           /  Name of parameter b for component 1           
-PUNIT1B = 'km/s    '           /  Phys. unit of parameter b for component 1     
-PDESC1B = 'The line position is described as a velocity shift in km/s ;relativ&'  
-CONTINUE  'e to the "lab wavelength" (~71.742).;NOTE: Having a positive linear&'  
-CONTINUE  ' transformation A coefficient;means that redshifts correspond to a &'  
-CONTINUE  'positive velocity, and;a negative A works the other way around.&' /   
-CONTINUE  '' / Description of parameter b for component 1                       
-PINIT1B =              0.00000 /  Initial value of parameter b for component 1  
-PMAX1B  =              150.010 /  Maximum value of parameter b for component 1  
-PMIN1B  =             -150.010 /  Minimum value of parameter b for component 1  
-PTRA1B  =          0.000239140 /  Linear coefficient A in Lambda=PVAL*PTRA+PTRB  
-PTRB1B  =              71.7420 /  Linear coefficient B in Lambda=PVAL*PTRA+PTRB  
-PCONS1B =                    0 /  1 if parameter b for component 1 is constant  
-PNAME1C = 'width   '           /  Name of parameter c for component 1           
-PUNIT1C = 'km/s    '           /  Phys. unit of parameter c for component 1     
-PDESC1C = 'The width of the Gaussian.;Described as the FWHM, when a = 0.5/sqrt&'  
-CONTINUE  '(2*alog(2)) = 0.4246609,;(default), or simply as the w in exp( - (d&'  
-CONTINUE  'eltax/w)^2 * 0.5 ) ;when a = 1&' / Description of parameter c for    
-CONTINUE  '' / component 1                                                      
-PINIT1C =            0.0195312 /  Initial value of parameter c for component 1  
-PMAX1C  =            0.0595312 /  Maximum value of parameter c for component 1  
-PMIN1C  =            0.0380316 /  Minimum value of parameter c for component 1  
-PTRA1C  =             0.424661 /  Linear coefficient A in Lambda=PVAL*PTRA+PTRB  
-PTRB1C  =              0.00000 /  Linear coefficient B in Lambda=PVAL*PTRA+PTRB  
-PCONS1C =                    0 /  1 if parameter c for component 1 is constant  
+      PINIT1A =            0.0269848 /  Initial value of parameter a for component 1  
+      PMAX1A  =              26.9848 /  Maximum value of parameter a for component 1  
+      PMIN1A  =              0.00000 /  Minimum value of parameter a for component 1  
+      PTRA1A  =              1.00000 /  Linear coefficient A in Lambda=PVAL*PTRA+PTRB  
+      PTRB1A  =              0.00000 /  Linear coefficient B in Lambda=PVAL*PTRA+PTRB  
+      PCONS1A =                    0 /  1 if parameter a for component 1 is constant  
+      PNAME1B = 'velocity'           /  Name of parameter b for component 1           
+      PUNIT1B = 'km/s    '           /  Phys. unit of parameter b for component 1     
+      PDESC1B = 'The line position is described as a velocity shift in km/s ;relativ&'  
+      CONTINUE  'e to the "lab wavelength" (~71.742).;NOTE: Having a positive linear&'  
+      CONTINUE  ' transformation A coefficient;means that redshifts correspond to a &'  
+      CONTINUE  'positive velocity, and;a negative A works the other way around.&' /   
+      CONTINUE  '' / Description of parameter b for component 1                       
+      PINIT1B =              0.00000 /  Initial value of parameter b for component 1  
+      PMAX1B  =              150.010 /  Maximum value of parameter b for component 1  
+      PMIN1B  =             -150.010 /  Minimum value of parameter b for component 1  
+      PTRA1B  =          0.000239140 /  Linear coefficient A in Lambda=PVAL*PTRA+PTRB  
+      PTRB1B  =              71.7420 /  Linear coefficient B in Lambda=PVAL*PTRA+PTRB  
+      PCONS1B =                    0 /  1 if parameter b for component 1 is constant  
+      PNAME1C = 'width   '           /  Name of parameter c for component 1           
+      PUNIT1C = 'km/s    '           /  Phys. unit of parameter c for component 1     
+      PDESC1C = 'The width of the Gaussian.;Described as the FWHM, when a = 0.5/sqrt&'  
+      CONTINUE  '(2*alog(2)) = 0.4246609,;(default), or simply as the w in exp( - (d&'  
+      CONTINUE  'eltax/w)^2 * 0.5 ) ;when a = 1&' / Description of parameter c for    
+      CONTINUE  '' / component 1                                                      
+      PINIT1C =            0.0195312 /  Initial value of parameter c for component 1  
+      PMAX1C  =            0.0595312 /  Maximum value of parameter c for component 1  
+      PMIN1C  =            0.0380316 /  Minimum value of parameter c for component 1  
+      PTRA1C  =             0.424661 /  Linear coefficient A in Lambda=PVAL*PTRA+PTRB  
+      PTRB1C  =              0.00000 /  Linear coefficient B in Lambda=PVAL*PTRA+PTRB  
+      PCONS1C =                    0 /  1 if parameter c for component 1 is constant  
                                                                                 
                                                                                 
            ---------------------------------------                              
