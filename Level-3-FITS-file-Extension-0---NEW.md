@@ -7,61 +7,61 @@
       EXTEND  =                    T / FITS data may contain extensions               
       DATE    = '2024-01-26T12:00:46.000' /  Date and time of FITS file creation      
                                                                                 
-EXTNAME = 'O II 718 - Peak results' /  Extension name                           
-FILENAME= 'solo_L3_spice-n-ras_20231006T142008_V02_218103906-017.fits' /  Filena  
-PGFILENA= 'solo_L2_spice-n-ras_20231006T142008_V05_218103906-017.fits' /  Progen  
-PARENT  = 'solo_L2_spice-n-ras_20231006T142008_V05_218103906-017.fits' /  Parent  
-PGEXTNAM= 'O II 718 - Peak'    /  Extension name in progenitor file             
-RESEXT  = 'O II 718 - Peak results' /  Extension name of results                
-DATAEXT = 'solo_L2_spice-n-ras_20231006T142008_V05_218103906-017.fits;O II 718&'  
-CONTINUE  ' - Peak' / Extension name of data                                    
-XDIMXT1 = '        '           / Extension name of 1st dim absorbed by analysis  
-WGTEXT  = '        '           / Extension name of weights                      
-INCLEXT = '        '           / Extension name of includes                     
-CONSTEXT= '        '           / Extension name of constants                    
+      EXTNAME = 'O II 718 - Peak results' /  Extension name                           
+      FILENAME= 'solo_L3_spice-n-ras_20231006T142008_V02_218103906-017.fits' /  Filena  
+      PGFILENA= 'solo_L2_spice-n-ras_20231006T142008_V05_218103906-017.fits' /  Progen  
+      PARENT  = 'solo_L2_spice-n-ras_20231006T142008_V05_218103906-017.fits' /  Parent  
+      PGEXTNAM= 'O II 718 - Peak'    /  Extension name in progenitor file             
+      RESEXT  = 'O II 718 - Peak results' /  Extension name of results                
+      DATAEXT = 'solo_L2_spice-n-ras_20231006T142008_V05_218103906-017.fits;O II 718&'  
+      CONTINUE  ' - Peak' / Extension name of data                                    
+      XDIMXT1 = '        '           / Extension name of 1st dim absorbed by analysis  
+      WGTEXT  = '        '           / Extension name of weights                      
+      INCLEXT = '        '           / Extension name of includes                     
+      CONSTEXT= '        '           / Extension name of constants                    
                                                                                 
-NXDIM   =                    1 /  Number of dimensions absorbed by analysis     
-XDIMTY1 = 'WAVE    '           /  Type of 1st dim absorbed by analysis          
-SOLARNET=                    1 /  Fully/Partially/No SOLARNET compliant (1/0.5/-  
-OBS_HDU =                    2 /  HDU contains SOLARNET Type P data             
-NWIN    =                    1 /  Number of windows                             
-WINNO   =                    0 /  Win no (starting at 0) within this study in th  
-LEVEL   = 'L3      '           /  Data processing level                         
-VERSION =                    2 /  File version number                           
+      NXDIM   =                    1 /  Number of dimensions absorbed by analysis     
+      XDIMTY1 = 'WAVE    '           /  Type of 1st dim absorbed by analysis          
+      SOLARNET=                    1 /  Fully/Partially/No SOLARNET compliant (1/0.5/-  
+      OBS_HDU =                    2 /  HDU contains SOLARNET Type P data             
+      NWIN    =                    1 /  Number of windows                             
+      WINNO   =                    0 /  Win no (starting at 0) within this study in th  
+      LEVEL   = 'L3      '           /  Data processing level                         
+      VERSION =                    2 /  File version number                           
                                                                                 
                                                                                 
            -------------------------------------                                
            | Keywords describing the whole ANA |                                
            -------------------------------------                                
-ANA_NCMP=                    2 /  Number of fit components                      
+      ANA_NCMP=                    2 /  Number of fit components                      
                                                                                 
                                                                                 
            ---------------------------------------                              
            | Keywords describing fit component 1 |                              
            ---------------------------------------                              
-CMPTYP1 = 'Gaussian'           /  Type of fit component 1                       
-CMPNAM1 = 'AutoGauss 71.74'    /  Name of fit component 1                       
-CMPSTR1 = 'g       '           /  Function string of fit component 1            
-LONGSTRN= 'OGIP 1.0'           / The OGIP long string convention may be used.   
+      CMPTYP1 = 'Gaussian'           /  Type of fit component 1                       
+      CMPNAM1 = 'AutoGauss 71.74'    /  Name of fit component 1                       
+      CMPSTR1 = 'g       '           /  Function string of fit component 1            
+      LONGSTRN= 'OGIP 1.0'           / The OGIP long string convention may be used.   
                                                                                 
-COMMENT This FITS file may contain long string keyword values that are          
-COMMENT continued over multiple keywords.  This convention uses the  '&'        
-COMMENT character at the end of a string which is then continued                
-COMMENT on subsequent keywords whose name = 'CONTINUE'.                         
-CMPDES1 = 'This component is a single Gaussian, with three parameters,;intensi&'  
-CONTINUE  'ty, position, and width.;The line position is described as a veloci&'  
-CONTINUE  'ty shift in km/s ;relative to the "lab wavelength" (~71.742).;NOTE:&'  
-CONTINUE  ' Having a positive linear transformation A coefficient;means that r&'  
-CONTINUE  'edshifts correspond to a positive velocity, and;a negative A works &'  
-CONTINUE  'the other way around.' /  Description of fit component 1             
-CMPMUL1 =                    0 /  Indicates whether component is multiplicative  
-CMPINC1 =                    1 /  Indicates whether component is included in fit  
-CMP_NP1 =                    3 /  Number of parameters in fit component 1       
-PNAME1A = 'intensity'          /  Name of parameter a for component 1           
-PUNIT1A = 'W/m2/sr/nm'         /  Phys. unit of parameter a for component 1     
-PDESC1A = 'This parameter describes the amplitude of the Gaussian, in the same&'  
-CONTINUE  ';units as the data being fitted&' / Description of parameter a for   
-CONTINUE  '' / component 1                                                      
+      COMMENT This FITS file may contain long string keyword values that are          
+      COMMENT continued over multiple keywords.  This convention uses the  '&'        
+      COMMENT character at the end of a string which is then continued                
+      COMMENT on subsequent keywords whose name = 'CONTINUE'.                         
+      CMPDES1 = 'This component is a single Gaussian, with three parameters,;intensi&'  
+      CONTINUE  'ty, position, and width.;The line position is described as a veloci&'  
+      CONTINUE  'ty shift in km/s ;relative to the "lab wavelength" (~71.742).;NOTE:&'  
+      CONTINUE  ' Having a positive linear transformation A coefficient;means that r&'  
+      CONTINUE  'edshifts correspond to a positive velocity, and;a negative A works &'  
+      CONTINUE  'the other way around.' /  Description of fit component 1             
+      CMPMUL1 =                    0 /  Indicates whether component is multiplicative  
+      CMPINC1 =                    1 /  Indicates whether component is included in fit  
+      CMP_NP1 =                    3 /  Number of parameters in fit component 1       
+      PNAME1A = 'intensity'          /  Name of parameter a for component 1           
+      PUNIT1A = 'W/m2/sr/nm'         /  Phys. unit of parameter a for component 1     
+      PDESC1A = 'This parameter describes the amplitude of the Gaussian, in the same&'  
+      CONTINUE  ';units as the data being fitted&' / Description of parameter a for   
+      CONTINUE  '' / component 1                                                      
 PINIT1A =            0.0269848 /  Initial value of parameter a for component 1  
 PMAX1A  =              26.9848 /  Maximum value of parameter a for component 1  
 PMIN1A  =              0.00000 /  Minimum value of parameter a for component 1  
