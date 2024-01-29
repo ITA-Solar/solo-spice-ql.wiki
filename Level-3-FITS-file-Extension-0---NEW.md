@@ -1,11 +1,11 @@
-  SIMPLE  =                    T / Written by IDL:  Fri Jan 26 12:00:46 2024      
-    BITPIX  =                  -64 / Number of bits per data pixel                  
+      SIMPLE  =                    T / Written by IDL:  Fri Jan 26 12:00:46 2024      
+      BITPIX  =                  -64 / Number of bits per data pixel                  
       NAXIS   =                    3 / Number of data axes                            
-        NAXIS1  =                    5 /                                                
-NAXIS2  =                  128 /                                                
-NAXIS3  =                  772 /                                                
-EXTEND  =                    T / FITS data may contain extensions               
-DATE    = '2024-01-26T12:00:46.000' /  Date and time of FITS file creation      
+      NAXIS1  =                    5 /                                                
+      NAXIS2  =                  128 /                                                
+      NAXIS3  =                  772 /                                                
+      EXTEND  =                    T / FITS data may contain extensions               
+      DATE    = '2024-01-26T12:00:46.000' /  Date and time of FITS file creation      
                                                                                 
 EXTNAME = 'O II 718 - Peak results' /  Extension name                           
 FILENAME= 'solo_L3_spice-n-ras_20231006T142008_V02_218103906-017.fits' /  Filena  
