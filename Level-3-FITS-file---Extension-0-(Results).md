@@ -21,6 +21,7 @@
 
 # Extension 0 - Results (Fit components and parameters)
 
+An example of a level 3 FITS file can be found [here]()
 
 ## Data cube
 
