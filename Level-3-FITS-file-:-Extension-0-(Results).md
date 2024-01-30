@@ -19,7 +19,7 @@
 
 # Extension 0 - Results (Fit components and parameters)
 
-An example of a level 3 FITS file can be found [here](Level-3-FITS-file-Extension-0-%E2%80%90-Example)
+An example of a level 3 FITS file can be found [here](Level-3-FITS-file-:-Extension-0-:-Example)
 
 ## Data cube
 
