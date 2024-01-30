@@ -1,6 +1,6 @@
 - [Extension 0 - Results (Fit components and parameters)](#extension-0---results--fit-components-and-parameters-)
   * [Data cube](#data-cube)
-  * [Keywords](#keywords)
+  * [General Keywords](#general-keywords)
   * [Keywords describing the whole ANA](#keywords-describing-the-whole-ana)
   * [Keywords describing each component](#keywords-describing-each-component)
   * [Keywords describing each parameter in a component](#keywords-describing-each-parameter-in-a-component)
