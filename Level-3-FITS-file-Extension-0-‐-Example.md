@@ -133,8 +133,6 @@ Description of the level 3 keyword header can be found [here](Level-3-FITS-file-
       CMPNAM3 = 'Error of fit curve (Chi^2)' /  Name of component 3                   
       CMP_NP3 =                    1 /  Number of parameters in component 3           
       PNAME3A = 'Chi^2   '           /  Name of parameter a for component 3           
-      BTYPE   = '        '           /                                                
-      BUNIT   = '        '           /                                                
                                                                                 
                                                                                 
            ------------------------------------------                           
@@ -180,6 +178,8 @@ Description of the level 3 keyword header can be found [here](Level-3-FITS-file-
       PC4_2   =       -10.2500000000 /  Contribution of dim 2 to coord 4              
       PC4_4   =        1.00000000000 /  Contribution of dim 4 to coord 4              
                                                                                 
+      BTYPE   = 'stat.fit.param'     /  Type of data                                  
+      BUNIT   = '        '           /  Units of the data                             
                                                                                 
                                                                                 
            --------------------                                                 
