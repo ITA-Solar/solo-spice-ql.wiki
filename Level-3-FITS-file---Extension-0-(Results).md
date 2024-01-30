@@ -93,14 +93,13 @@ Fit parameters include the Chi-squared parameter as the last parameter.
 
 
                                                                                 
-## Keywords valid for this HDU
-                                                                                
-    BTYPE    = Type of data                                   
-    BUNIT    = Physical units of calibrated data              
-
-                                                                 
 ## World Coordinate System (WCS) keywords
-
+ 
+    WCSNAME = Name of coordinate system                                            
+    LONPOLE =                                              
+    SPECSYS = Spectral coord. not corrected for S/C velocity                                               
+    VELOSYS = [m/s] Default for SPECSYS='TOPOCENT'                                               
+ 
     CTYPE1   = Type of 1st coordinate (fit parameter)                        
     CNAME1   = Name of 1st coordinate                        
     CUNIT1   = Units for 1st coordinate (for CRVAL1, CDELT1)  
@@ -136,7 +135,10 @@ Fit parameters include the Chi-squared parameter as the last parameter.
     PC4_2    = Contribution of dim 2 to coord 4 due to roll  ; _optional, only for rasters_  
     PC4_4    = Contribution of dim 4 to coord 4                    
 
+    BTYPE    = Type of data                                   
+    BUNIT    = Physical units of calibrated data              
 
+                                                                 
 ## Processing steps                                               
 
 All processing steps up to level 2 are included in this header. Additionally, at least two more processing steps are added
