@@ -138,10 +138,10 @@ Description of the level 3 keyword header can be found [here](Level-3-FITS-file-
            ------------------------------------------                           
            | World Coordinate System (WCS) keywords |                           
            ------------------------------------------                           
-      WCSNAME = 'Helioprojective-cartesian' /                                         
+      WCSNAME = 'Helioprojective-cartesian' / Name of coordinate system                                            
       LONPOLE =        180.000000000 /                                                
-      SPECSYS = 'TOPOCENT'           /                                                
-      VELOSYS =        0.00000000000 /                                                
+      SPECSYS = 'TOPOCENT'           / Spectral coord. not corrected for S/C velocity                                               
+      VELOSYS =        0.00000000000 / [m/s] Default for SPECSYS='TOPOCENT'                                               
                                                                                 
       CTYPE1  = 'FIT PARAMETER'      /  Type of 1st coordinate                        
       CNAME1  = 'Parameter'          /  Name of 1st coordinate                        
