@@ -1,7 +1,7 @@
 Keywords taken from the main header of the file:
 `solo_L3_spice-n-ras_20231006T142008_V13_218103906-017.fits`.
 
-Description of the level 3 keyword header can be found [here](Level-3-FITS-file-:-Extension-0-(Results)).
+Description of the level 3 keyword header can be found [[here|Level-3-FITS-file-:-Extension-0-(Results)]].
 
       SIMPLE  =                    T / Written by IDL:  Fri Jan 26 12:00:46 2024      
       BITPIX  =                  -64 / Number of bits per data pixel                  
