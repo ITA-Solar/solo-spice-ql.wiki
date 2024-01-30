@@ -31,7 +31,7 @@ This extension contains the results of the fit, performed by CFIT_BLOCK. Each pa
 Fit parameters include the Chi-squared parameter as the last parameter.
 
 
-## Keywords
+## General Keywords
 
     SOLARNET = Fully/Partially/No SOLARNET compliant (1/0.5/-1)
     OBS_HDU  = HDU contains (no) observational data or SOLARNET Type P data (0/1/2)
