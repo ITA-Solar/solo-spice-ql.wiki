@@ -19,17 +19,29 @@
 
 ## Data cube
 
-This extension contains the original data from the level 2 file. [[FITS2ANA|FITS2ANA]] will rearrange the data cube, so that
-[[XCFIT_BLOCK|XCFIT_BLOCK]] can use it. The dimensions are as follows:
+This extension contains the original header from the level 2 file. But it does not contain the data cube itself.
+When reading the level 3 file using [[FITS2ANA|FITS2ANA]], the data cube is read from the level 2 file and rearranged so that
+it can be used in [[XCFIT_BLOCK|XCFIT_BLOCK]]. The WAVE dimension must be the first dimension for XCFIT_BLOCK to work.
 
-- X, Y, Lambda, Time
+If the level 2 file cannot be found, then a warning is printed and a dummy data cube is created.
 
 
-### Keywords
+## Keywords
+
+There are some adaptions and additions to the header of the original level 2 file:
+
+     NAXIS    = Number of data axes                            
+This is set to zero, since no data is saved in the extension. The keywords NAXISn are deleted. The original keywords
+are added to the header with the following keywords:
+
+    XDIMNA   = Number of data axes in the original data cube in level 2                            
+    XDIMNA1  = Size of 1st dimension in the original data cube in level 2  
+    XDIMNA2  = Size of 2nd dimension in the original data cube in level 2  
+    XDIMNA3  = Size of 3rd dimension in the original data cube in level 2  
+    XDIMNA4  = Size of 4th dimension in the original data cube in level 2  
 
 XTENSION= 'IMAGE   '           / IMAGE extension                                
 BITPIX  =                  -32 / Number of bits per data pixel                  
-NAXIS   =                    3 / Number of data axes                            
 NAXIS1  =                   50 /                                                
 NAXIS2  =                  160 /                                                
 NAXIS3  =                  830 /                                                
