@@ -135,6 +135,7 @@ Fit parameters include the Chi-squared parameter as the last parameter.
     PC4_4    = Contribution of dim 4 to coord 4                    
 
     BTYPE    = Type of data                                   
+    UCD      = Unified Content Descriptors v1.23           
     BUNIT    = Physical units of calibrated data              
 
                                                                  
