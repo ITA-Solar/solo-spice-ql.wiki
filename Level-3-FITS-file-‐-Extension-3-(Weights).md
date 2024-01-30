@@ -1,5 +1,3 @@
-# Level 3 FITS file - Extension 4 (Weights)
-
 - [Level 3 FITS file - Extension 4 (Weights)](#level-3-fits-file---extension-4--weights-)
   * [[[Extension 0 - Results (Fit components and parameters)|Level-3-FITS-file---Extension-0-(Results)]]](#--extension-0---results--fit-components-and-parameters--level3-fits-file-ext0--)
   * [[[Extension 1 - Data|level3_fits_file_ext1]]](#--extension-1---data-level3-fits-file-ext1--)
