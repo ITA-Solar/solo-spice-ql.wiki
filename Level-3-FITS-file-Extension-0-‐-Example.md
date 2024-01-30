@@ -178,7 +178,8 @@ Description of the level 3 keyword header can be found [here](Level-3-FITS-file-
       PC4_2   =       -10.2500000000 /  Contribution of dim 2 to coord 4              
       PC4_4   =        1.00000000000 /  Contribution of dim 4 to coord 4              
                                                                                 
-      BTYPE   = 'stat.fit.param'     /  Type of data                                  
+      BTYPE   = 'Fit Parameter'      /  Type of data                                  
+      BTYPE   = 'stat.fit.param'     /  Unified Content Descriptors v1.23                                  
       BUNIT   = '        '           /  Units of the data                             
                                                                                 
                                                                                 
