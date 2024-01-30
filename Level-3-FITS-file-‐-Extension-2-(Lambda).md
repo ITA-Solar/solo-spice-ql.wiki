@@ -18,7 +18,7 @@
 # Extension 2 - Lambda
 
 
-This extension is not saved by default, since it can easily be reproduced by using the function [[WCS_GET_COORD|WCS_GET_COORD]]
+This extension IS NOT SAVED by default, since it can easily be reproduced by using the function [[WCS_GET_COORD|WCS_GET_COORD]]
 together with the WCS parameters from the data header. However, the user may decide to save this cube anyway, by setting the 
 keyword SAVE_XDIM1 when calling [[ANA2FITS|ANA2FITS]].
 
