@@ -96,7 +96,7 @@ Fit parameters include the Chi-squared parameter as the last parameter.
 ## World Coordinate System (WCS) keywords
  
     WCSNAME = Name of coordinate system                                            
-    LONPOLE =                                              
+    LONPOLE = Native longitude of the celestial pole                                             
     SPECSYS = Spectral coord. not corrected for S/C velocity                                               
     VELOSYS = [m/s] Default for SPECSYS='TOPOCENT'                                               
  
