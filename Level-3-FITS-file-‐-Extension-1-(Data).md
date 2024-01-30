@@ -13,11 +13,11 @@
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 
-## [[Extension 0 - Results (Fit components and parameters)|Level-3-FITS-file---Extension-0-(Results)]]
-## Extension 1 - Data
+# [[Extension 0 - Results (Fit components and parameters)|Level-3-FITS-file---Extension-0-(Results)]]
+# Extension 1 - Data
 
 
-### Data cube
+## Data cube
 
 This extension contains the original data from the level 2 file. [[FITS2ANA|FITS2ANA]] will rearrange the data cube, so that
 [[XCFIT_BLOCK|XCFIT_BLOCK]] can use it. The dimensions are as follows:
@@ -90,8 +90,8 @@ BUNIT   = 'W/m2/sr/nm'         /   Physical units of calibrated data
 
 
 
-## [[Extension 2 - Lambda|level3_fits_file_ext2]]
-## [[Extension 3 - Residuals|level3_fits_file_ext3]]
-## [[Extension 4 - Weights|level3_fits_file_ext4]]
-## [[Extension 5 - Includes|level3_fits_file_ext5]]
-## [[Extension 6 - Constants|level3_fits_file_ext6]]
+# [[Extension 2 - Lambda|level3_fits_file_ext2]]
+# [[Extension 3 - Residuals|level3_fits_file_ext3]]
+# [[Extension 4 - Weights|level3_fits_file_ext4]]
+# [[Extension 5 - Includes|level3_fits_file_ext5]]
+# [[Extension 6 - Constants|level3_fits_file_ext6]]
