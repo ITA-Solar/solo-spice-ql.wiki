@@ -4,7 +4,6 @@
   * [Keywords describing the whole ANA](#keywords-describing-the-whole-ana)
   * [Keywords describing each component](#keywords-describing-each-component)
   * [Keywords describing each parameter in a component](#keywords-describing-each-parameter-in-a-component)
-  * [Keywords valid for this HDU](#keywords-valid-for-this-hdu)
   * [World Coordinate System (WCS) keywords](#world-coordinate-system--wcs--keywords)
   * [Processing steps](#processing-steps)
   * [History](#history)
