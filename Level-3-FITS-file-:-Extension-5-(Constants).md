@@ -1,14 +1,13 @@
-- [[test](https://github.com/ITA-Solar/solo-spice-ql/wiki/Level-3-FITS-file-%E2%80%90-Extension-0-(Results))](#-test--https---githubcom-ita-solar-solo-spice-ql-wiki-level-3-fits-file--e2-80-90-extension-0--results--)
 - [[[Extension 0 - Results (Fit components and parameters)|Level-3-FITS-file-:-Extension-0-(Results)]]](#--extension-0---results--fit-components-and-parameters--level-3-fits-file---extension-0--results---)
-- [[[Extension 1 - Data|level3_fits_file_ext1]]](#--extension-1---data-level3-fits-file-ext1--)
-- [[[Extension 2 - Lambda|level3_fits_file_ext2]]](#--extension-2---lambda-level3-fits-file-ext2--)
-- [[[Extension 3 - Residuals|level3_fits_file_ext3]]](#--extension-3---residuals-level3-fits-file-ext3--)
-- [[[Extension 4 - Weights|level3_fits_file_ext4]]](#--extension-4---weights-level3-fits-file-ext4--)
-- [[[Extension 5 - Includes|level3_fits_file_ext5]]](#--extension-5---includes-level3-fits-file-ext5--)
+- [[[Extension 1 - Data|Level-3-FITS-file-:-Extension-1-(Data)]]](#--extension-1---data-level-3-fits-file---extension-1--data---)
+- [[[Extension 2 - Lambda|Level-3-FITS-file-:-Extension-2-(Lambda)]]](#--extension-2---lambda-level-3-fits-file---extension-2--lambda---)
+- [[[Extension 3 - Weights|Level-3-FITS-file-:-Extension-3-(Weights)]]](#--extension-3---weights-level-3-fits-file---extension-3--weights---)
+- [[[Extension 5 - Includes|Level-3-FITS-file-:-Extension-4-(Includes)]]](#--extension-5---includes-level-3-fits-file---extension-4--includes---)
 - [Extension 6 - Constants](#extension-6---constants)
   * [Data cube](#data-cube)
   * [General Keywords](#general-keywords)
   * [World Coordinate System (WCS) keywords](#world-coordinate-system--wcs--keywords)
+- [[[Extension X - Residuals|Level-3-FITS-file-:-Extension-X-(Residuals)]]](#--extension-x---residuals-level-3-fits-file---extension-x--residuals---)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
