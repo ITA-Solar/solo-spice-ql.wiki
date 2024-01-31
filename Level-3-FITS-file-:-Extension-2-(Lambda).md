@@ -13,8 +13,8 @@
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 
-# [[Extension 0 - Results (Fit components and parameters)|Level-3-FITS-file---Extension-0-(Results)]]
-# [[Extension 1 - Data|level3_fits_file_ext1]]
+# [[Extension 0 - Results (Fit components and parameters)|Level-3-FITS-file-:-Extension-0-(Results)]]
+# [[Extension 1 - Data|Level-3-FITS-file-:-Extension-1-(Data)]]
 # Extension 2 - Lambda
 
 
@@ -91,7 +91,18 @@ This extension contains the wavelength for each pixel. The dimensions are as fol
 
 
 
-## [[Extension 3 - Residuals|level3_fits_file_ext3]]
-## [[Extension 4 - Weights|level3_fits_file_ext4]]
-## [[Extension 5 - Includes|level3_fits_file_ext5]]
-## [[Extension 6 - Constants|level3_fits_file_ext6]]
+# [[Extension 3 - Weights|Level-3-FITS-file-:-Extension-3-(Weights)]]
+# [[Extension 4 - Includes|Level-3-FITS-file-:-Extension-4-(Includes)]]
+# [[Extension 5 - Constants|Level-3-FITS-file-:-Extension-5-(Constants)]]
+# [[Extension X - Residuals|Level-3-FITS-file-:-Extension-X-(Residuals)]]
+
+
+# Titel
+
+## Untertitel
+ 
+### Unteruntertitel
+
+#### UnterUnterUnterTitel
+
+##### UnterUnterUnterUnterTitel
