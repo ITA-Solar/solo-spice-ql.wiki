@@ -20,12 +20,14 @@
 # Extension 5 - Constants
 
 
-This extension is only saved if there are any non-default values in the cube. I.E. if at least one value is different from 0.
+This extension is only saved if there are any non-default values in the cube, i.e. if at least one value is different from 0.
 
 
 ## Data cube
 
-This extension contains the 'constant' flags of each pixel and fit parameter. The dimensions are as follows:
+This extension contains the 'constant' flags of each pixel and fit parameter. The flange determines whether a specific
+fit parameter is kept constant for a specific pixel. 
+The dimensions are as follows:
 
 - Fit parameters, X, Y, Time
 
