@@ -6,7 +6,7 @@
 - [Extension 6 - Constants](#extension-6---constants)
   * [Data cube](#data-cube)
   * [General Keywords](#general-keywords)
-  * [World Coordinate System (WCS) keywords](#world-coordinate-system--wcs--keywords)
+  * [World Coordinate System (WCS) keywords](#world-coordinate-system-wcs-keywords)
 - [[[Extension X - Residuals|Level-3-FITS-file-:-Extension-X-(Residuals)]]](#--extension-x---residuals-level-3-fits-file---extension-x--residuals---)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
