@@ -19,7 +19,7 @@
 # Extension 4 - Includes
 
 
-This extension is only saved if there are any non-default values in the cube. I.E. if at least one value is different from 1.
+This extension is only saved if there are any non-default values in the cube, i.e. if at least one value is different from 1.
 
 
 ## Data cube
