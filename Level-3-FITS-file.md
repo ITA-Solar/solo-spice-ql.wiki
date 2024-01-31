@@ -66,7 +66,7 @@ to the extension in the level 2 file.
 ### [[Extension 2 - Lambda|Level-3-FITS-file-:-Extension-2-(Lambda)]]
 
 This extension contains a cube with the wavelength of each pixel. This extension IS NOT SAVED, since it can be
-recalculated by using the WCS parameters from the level 2 file.
+recalculated by using the WCS parameters from the level 2 file. It may be saved upon request.
 
 ### [[Extension 3 - Weights|Level-3-FITS-file-:-Extension-3-(Weights)]]
 
@@ -84,6 +84,8 @@ This extension contains the 'constant' flags of each pixel and fit parameter.
 This extension is only saved if there are any non-default values in the cube, i.e. if at least one value is different from 0.
 
 ### [[Extension X - Residuals|Level-3-FITS-file-:-Extension-X-(Residuals)]]
+
+This extension is not saved in the FITS file, since it can be reproduced using the fit parameters and the original data cube from the level 2 file.
 
 
 # Structure of a level 2 SPICE FITS file
