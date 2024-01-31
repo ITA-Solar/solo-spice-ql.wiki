@@ -54,9 +54,25 @@ Alternatively, you can read a file also with the function [[FITS2ANA|FITS2ANA]] 
 The following links describe the level 3 specific keywords.
 
 ### [[Extension 0 - Results (Fit components and parameters)|Level-3-FITS-file-:-Extension-0-(Results)]]
+
+This extension contains the results of the fit performed by CFIT_BLOCK. The fit components are saved as keywords in the header,
+and the calculated parameters for each pixel are stored in the data cube.
+
 ### [[Extension 1 - Data|Level-3-FITS-file-:-Extension-1-(Data)]]
+
+This extension contains the original header from the level 2 file. But it does not contain the data cube itself, but rather a link
+to the extension in the level 2 file.
+
 ### [[Extension 2 - Lambda|Level-3-FITS-file-:-Extension-2-(Lambda)]]
+
+This extension contains a cube with the wavelength of each pixel. This extension IS NOT SAVED, since it can be
+recalculated by using the WCS parameters from the level 2 file.
+
 ### [[Extension 3 - Weights|Level-3-FITS-file-:-Extension-3-(Weights)]]
+
+This extension contains the weights of each pixel.
+It is only saved if there are any non-default values in the cube, i.e. if at least one value is different from 1.0.
+
 ### [[Extension 4 - Includes|Level-3-FITS-file-:-Extension-4-(Includes)]]
 ### [[Extension 5 - Constants|Level-3-FITS-file-:-Extension-5-(Constants)]]
 ### [[Extension X - Residuals|Level-3-FITS-file-:-Extension-X-(Residuals)]]
