@@ -57,8 +57,8 @@ The following links describe the level 3 specific keywords.
 ### [[Extension 1 - Data|Level-3-FITS-file-:-Extension-1-(Data)]]
 ### [[Extension 2 - Lambda|Level-3-FITS-file-:-Extension-2-(Lambda)]]
 ### [[Extension 3 - Weights|Level-3-FITS-file-:-Extension-3-(Weights)]]
-### [[Extension 5 - Includes|Level-3-FITS-file-:-Extension-4-(Includes)]]
-# Extension 5 - Constants
+### [[Extension 4 - Includes|Level-3-FITS-file-:-Extension-4-(Includes)]]
+### [[Extension 5 - Constants|Level-3-FITS-file-:-Extension-5-(Constants))]]
 ### [[Extension X - Residuals|Level-3-FITS-file-:-Extension-X-(Residuals)]]
 
 
