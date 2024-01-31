@@ -66,4 +66,4 @@ The following links describe the level 3 specific keywords.
 
 The following link contains the main header of a level 2 SPICE FITS file.
 
-## [[Level 2 FITS file|level2_fits_file]]
+## [[Level 2 FITS file|Level-2-FITS-file]]
