@@ -79,6 +79,10 @@ This extension contains the 'include' flags of each pixel and fit component.
 This extension is only saved if there are any non-default values in the cube, i.e. if at least one value is different from 1.
 
 ### [[Extension 5 - Constants|Level-3-FITS-file-:-Extension-5-(Constants)]]
+
+This extension contains the 'constant' flags of each pixel and fit parameter.
+This extension is only saved if there are any non-default values in the cube, i.e. if at least one value is different from 0.
+
 ### [[Extension X - Residuals|Level-3-FITS-file-:-Extension-X-(Residuals)]]
 
 
