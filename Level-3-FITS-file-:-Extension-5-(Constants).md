@@ -89,7 +89,7 @@ This extension contains the 'constant' flags of each pixel and fit parameter. Th
     BUNIT    = Physical units of calibrated data              
 
 
-# [[Extension X - Residuals|level3_fits_file_ext3]]
+# [[Extension X - Residuals|Level-3-FITS-file-:-Extension-X-(Residuals)]]
 
 
 
