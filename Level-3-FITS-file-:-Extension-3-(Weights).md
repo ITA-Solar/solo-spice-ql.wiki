@@ -13,16 +13,15 @@
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 
-## [[Extension 0 - Results (Fit components and parameters)|Level-3-FITS-file---Extension-0-(Results)]]
-## [[Extension 1 - Data|level3_fits_file_ext1]]
-## [[Extension 2 - Lambda|level3_fits_file_ext2]]
-## [[Extension 3 - Residuals|level3_fits_file_ext3]]
-## Extension 4 - Weights
+# [[Extension 0 - Results (Fit components and parameters)|Level-3-FITS-file-:-Extension-0-(Results)]]
+# [[Extension 1 - Data|Level-3-FITS-file-:-Extension-1-(Data)]]
+# [[Extension 2 - Lambda|Level-3-FITS-file-:-Extension-2-(Lambda)]]
+# Extension 3 - Weights
 
 This extension is only saved if there are any non-default values in the cube. I.E. if at least one value is different from 1.0.
 
 
-### Data cube
+## Data cube
 
 This extension contains the weights of each pixel. The dimensions are as follows:
 
@@ -88,5 +87,6 @@ This extension contains the weights of each pixel. The dimensions are as follows
 
 
 
-## [[Extension 5 - Includes|level3_fits_file_ext5]]
-## [[Extension 6 - Constants|level3_fits_file_ext6]]
+# [[Extension 4 - Includes|Level-3-FITS-file-:-Extension-4-(Includes)]]
+# [[Extension 5 - Constants|Level-3-FITS-file-:-Extension-5-(Constants)]]
+# [[Extension X - Residuals|Level-3-FITS-file-:-Extension-X-(Residuals)]]
