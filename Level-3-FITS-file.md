@@ -53,7 +53,7 @@ Alternatively, you can read a file also with the function [[FITS2ANA|FITS2ANA]] 
 
 The following links describe the level 3 specific keywords.
 
-### [[Extension 0 - Results (Fit components and parameters)|Level-3-FITS-file---Extension-0-(Results)]]
+### [[Extension 0 - Results (Fit components and parameters)|Level-3-FITS-file-:-Extension-0-(Results)]]
 ### [[Extension 1 - Data|level3_fits_file_ext1]]
 ### [[Extension 2 - Lambda|level3_fits_file_ext2]]
 ### [[Extension 3 - Residuals|level3_fits_file_ext3]]
