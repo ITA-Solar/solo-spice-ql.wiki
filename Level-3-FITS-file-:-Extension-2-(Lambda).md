@@ -95,14 +95,3 @@ This extension contains the wavelength for each pixel. The dimensions are as fol
 # [[Extension 4 - Includes|Level-3-FITS-file-:-Extension-4-(Includes)]]
 # [[Extension 5 - Constants|Level-3-FITS-file-:-Extension-5-(Constants)]]
 # [[Extension X - Residuals|Level-3-FITS-file-:-Extension-X-(Residuals)]]
-
-
-# Titel
-
-## Untertitel
- 
-### Unteruntertitel
-
-#### UnterUnterUnterTitel
-
-##### UnterUnterUnterUnterTitel
