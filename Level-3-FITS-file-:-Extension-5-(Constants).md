@@ -2,8 +2,8 @@
 - [[[Extension 1 - Data|Level-3-FITS-file-:-Extension-1-(Data)]]](#--extension-1---data-level-3-fits-file---extension-1--data---)
 - [[[Extension 2 - Lambda|Level-3-FITS-file-:-Extension-2-(Lambda)]]](#--extension-2---lambda-level-3-fits-file---extension-2--lambda---)
 - [[[Extension 3 - Weights|Level-3-FITS-file-:-Extension-3-(Weights)]]](#--extension-3---weights-level-3-fits-file---extension-3--weights---)
-- [[[Extension 5 - Includes|Level-3-FITS-file-:-Extension-4-(Includes)]]](#--extension-5---includes-level-3-fits-file---extension-4--includes---)
-- [Extension 6 - Constants](#extension-6---constants)
+- [[[Extension 4 - Includes|Level-3-FITS-file-:-Extension-4-(Includes)]]](#--extension-5---includes-level-3-fits-file---extension-4--includes---)
+- [Extension 5 - Constants](#extension-6---constants)
   * [Data cube](#data-cube)
   * [General Keywords](#general-keywords)
   * [World Coordinate System (WCS) keywords](#world-coordinate-system-wcs-keywords)
@@ -16,8 +16,8 @@
 # [[Extension 1 - Data|Level-3-FITS-file-:-Extension-1-(Data)]]
 # [[Extension 2 - Lambda|Level-3-FITS-file-:-Extension-2-(Lambda)]]
 # [[Extension 3 - Weights|Level-3-FITS-file-:-Extension-3-(Weights)]]
-# [[Extension 5 - Includes|Level-3-FITS-file-:-Extension-4-(Includes)]]
-# Extension 6 - Constants
+# [[Extension 4 - Includes|Level-3-FITS-file-:-Extension-4-(Includes)]]
+# Extension 5 - Constants
 
 
 This extension is only saved if there are any non-default values in the cube. I.E. if at least one value is different from 0.
