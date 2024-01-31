@@ -24,7 +24,8 @@ This extension is only saved if there are any non-default values in the cube. I.
 
 ## Data cube
 
-This extension contains the 'include' flags of each pixel and fit component. The dimensions are as follows:
+This extension contains the 'include' flags of each pixel and fit component. The flag determines for each pixel whether
+the respective fit component will be applied to it. The dimensions are as follows:
 
 - Fit components, X, Y, Time
 
