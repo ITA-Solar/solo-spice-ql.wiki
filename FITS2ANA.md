@@ -20,11 +20,13 @@ An ANA structure is used by e.g. XCFIT_BLOCK, it is created by e.g. MK_ANALYSIS.
 # Syntax
 `anas = fits2ana( fitsfile [, windows=windows] [ ,headers_results=headers_results] [, headers_data=headers_data] 
 [, headers_lambda=headers_lambda] [, headers_residuals=headers_residuals] [, headers_weights=headers_weights] 
-[, headers_include=headers_include] [, headers_contants=headers_contants] )`
+[, headers_include=headers_include] [, headers_contants=headers_contants] [, /headers_only] [, /loud] [, /quiet] )`
 
 # Return Value
-Array of ANA structures, number of elements is the same as number of windows in the FITS file. 
-Output is scalar if there is only one window. Output is scalar if there is only one window.
+An array of ANA structures, the number of elements is the same as the number of windows in the FITS file. 
+Output is scalar if there is only one window.
+
+Output is zero if an error occurred, or if keyword 'headers_only' is set.
 
 # Arguments
 ## fitsfile
@@ -33,6 +35,14 @@ Name and path to a FITS file (e.g. SPICE level 3 file)
 # Optional Inputs
 ## windows
 A scalar or array of indices of windows to be returned. If not provided all windows will be returned.
+
+# Keywords
+## headers_only
+If set, then the data is not loaded, only the headers, the function returns a zero.
+## loud
+If set, then the function will output messages about non-existing extensions.
+## quiet
+If set, warnings will be suppressed.
 
 # Optional Output
 ## headers_results
