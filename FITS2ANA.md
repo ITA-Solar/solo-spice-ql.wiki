@@ -1,12 +1,21 @@
-Source code: [fits2ana.pro](https://github.com/ITA-Solar/solo-spice-ql/blob/develop/utils/fits2ana.pro)
+Source code: [fits2ana.pro](https://github.com/ITA-Solar/solo-spice-ql/blob/develop/prits-tools/fits2ana.pro)
 
 # Description
-FITS2ANA reads a FITS file and returns ana structure(s). The input FITS file must contain all the necessary 
-extensions and keywords. [[ANA2FITS|ANA2FITS]] creates the correct FITS files. An ANA structure is used by 
-e.g. XCFIT_BLOCK, it is created by e.g. MK_ANALYSIS.
+FITS2ANA reads a FITS file and returns one or more ANA structure(s). The input FITS file should be
+a product of ANA2FITS. It must contain at least one RESULTS extension per window. 
 
-If the FITS file is a SPICE level 3 file, the data will be rearranged, so that XCFIT_BLOCK can use it. 
-Since the data block is stored as the original data block from level 2.
+The DATA extension may be an external extension, else it should be present in the input file.
+The DATA is automatically transformed, if necessary so that the absorbed dimension is the first dimension.
+
+XDIM1, WEIGHTS, INCLUDE and CONSTANTS extensions are optional.
+
+If not present:
+  - a dummy DATA cube will be created.
+  - XDIM1 will be created using the WCS parameters given in the data header.
+  - WEIGHTS, INCLUDE and CONSTANTS will be created with default values.
+  - RESIDUALS is created using the fits components and the DATA cube.
+
+An ANA structure is used by e.g. XCFIT_BLOCK, it is created by e.g. MK_ANALYSIS.
 
 # Syntax
 `anas = fits2ana( fitsfile [, windows=windows] [ ,headers_results=headers_results] [, headers_data=headers_data] 
