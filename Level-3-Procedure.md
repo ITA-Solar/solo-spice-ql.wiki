@@ -109,22 +109,19 @@ We use the fit components and the transformed data cube to create an ANA(lysis) 
 Steps 1 to 4 are done in the function [[SPICE_DATA::mk_analysis|SPICE_DATA::mk_analysis]].
 
 
-## Step 4: Fitting parameters to data (optional)
+## Step 5: Fitting parameters to data (optional)
 
-This is done using cfit_block in [spice_data::xcfit_block](https://github.com/ITA-Solar/solo-spice-ql/blob/a0ec80d47fe1f1191752a76f0b9fc2a3959bd546/objects/spice_data__define.pro#L195).
-
-```
-  cfit_block, analysis=ana, quiet=quiet, /double, /x_face, smart=1
-```
+The fitting process itself is done in the procedure [[SPICE_CFIT_BLOCK|SPICE_CFIT_BLOCK]]. This can take quite a long time, this
+step can therefore be skipped for debugging purposes.
 
 
-## Step 5: Calling XCFIT_BLOCK (optional)
+## Step 6: Calling XCFIT_BLOCK (optional)
 
-The ANA structure is then used to call xcfit_block, where the user can inspect and edit the results.
+The ANA structure is then used to call [[SPICE_XCFIT_BLOCK|SPICE_XCFIT_BLOCK]], where the user can inspect and edit the fit
+components. This step can be skipped.
 
 
-
-## Step 6: Create FITS headers
+## Step 7: Create FITS headers
 
 The FITS headers are created in [spice_ana2fitshdr](https://github.com/ITA-Solar/solo-spice-ql/blob/develop/utils/spice_ana2fitshdr.pro)
 
