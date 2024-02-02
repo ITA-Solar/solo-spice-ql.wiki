@@ -100,14 +100,13 @@ fit components as well as background component. Each fit component is created by
 and [[MK_COMP_POLY|MK_COMP_POLY]], respectively.
 
 
-## Step 3: Create an ANA structure
+## Step 4: Create an ANA structure
 
-[spice_data::xcfit_block](https://github.com/ITA-Solar/solo-spice-ql/blob/a0ec80d47fe1f1191752a76f0b9fc2a3959bd546/objects/spice_data__define.pro#L188).
+We use the fit components and the transformed data cube to create an ANA(lysis) structure. This is done by the function
+[[MK_ANALYSIS|MK_ANALYSIS]].
 
-```
-  ana = mk_analysis(LAMbda, DAta, WeighTS, adef, MISS, RESULT, RESIDual, INCLUDE, CONST)
-```
 
+Steps 1 to 4 are done in the function [[SPICE_DATA::mk_analysis|SPICE_DATA::mk_analysis]]
 
 
 ## Step 4: Fitting parameters to data (optional)
