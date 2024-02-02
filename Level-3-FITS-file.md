@@ -93,3 +93,31 @@ This extension is not saved in the FITS file, since it can be reproduced using t
 The following link contains the main header of a level 2 SPICE FITS file.
 
 ### [[Level 2 FITS file|Level-2-FITS-file]]
+
+
+
+# Procedure of creating a level 3 file
+
+## Step 1
+
+Rearrange a level 2 data cube, so that the 'WAVE' dimension is the first dimension. And pack this cube into a ANA (analysis) structure.
+
+## Step 2
+
+Find spectral lines of interest in the data by either using a predefined list of lines or by searching peaks. Set some initial values for the fit parameters.
+
+## Step 3
+
+Fit the data to the fit components and thus find fit parameters for each pixel.
+
+## Step 4
+
+Optionally, let the user check and/or edit the resulting fit components.
+
+## Step 5
+
+Transform the ANA structure into a FITS file. Several windows can be saved into one FITS file.
+
+## Step 6
+
+Save FITS file into the $SPICE_DATA/user/level3 folder. Files created by the pipeline will end up in $SPICE_DATA/level3.
