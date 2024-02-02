@@ -51,7 +51,7 @@ Alternatively, you can read a file also with the function [[FITS2ANA|FITS2ANA]] 
 
 # Structure of a level 3 SPICE FITS file
 
-The following links describe the level 3 specific keywords.
+The following links describe the different extensions that may be found in a level 3 file.
 
 ### [[Extension 0 - Results (Fit components and parameters)|Level-3-FITS-file-:-Extension-0-(Results)]]
 
