@@ -64,14 +64,14 @@ spice_object->create_l3_file, window_index, approximated_slit=approximated_slit,
 ```
 
 
-## 1: Preparing data cube
+## Step 1: Preparing data cube
 
 The first thing to do before creating level 3 files, is to prepare the data cube, so that cfit_block can read it. This happens in the method [spice_data::xcfit_block](https://github.com/ITA-Solar/solo-spice-ql/blob/a0ec80d47fe1f1191752a76f0b9fc2a3959bd546/objects/spice_data__define.pro#L142) between **line 142 and 174**.
 
 This involves transposing the data cube so that lambda is in the first dimension.
 
 
-## 2: Generating initial fit parameters (adef)
+## Step 2: Generating initial fit parameters (adef)
 
 First part : [spice_data::xcfit_block](https://github.com/ITA-Solar/solo-spice-ql/blob/a0ec80d47fe1f1191752a76f0b9fc2a3959bd546/objects/spice_data__define.pro#L176) between **line 176 and 182**. 
 
@@ -89,7 +89,7 @@ Second part : [generate_adef](https://github.com/ITA-Solar/solo-spice-ql/blob/de
 - procedure `mk_comp_poly` is used to create parameter components for fit.
 
 
-## 3: Create an ANA structure
+## Step 3: Create an ANA structure
 
 [spice_data::xcfit_block](https://github.com/ITA-Solar/solo-spice-ql/blob/a0ec80d47fe1f1191752a76f0b9fc2a3959bd546/objects/spice_data__define.pro#L188).
 
@@ -99,7 +99,7 @@ Second part : [generate_adef](https://github.com/ITA-Solar/solo-spice-ql/blob/de
 
 
 
-## 4: Fitting parameters to data (optional)
+## Step 4: Fitting parameters to data (optional)
 
 This is done using cfit_block in [spice_data::xcfit_block](https://github.com/ITA-Solar/solo-spice-ql/blob/a0ec80d47fe1f1191752a76f0b9fc2a3959bd546/objects/spice_data__define.pro#L195).
 
@@ -108,13 +108,13 @@ This is done using cfit_block in [spice_data::xcfit_block](https://github.com/IT
 ```
 
 
-## 5: Calling XCFIT_BLOCK (optional)
+## Step 5: Calling XCFIT_BLOCK (optional)
 
 The ANA structure is then used to call xcfit_block, where the user can inspect and edit the results.
 
 
 
-## 6: Create FITS headers
+## Step 6: Create FITS headers
 
 The FITS headers are created in [spice_ana2fitshdr](https://github.com/ITA-Solar/solo-spice-ql/blob/develop/utils/spice_ana2fitshdr.pro)
 
@@ -123,11 +123,11 @@ Most interesting is the first header, where all general information about the AN
 [[Extension 0 - Results (Fit components and parameters)|Level-3-FITS-file---Extension-0-(Results)]]
 
 
-## 7: Write FITS file
+## Step 7: Write FITS file
 
 All 7 data cubes and their headers are then saved into a FITS file. At the end, there will be 7 extensions per window in the FITS file.
 
 
-## 8: Move file to correct place
+## Step 8: Move file to correct place
 
 `Spice_ingest` is called to move the file into the SPICE_DATA/level3 directory.
