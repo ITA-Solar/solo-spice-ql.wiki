@@ -9,12 +9,6 @@
 - [[[Extension 5 - Constants|Level-3-FITS-file-:-Extension-5-(Constants)]]](#--extension-5---constants-level-3-fits-file---extension-5--constants---)
 - [[[Extension X - Residuals|Level-3-FITS-file-:-Extension-X-(Residuals)]]](#--extension-x---residuals-level-3-fits-file---extension-x--residuals---)
 
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
-
-
-# [[Extension 0 - Results (Fit components and parameters)|Level-3-FITS-file-:-Extension-0-(Results)]]
-# [[Extension 1 - Data|Level-3-FITS-file-:-Extension-1-(Data)]]
-# [[Extension 2 - Lambda|Level-3-FITS-file-:-Extension-2-(Lambda)]]
 # Extension 3 - Weights
 
 This extension is only saved if there are any non-default values in the cube. I.E. if at least one value is different from 1.0.
@@ -84,8 +78,3 @@ This extension contains the weights of each pixel. The dimensions are as follows
     UCD      = Unified Content Descriptors v1.23           
     BUNIT    = Physical units of calibrated data              
 
-
-
-# [[Extension 4 - Includes|Level-3-FITS-file-:-Extension-4-(Includes)]]
-# [[Extension 5 - Constants|Level-3-FITS-file-:-Extension-5-(Constants)]]
-# [[Extension X - Residuals|Level-3-FITS-file-:-Extension-X-(Residuals)]]
