@@ -34,34 +34,31 @@ spice_object->create_l3_file, window_index, approximated_slit=approximated_slit,
   for iwindow=0,N_ELEMENTS(window_index)-1 do begin
 
     ana = self->mk_analysis(window_index[iwindow], no_masking=no_masking, approximated_slit=approximated_slit, $
-                            position=position, velocity=velocity, /init_all_cubes, no_line_list=no_line_list, version=version_add, proc_find_line=proc_find_line)
+                            position=position, velocity=velocity, /init_all_cubes, no_line_list=no_line_list, $
+                            version=version_add, proc_find_line=proc_find_line)
 
-    ana = spice_object->xcfit_block(window_index[iwindow], approximated_slit=approximated_slit, no_fitting=no_fitting, $
-      no_widget=no_widget)
-    if size(ana, /type) NE 8 then continue
 
-    if iwindow gt 0 then extension=1 else extension=0
+        if ~keyword_set(no_fitting) then begin
+           spice_cfit_block, analysis=ana, /quiet, /double, x_face=~keyword_set(no_widget), smart=1
+        endif
+        
+        if ~keyword_set(no_widget) && ~keyword_set(no_xcfit_block) then begin
+           SPICE_XCFIT_BLOCK, ana=ana, origin=origin, scale=scale, phys_scale = [0,1,1], group_leader=group_leader
+        endif
 
-    headers = spice_ana2fitshdr(ana, header_l2=spice_object->get_header(window_index[iwindow], /string), $
-      extension=extension, filename_l3=filename_l3, n_windows=N_ELEMENTS(window_index), $
-      HISTORY=HISTORY, LAMBDA=LAMBDA, INPUT_DATA=INPUT_DATA, WEIGHTS=WEIGHTS, $
-      FIT=FIT, RESULT=RESULT, RESIDUAL=RESIDUAL, INCLUDE=INCLUDE, $
-      CONST=CONST, FILENAME_ANA=FILENAME_ANA, DATASOURCE=DATASOURCE, $
-      DEFINITION=DEFINITION, MISSING=MISSING, LABEL=LABEL)
 
-    if iwindow eq 0 then file = filepath(filename_l3, /tmp)
+        ana2fits, ANA, FILEPATH_OUT=file, $
+          N_WINDOWS=N_ELEMENTS(window_index), WINNO=iwindow, $
+          DATA_ID=DATA_ID, TYPE_XDIM1='WAVE', $
+          EXT_DATA_PATH=filename_l2, $
+          IS_EXTENSION=IS_EXTENSION, LEVEL='L3', VERSION=number_version_l3, CREATOR=CREATOR, $
+          PROC_STEPS=PROC_STEPS, PROJ_KEYWORDS=PROJ_KEYWORDS, $
+          PROGENITOR_DATA=original_data, HEADER_INPUT_DATA=self->get_header(window_index[iwindow]), $
+          SAVE_XDIM1=SAVE_XDIM1, NO_SAVE_DATA=NO_SAVE_DATA, PRINT_HEADERS=PRINT_HEADERS, $
+          SAVE_NOT=SAVE_NOT, $
+          headers_results=headers_results, headers_data=headers_data
 
-    writefits, file, RESULT, *headers[0], append=extension
-    writefits, file, INPUT_DATA, *headers[1], /append
-    writefits, file, LAMBDA, *headers[2], /append
-    writefits, file, RESIDUAL, *headers[3], /append
-    writefits, file, WEIGHTS, *headers[4], /append
-    writefits, file, INCLUDE, *headers[5], /append
-    writefits, file, CONST, *headers[6], /append
-
-    d= readfits(file,h)
-
-  endfor ; iwindow=0,N_ELEMENTS(window_index)-1
+  endfor
 
   spice_ingest, file, destination=destination, file_moved=file_moved, files_found=files_found, /force
 ```
