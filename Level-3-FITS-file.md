@@ -1,3 +1,31 @@
+- [Creating level 3 FITS files](#creating-level-3-fits-files)
+  * [Using a GUI](#using-a-gui)
+  * [Programmatically](#programmatically)
+    + [Single file](#single-file)
+    + [Multiple files](#multiple-files)
+  * [Level 3 images](#level-3-images)
+- [Reading a level 3 FITS file](#reading-a-level-3-fits-file)
+- [Structure of a level 3 SPICE FITS file](#structure-of-a-level-3-spice-fits-file)
+    + [[[Extension 0 - Results (Fit components and parameters)|Level-3-FITS-file-:-Extension-0-(Results)]]](#--extension-0---results--fit-components-and-parameters--level-3-fits-file---extension-0--results---)
+    + [[[Extension 1 - Data|Level-3-FITS-file-:-Extension-1-(Data)]]](#--extension-1---data-level-3-fits-file---extension-1--data---)
+    + [[[Extension 2 - Lambda|Level-3-FITS-file-:-Extension-2-(Lambda)]]](#--extension-2---lambda-level-3-fits-file---extension-2--lambda---)
+    + [[[Extension 3 - Weights|Level-3-FITS-file-:-Extension-3-(Weights)]]](#--extension-3---weights-level-3-fits-file---extension-3--weights---)
+    + [[[Extension 4 - Includes|Level-3-FITS-file-:-Extension-4-(Includes)]]](#--extension-4---includes-level-3-fits-file---extension-4--includes---)
+    + [[[Extension 5 - Constants|Level-3-FITS-file-:-Extension-5-(Constants)]]](#--extension-5---constants-level-3-fits-file---extension-5--constants---)
+    + [[[Extension X - Residuals|Level-3-FITS-file-:-Extension-X-(Residuals)]]](#--extension-x---residuals-level-3-fits-file---extension-x--residuals---)
+- [Structure of a level 2 SPICE FITS file](#structure-of-a-level-2-spice-fits-file)
+    + [[[Level 2 FITS file|Level-2-FITS-file]]](#--level-2-fits-file-level-2-fits-file--)
+- [Procedure of creating a level 3 file](#procedure-of-creating-a-level-3-file)
+  * [Step 1](#step-1)
+  * [Step 2](#step-2)
+  * [Step 3](#step-3)
+  * [Step 4](#step-4)
+  * [Step 5](#step-5)
+  * [Step 6](#step-6)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
+
 Level 2 data for SPICE will be fully-calibrated data-sets, with instrumental effects removed. Level 3 data products will be physical quantities derived from integrated emission line intensities. For example, temperature, density and FIP bias maps. The first step in generating such maps will be automatic Gaussian fitting of the observed emission lines. This will be done with the CFIT software in Solarsoft. Level 3 data products will be produced in the standard data pipeline, and the set of products will be determined by the SPICE consortium. It will be possible for users to run the pipeline, starting at level 1, with modified parameters, flatfields, etc. when desired. The output format for Level 3 data will be fits files, with individual data products stored in separate extensions that may be read using standard fits software. Direct products from line fits (intensity/velocity/widths) will be viewable and modifiable using XCFIT. Specialised routines for displaying secondary derived products such as temperature maps, etc., are not planned at this point.
 
 
