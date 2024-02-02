@@ -141,13 +141,9 @@ The following link contains the main header of a level 2 SPICE FITS file.
 
 This is an overview of the procedure that creates a level 3 file. A more detailed description can be found [[here|Level-3-Procedure]].
 
-## Step 1
+- Step 1: Rearrange a level 2 data cube, so that the 'WAVE' dimension is the first dimension. And pack this cube into a ANA (analysis) structure.
 
-Rearrange a level 2 data cube, so that the 'WAVE' dimension is the first dimension. And pack this cube into a ANA (analysis) structure.
-
-## Step 2
-
-Find spectral lines of interest in the data by either using a predefined list of lines or by searching peaks. Set some initial values for the fit parameters.
+- Step 2: Find spectral lines of interest in the data by either using a predefined list of lines or by searching peaks. Set some initial values for the fit parameters.
 
 ## Step 3
 
