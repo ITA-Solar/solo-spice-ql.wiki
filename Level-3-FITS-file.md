@@ -92,4 +92,4 @@ This extension is not saved in the FITS file, since it can be reproduced using t
 
 The following link contains the main header of a level 2 SPICE FITS file.
 
-## [[Level 2 FITS file|Level-2-FITS-file]]
+### [[Level 2 FITS file|Level-2-FITS-file]]
