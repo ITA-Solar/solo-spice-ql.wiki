@@ -16,6 +16,9 @@
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 
+This page gives a more detailed overview on how a SPICE level 3 FITS file is created.
+
+
 ## Public wikipage
 
 I created a few wikipages about level 3 FITS files. They are all linked from this start page:
@@ -29,6 +32,9 @@ I created a few wikipages about level 3 FITS files. They are all linked from thi
 spice_object->create_l3_file, window_index, approximated_slit=approximated_slit, no_fitting=no_fitting, no_widget=no_widget
 
   for iwindow=0,N_ELEMENTS(window_index)-1 do begin
+
+    ana = self->mk_analysis(window_index[iwindow], no_masking=no_masking, approximated_slit=approximated_slit, $
+                            position=position, velocity=velocity, /init_all_cubes, no_line_list=no_line_list, version=version_add, proc_find_line=proc_find_line)
 
     ana = spice_object->xcfit_block(window_index[iwindow], approximated_slit=approximated_slit, no_fitting=no_fitting, $
       no_widget=no_widget)
