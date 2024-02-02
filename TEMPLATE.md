@@ -1,3 +1,6 @@
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
+
 # Description
 Detailed description of what the function/procedure does. May include commonly used and/or important
 keywords and optional in-/output.
