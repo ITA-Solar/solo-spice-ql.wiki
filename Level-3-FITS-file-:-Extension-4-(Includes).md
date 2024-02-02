@@ -9,13 +9,6 @@
 - [[[Extension 5 - Constants|Level-3-FITS-file-:-Extension-5-(Constants)]]](#--extension-5---constants-level-3-fits-file---extension-5--constants---)
 - [[[Extension X - Residuals|Level-3-FITS-file-:-Extension-X-(Residuals)]]](#--extension-x---residuals-level-3-fits-file---extension-x--residuals---)
 
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
-
-
-# [[Extension 0 - Results (Fit components and parameters)|Level-3-FITS-file-:-Extension-0-(Results)]]
-# [[Extension 1 - Data|Level-3-FITS-file-:-Extension-1-(Data)]]
-# [[Extension 2 - Lambda|Level-3-FITS-file-:-Extension-2-(Lambda)]]
-# [[Extension 3 - Weights|Level-3-FITS-file-:-Extension-3-(Weights)]]
 # Extension 4 - Includes
 
 
@@ -88,10 +81,3 @@ the respective fit component will be applied to it. The dimensions are as follow
     UCD      = Unified Content Descriptors v1.23           
     BUNIT    = Physical units of calibrated data              
 
-
-
-
-
-
-# [[Extension 5 - Constants|Level-3-FITS-file-:-Extension-5-(Constants)]]
-# [[Extension X - Residuals|Level-3-FITS-file-:-Extension-X-(Residuals)]]
