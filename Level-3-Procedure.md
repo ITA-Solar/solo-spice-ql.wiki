@@ -106,7 +106,7 @@ We use the fit components and the transformed data cube to create an ANA(lysis) 
 [[MK_ANALYSIS|MK_ANALYSIS]].
 
 
-Steps 1 to 4 are done in the function [[SPICE_DATA::mk_analysis|SPICE_DATA::mk_analysis]]
+Steps 1 to 4 are done in the function [[SPICE_DATA::mk_analysis|SPICE_DATA::mk_analysis]].
 
 
 ## Step 4: Fitting parameters to data (optional)
