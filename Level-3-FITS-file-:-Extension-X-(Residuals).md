@@ -9,12 +9,6 @@
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 
-# [[Extension 0 - Results (Fit components and parameters)|Level-3-FITS-file-:-Extension-0-(Results)]]
-# [[Extension 1 - Data|Level-3-FITS-file-:-Extension-1-(Data)]]
-# [[Extension 2 - Lambda|Level-3-FITS-file-:-Extension-2-(Lambda)]]
-# [[Extension 3 - Weights|Level-3-FITS-file-:-Extension-3-(Weights)]]
-# [[Extension 4 - Includes|Level-3-FITS-file-:-Extension-4-(Includes)]]
-# [[Extension 5 - Constants|Level-3-FITS-file-:-Extension-5-(Constants)]]
 # Extension X - Residuals
 
 
