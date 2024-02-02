@@ -28,6 +28,9 @@ I created a few wikipages about level 3 FITS files. They are all linked from thi
 
 ## Overview of procedure
 
+The whole procedure of creating a level 3 file is in the function [[SPICE_DATA::create_l3_file|SPICE_DATA::create_l3_file]].
+Here is a simplified snippet of the code:
+
 ```
 spice_object->create_l3_file, window_index, approximated_slit=approximated_slit, no_fitting=no_fitting, no_widget=no_widget
 
