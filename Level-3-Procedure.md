@@ -83,22 +83,13 @@ However, this predefined line list is not recommended, and thus not the default 
 The second method, which is the default for now, is estimating peaks in the spectra and use those as lines of interests.
 This estimation is done in the function [[SPICE_GT_PEAKS|SPICE_GT_PEAKS]].
 
-## Step 2: Generating initial fit parameters (adef)
 
-First part : [spice_data::xcfit_block](https://github.com/ITA-Solar/solo-spice-ql/blob/a0ec80d47fe1f1191752a76f0b9fc2a3959bd546/objects/spice_data__define.pro#L176) between **line 176 and 182**. 
+## Step 3: Generating fit components
 
-```
-  detector = self->get_header_info('DETECTOR', window_index)
-  widmin_pixels = (detector EQ 'SW') ? 7.8 : 9.4 ;; Fludra et al., A&A Volume 656, 2021
-  widmin = widmin_pixels * self->get_header_info('CDELT3', window_index)
-```
-
-
-Second part : [generate_adef](https://github.com/ITA-Solar/solo-spice-ql/blob/develop/utils/generate_adef.pro).
-
-- Gauss peaks are estimated with procedure `gt_peaks`.
-- Other parameters are calculated between line 50 and 75.
-- procedure `mk_comp_poly` is used to create parameter components for fit.
+The function [[GENERATE_ADEF|GENERATE_ADEF]] defines a gauss curve for each peak found in the previous step. The initial
+values for the parameters 'intensity' and 'width' are estimated. The function then returns a structure with the 
+fit components as well as background component. Each fit component is created by the function [[SPICE_MK_COMP_POLY|SPICE_MK_COMP_POLY]]
+and [[MK_COMP_POLY|MK_COMP_POLY]], respectively.
 
 
 ## Step 3: Create an ANA structure
