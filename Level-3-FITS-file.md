@@ -1,3 +1,4 @@
+- [Description](#description)
 - [Creating level 3 FITS files](#creating-level-3-fits-files)
   * [Using a GUI](#using-a-gui)
   * [Programmatically](#programmatically)
