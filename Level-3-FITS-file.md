@@ -129,6 +129,16 @@ The following link contains the main header of a level 2 SPICE FITS file.
 
 # Procedure of creating a level 3 file
 
+- Step 1: Preparing data cube
+- Step 2: Generating initial fit parameters (adef)
+- Step 3: Create an ANA structure
+- Step 4: Fitting parameters to data (optional)
+- Step 5: Calling XCFIT_BLOCK (optional)
+- Step 6: Create FITS headers
+- Step 7: Write FITS file
+- Step 8: Move file to correct place
+
+
 This is an overview of the procedure that creates a level 3 file. A more detailed description can be found [[here|Level-3-Procedure]].
 
 ## Step 1
