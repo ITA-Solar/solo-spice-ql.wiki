@@ -74,8 +74,11 @@ The first thing to do before creating level 3 files, is to prepare the data cube
 
 ## Step 2: Find lines of interest
 
-Finding lines of interest in the spectra can be done in two different ways. Either using a predefined line list, which is defined in
-[[SPICE_LINE_LIST|SPICE_LINE_LIST]]. The line list has been taken from
+Finding lines of interest in the spectra can be done in two different ways. Either using a predefined line list or estimating lines 
+by searching for peaks in the spectra.
+
+### Using a line list
+The line list is defined in [[SPICE_LINE_LIST|SPICE_LINE_LIST]]. The line list has been taken from
 
 A. Fludra et al., A&A 656, A38 (2021)  
 https://doi.org/10.1051/0004-6361/202141221  
@@ -83,7 +86,9 @@ Table 1, except where stated differently
 
 However, this predefined line list is not recommended, and thus not the default method. Due to instrument temperature variations, the wavelength scale changes significantly during the Solar Orbiter orbit, and this variation is not accounted for in L2 files. The wavelength shift is so large that using the line list when fitting fails in many cases.
 
-The second method, which is the default for now, is estimating peaks in the spectra and use those as lines of interests.
+### Estimate peaks
+
+The second method, which is the default for now, is estimating peaks in the spectra and use those peaks as lines of interests.
 This estimation is done in the function [[SPICE_GT_PEAKS|SPICE_GT_PEAKS]].
 
 
