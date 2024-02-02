@@ -98,7 +98,7 @@ The following link contains the main header of a level 2 SPICE FITS file.
 
 # Procedure of creating a level 3 file
 
-This is an overview of the procedure that creates a level 3 file. A more detailed description can be found [[here|lakjdsf]].
+This is an overview of the procedure that creates a level 3 file. A more detailed description can be found [[here|Level-3-Procedure]].
 
 ## Step 1
 
