@@ -17,12 +17,6 @@
 - [Structure of a level 2 SPICE FITS file](#structure-of-a-level-2-spice-fits-file)
     + [[[Level 2 FITS file|Level-2-FITS-file]]](#--level-2-fits-file-level-2-fits-file--)
 - [Procedure of creating a level 3 file](#procedure-of-creating-a-level-3-file)
-  * [Step 1](#step-1)
-  * [Step 2](#step-2)
-  * [Step 3](#step-3)
-  * [Step 4](#step-4)
-  * [Step 5](#step-5)
-  * [Step 6](#step-6)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
