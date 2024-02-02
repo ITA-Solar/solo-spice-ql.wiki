@@ -66,9 +66,9 @@ spice_object->create_l3_file, window_index, approximated_slit=approximated_slit,
 
 ## Step 1: Preparing data cube
 
-The first thing to do before creating level 3 files, is to prepare the data cube, so that cfit_block can read it. This happens in the method [[SPICE_DATA::transform_data_for_ana|SPICE_DATA::transform_data_for_ana]].
+The first thing to do before creating level 3 files, is to prepare the data cube, so that cfit_block can read it. This mainly means transposing the data cube so that lambda is in the first dimension. [[SPICE_DATA::transform_data_for_ana|SPICE_DATA::transform_data_for_ana]] does this transformation.
 
-This involves transposing the data cube so that lambda is in the first dimension.
+
 
 
 ## Step 2: Generating initial fit parameters (adef)
