@@ -23,8 +23,11 @@ l3_filename = spice_object->create_l3_file( [window_index] [, /no_masking] [, /a
     [, /no_fitting] [, /no_widget] [, /no_xcfit_block] [, /position] [, velocity=velocity] 
     [, /no_line_list] [, force_version=force_version] 
     [, top_dir=top_dir] [path_index=path_index] [, /save_not] 
-    [, all_ana=all_ana] [, all_result_headers=all_result_headers] 
-    [, progress_widget=progress_widget] [, /quiet] )
+    [, all_ana=all_ana] [, all_result_headers=all_result_headers] [, all_data_headers=all_data_headers]
+    [, all_proc_steps=all_proc_steps]
+    [, SAVE_XDIM1=SAVE_XDIM1] [, NO_SAVE_DATA=NO_SAVE_DATA] [, PRINT_HEADERS=PRINT_HEADERS]
+    [, progress_widget=progress_widget] 
+    [, group_leader=group_leader] [, pipeline_dir=pipeline_dir] [, /quiet] )
 ```
 
 # Return Value
