@@ -25,7 +25,7 @@ l3_filename = spice_object->create_l3_file( [window_index] [, /no_masking] [, /a
     [, top_dir=top_dir] [path_index=path_index] [, /save_not] 
     [, all_ana=all_ana] [, all_result_headers=all_result_headers] [, all_data_headers=all_data_headers]
     [, all_proc_steps=all_proc_steps]
-    [, SAVE_XDIM1=SAVE_XDIM1] [, NO_SAVE_DATA=NO_SAVE_DATA] [, PRINT_HEADERS=PRINT_HEADERS]
+    [, SAVE_XDIM1=SAVE_XDIM1] [, PRINT_HEADERS=PRINT_HEADERS]
     [, progress_widget=progress_widget] 
     [, group_leader=group_leader] [, pipeline_dir=pipeline_dir] [, /quiet] )
 ```
@@ -96,12 +96,6 @@ Due to instrument temperature variations the wavelength scale changes significan
 If set, then the XDIM1 cube will be saved into the FITS file. Default is
 not to save it. This cube can be recalculated using the WCS parameters given either
 in HEADER_INPUT_DATA.
-This keyword can also be an array of zeros and ones,
-setting/unsetting this feature separately for each window.
-## NO_SAVE_DATA
-If set, then the data cube is not saved, only the header.
-It is then assumed, that HEADER_INPUT_DATA contains a link to the data.
-This is the same as not providing INPUT_DATA nor PROGENITOR_DATA.
 This keyword can also be an array of zeros and ones,
 setting/unsetting this feature separately for each window.
 ## PRINT_HEADERS
