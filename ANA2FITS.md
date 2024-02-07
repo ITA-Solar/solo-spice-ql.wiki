@@ -33,8 +33,9 @@ This procedure saves one or more ANA structures as FITS files.
 The name and path of an ANA file or an ANA object. If this is not provided, then all of the optional inputs must be provided. If more than one ANA should be saved into one FITS file, then 'ana' must be provided as an array of either file paths or objects.
 ## filepath_out
 Full path and filename of the resulting FITS file.
-## data_id
-A string vector of same length as 'ana', or if 'ana' is not provided scalar string. These strings are used to identify the data, i.e. they will be used in the extension names of the FITS file. Each dataset will get 7 extensions, which all have the same ID, but the extension name will be 'data_id'+' '+extension_type (='results', 'data', 'lambda', 'residuals', 'weights', 'includes', 'constants'). Default is the dataset numbers.
+## TYPE_XDIM1
+CTYPE of the absorbed dimension (e.g. 'WAVE'). A string array, or a scalar, in which case
+the same value will be used for all windows.
 
 # Keywords
 ## IS_EXTENSION
@@ -63,6 +64,9 @@ If set, then the FITS file will not be saved. The optional outputs are created t
 Total number of windows that will be included in this FITS file. By default, this will be the number of 'ana' structures provided, or 1 in case ana is not provided. But if you call this procedure mutliple times with the same filepath_out and EXTENSION keyword set, the procedure can not know what the final total number of windows will be, and thus the header keyword 'NWIN' in the result extension will have the wrong number. This will cause problems when reading the FITS file with FITS2ANA. It is therefore highly recommended to provide this number, when it is planned to add windows to the FITS file in different sessions.
 ## winno
 Window number (starting at 0) of the first 'ana' provided within this study in this FITS file. Default is zero. If you call this procedure mutliple times with the same filepath_out and EXTENSION keyword set, you can define here what the index of the currently provided first 'ana' should be. This will be set in the header keyword 'WINNO' in the result extension. A wrong number in this keyword won't create any problems when reading the FITS file with FITS2ANA.
+
+## data_id
+A string vector of same length as 'ana', or if 'ana' is not provided scalar string. These strings are used to identify the data, i.e. they will be used in the extension names of the FITS file. Each dataset will get 7 extensions, which all have the same ID, but the extension name will be 'data_id'+' '+extension_type (='results', 'data', 'lambda', 'residuals', 'weights', 'includes', 'constants'). Default is the dataset numbers.
 
 All of the following optional inputs must be provided if 'ana' is not provided. If 'ana' is provided, they will be overwritten and can be used as output.
 ## HISTORY
