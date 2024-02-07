@@ -8,7 +8,22 @@ It is possible to call this procedure multiple times with the same filepath_out,
 The structure and keywords will be the same as a [[SPICE level 3 FITS file|Level-3-FITS-file#structure-of-a-level-3-spice-fits-file]] except that it won't have any of the level 2 keywords.
 
 # Syntax
-`ana2fits, ana, filepath_out= filepath_out [, data_id=data_id] [n_windows=n_windows] [, winno=winno] [, HISTORY=HISTORY] [, LAMBDA=LAMBDA] [, INPUT_DATA=INPUT_DATA] [, WEIGHTS=WEIGHTS] [, FIT=FIT] [, RESULT=RESULT] [, RESIDUAL=RESIDUAL] [, INCLUDE=INCLUDE] [, CONST=CONST] [, FILENAME_ANA=FILENAME_ANA] [, DATASOURCE=DATASOURCE] [, DEFINITION=DEFINITION] [, MISSING=MISSING] [, LABEL=LABEL] [, /EXTENSION] [, /print_headers]`
+```
+ana2fits, ana, filepath_out=filepath_out, TYPE_XDIM1=TYPE_XDIM1 [, data_id=data_id] [n_windows=n_windows] [, winno=winno]
+  [, EXT_DATA_PATH=EXT_DATA_PATH]
+  [, /IS_EXTENSION] [, LEVEL=LEVEL] [, VERSION=VERSION] [, CREATOR=CREATOR]
+  [, PROC_STEPS=PROC_STEPS] [, PROJ_KEYWORDS=PROJ_KEYWORDS]
+  [, XDIM1=XDIM1] [, INPUT_DATA=INPUT_DATA] [, FIT=FIT]
+  [, RESULT=RESULT] [, RESIDUAL=RESIDUAL] [, WEIGHTS=WEIGHTS] [, INCLUDE=INCLUDE]
+  [, CONST=CONST] [, FILENAME_ANA=FILENAME_ANA] [, DATASOURCE=DATASOURCE]
+  [, DEFINITION=DEFINITION] [, MISSING=MISSING] [, LABEL=LABEL] [, HISTORY=HISTORY]
+  [, PROGENITOR_DATA=PROGENITOR_DATA] [, HEADER_INPUT_DATA=HEADER_INPUT_DATA]
+  [, /SAVE_XDIM1] [, /NO_SAVE_DATA] [, /PRINT_HEADERS]
+  [, /SAVE_NOT]
+  [, headers_results=headers_results] [, headers_data=headers_data]
+  [, headers_xdim1=headers_xdim1] [, headers_weights=headers_weights]
+  [, headers_include=headers_include] [, headers_constants=headers_constants]
+```
 
 # OUTPUTS:
 This procedure saves one or more ANA structures as FITS files.
