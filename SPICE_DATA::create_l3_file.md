@@ -92,9 +92,20 @@ If set, then no predefined line list will be used to define gaussian fit compone
 
 Due to instrument temperature variations the wavelength scale changes significantly during the Solar Orbiter orbit, and this variation is not accounted for in L2 files. The wavelength shift is so large that using the line list when fitting fails in many cases.
 
-## official_l3dir
-If set, the file will be moved to the directory $SPICE_DATA/level3, the directory
-for the official level 3 files.
+## SAVE_XDIM1
+If set, then the XDIM1 cube will be saved into the FITS file. Default is
+not to save it. This cube can be recalculated using the WCS parameters given either
+in HEADER_INPUT_DATA.
+This keyword can also be an array of zeros and ones,
+setting/unsetting this feature separately for each window.
+## NO_SAVE_DATA
+If set, then the data cube is not saved, only the header.
+It is then assumed, that HEADER_INPUT_DATA contains a link to the data.
+This is the same as not providing INPUT_DATA nor PROGENITOR_DATA.
+This keyword can also be an array of zeros and ones,
+setting/unsetting this feature separately for each window.
+## PRINT_HEADERS
+If set, then all headers created will be printed to the terminal.
 ## save_not
 If set, then the FITS file will not be saved. The output is the path and name of the level 3 FITS file, if it would have been saved.
 ## quiet
