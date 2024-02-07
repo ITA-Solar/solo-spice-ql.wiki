@@ -37,10 +37,26 @@ Full path and filename of the resulting FITS file.
 A string vector of same length as 'ana', or if 'ana' is not provided scalar string. These strings are used to identify the data, i.e. they will be used in the extension names of the FITS file. Each dataset will get 7 extensions, which all have the same ID, but the extension name will be 'data_id'+' '+extension_type (='results', 'data', 'lambda', 'residuals', 'weights', 'includes', 'constants'). Default is the dataset numbers.
 
 # Keywords
-## EXTENSION
-If set, then the first ANA's result array will be an extension, i.e. this should be set if the FITS file already exists and data should be appended. If not set, the first ANA's result array will be the primary header.
-## print_headers
-If set, then all headers created will be printed out.
+## IS_EXTENSION
+If set, then the first ANA's result array will be an extension,
+i.e. this should be set if the FITS file already exists and data should be appended.
+If not set, the first ANA's result array will be the primary header.
+## SAVE_XDIM1
+If set, then the XDIM1 cube will be saved into the FITS file. Default is
+not to save it. This cube can be recalculated using the WCS parameters given either
+in HEADER_INPUT_DATA.
+This keyword can also be an array of zeros and ones,
+setting/unsetting this feature separately for each window.
+## NO_SAVE_DATA
+If set, then the data cube is not saved, only the header.
+It is then assumed, that HEADER_INPUT_DATA contains a link to the data.
+This is the same as not providing INPUT_DATA nor PROGENITOR_DATA.
+This keyword can also be an array of zeros and ones,
+setting/unsetting this feature separately for each window.
+## PRINT_HEADERS
+If set, then all headers created will be printed to the terminal.
+## SAVE_NOT
+If set, then the FITS file will not be saved. The optional outputs are created though.
 
 # Optional Inputs/Outputs
 ## n_windows
