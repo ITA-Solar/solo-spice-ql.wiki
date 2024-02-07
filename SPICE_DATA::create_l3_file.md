@@ -3,18 +3,23 @@ Source code: [SPICE_DATA::create_l3_file](https://github.com/ITA-Solar/solo-spic
 Class: [[SPICE_DATA| SPICE_DATA]]
 
 # Description
-This routine creates a level 3 FITS file for the chosen window(s). 
-The data is arranged so that cfit_block can read it. The routine estimates 
-the positions of the main peaks and fits those to the data by calling cfit_block. 
-This may take a while. After that, the xcfit_block routine is called with 
-the data and the fit, where one can view the result and make adjustments to the fit. 
-After exiting xcfit_block by using the 'Exit' button, the routine saves the fits 
-into a level 3 FITS file and moves this file into the $SPICE_DATA directory. 
-The data cube will be saved in its original untransformed configuration.
+This routine creates a level 3 FITS file for the chosen window(s). If
+the window is a Dumbbell or an Intensity-window no fits are made.
+The data is arranged so that cfit_block can read it. The routine either estimates
+the positions of the main peaks or uses a line list to define the peaks and fits those 
+to the data by calling cfit_block.
+This may take a while. After that, the xcfit_block routine is called with
+the data and the fit, where one can view the result and make adjustments to the fit.
+After exiting xcfit_block by using the 'Exit' button, the routine saves the fits
+into a level 3 FITS file and moves this file into the $SPICE_DATA/user/ directory.
+The resulting file will by default contain only one extension per window, the RESULTS extension.
+The DATA is linked to the level 2 file as an external extension. RESIDUALS and LAMBDA can be
+reconstructed when reading the file, and WEIGHTS, INCLUDE and CONSTANT are only saved
+if they contain non-default values.
 
 # Syntax
 `l3_filename = spice_object->create_l3_file( [window_index] [, /no_masking] [, /approximated_slit] 
-[, /no_fitting] [, /no_widget] [, /no_xcfit_block] [, /position] [, velocity=velocity] [, /no_line_list] [, /official_l3dir] 
+[, /no_fitting] [, /no_widget] [, /no_xcfit_block] [, /position] [, velocity=velocity] [, /no_line_list] [, force_version=force_version] 
 [, top_dir=top_dir] [path_index=path_index] [, /save_not] [, all_ana=all_ana] [, all_result_headers=all_result_headers] [, progress_widget=progress_widget] [, /quiet] )`
 
 # Return Value
