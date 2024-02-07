@@ -1,6 +1,8 @@
 # SPICE_WGET_FILES
 This routine mirrors SPICE FITS files from Oslo.  Files are written to either a "level1" or "level2" subdirectory of the $SPICE_DATA directory.  Below each directory, the files are organized by date, e.g. "level2/2021/10/20".  Files no longer on the server are removed from the local copy.  The spice_catalog.txt files are also mirrored.
 
+This routine is only for SPICE team members. The environment variable SPICE_PWD must be defined.
+
 ## Syntax
 `spice_wget_files [, subpath] [, level=level]`
 
