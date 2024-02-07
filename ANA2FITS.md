@@ -149,7 +149,8 @@ It must then be of the same size as the RESULT pointer array.
 The following optional inputs will be ignored.
 If 'ANA' is provided, they will be overwritten and can be used as OPTIONAL OUTPUT.
 
-## RESIDUAL: Array to contain the residual. Same size as INPUT_DATA, this will
+## RESIDUAL
+Array to contain the residual. Same size as INPUT_DATA, this will
 be ignored and not saved into the FITS file.
 ## FILENAME_ANA
 The filename of the ANA-file.
