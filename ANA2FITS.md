@@ -104,7 +104,7 @@ This can also be a pointer array, if each window should get their own sets of ke
 It must then be of the same size as the RESULT pointer array or the ANA array.
 
 # OPTIONAL INPUTS/OUTPUTS:
-All of the following optional inputs **MUST** be provided if 'ANA' is not provided.
+All of the following optional inputs **MUST be provided** if 'ANA' is not provided.
 If 'ANA' is provided, they will be overwritten and can be used as OPTIONAL OUTPUT.
 
 ## RESULT
@@ -115,10 +115,9 @@ The component fit structure
 This may also be a pointer array, if more than one window should be saved at a time.
 It must then be of the same size as the RESULT pointer array.
 
-All of the following optional inputs may be provided if 'ANA' is not provided. If not
+All of the following optional inputs **may be provided** if 'ANA' is not provided. If not
 provided, it is assumed they contain only default values.
 If 'ANA' is provided, they will be overwritten and can be used as OPTIONAL OUTPUT.
-
 
 ## HISTORY
 A string array.
@@ -146,7 +145,7 @@ This may also be a pointer array, if more than one window should be saved at a t
 It must then be of the same size as the RESULT pointer array.
 
 
-The following optional inputs will be ignored.
+The following optional inputs **will be ignored**.
 If 'ANA' is provided, they will be overwritten and can be used as OPTIONAL OUTPUT.
 
 ## RESIDUAL
