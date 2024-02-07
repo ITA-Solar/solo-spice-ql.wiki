@@ -59,7 +59,7 @@ If set, then all headers created will be printed to the terminal.
 ## SAVE_NOT
 If set, then the FITS file will not be saved. The optional outputs are created though.
 
-# Optional Inputs/Outputs
+# Optional Inputs
 ## n_windows
 Total number of windows that will be included in this FITS file. By default, this will be the number of 'ana' structures provided, or 1 in case ana is not provided. But if you call this procedure mutliple times with the same filepath_out and EXTENSION keyword set, the procedure can not know what the final total number of windows will be, and thus the header keyword 'NWIN' in the result extension will have the wrong number. This will cause problems when reading the FITS file with FITS2ANA. It is therefore highly recommended to provide this number, when it is planned to add windows to the FITS file in different sessions.
 ## winno
