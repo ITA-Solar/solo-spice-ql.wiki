@@ -163,7 +163,7 @@ This is assumed to be NAN.
 ## LABEL
 A string.
 
-# OPTIONAL OUTPUT:
+# OPTIONAL OUTPUTS:
 ## headers_results
 A pointer array, containing the headers of the results extensions as string arrays. 
 One string array per ANA provided.
