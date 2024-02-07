@@ -64,9 +64,44 @@ If set, then the FITS file will not be saved. The optional outputs are created t
 Total number of windows that will be included in this FITS file. By default, this will be the number of 'ana' structures provided, or 1 in case ana is not provided. But if you call this procedure mutliple times with the same filepath_out and EXTENSION keyword set, the procedure can not know what the final total number of windows will be, and thus the header keyword 'NWIN' in the result extension will have the wrong number. This will cause problems when reading the FITS file with FITS2ANA. It is therefore highly recommended to provide this number, when it is planned to add windows to the FITS file in different sessions.
 ## winno
 Window number (starting at 0) of the first 'ana' provided within this study in this FITS file. Default is zero. If you call this procedure mutliple times with the same filepath_out and EXTENSION keyword set, you can define here what the index of the currently provided first 'ana' should be. This will be set in the header keyword 'WINNO' in the result extension. A wrong number in this keyword won't create any problems when reading the FITS file with FITS2ANA.
+## HEADER_INPUT_DATA
+A pointer array or string array, containing the headers of the data extensions as string arrays.
+One string array per ANA provided. Can be a string array, if only one ANA is provided.
+This is used to describe the data. WCS parameters should correspond with INPUT_DATA, or with PROGENITOR_DATA respectively.
+## PROGENITOR_DATA
+A pointer array of Data Arrays or a data array. Up to 7-dimensional. Absorbed dimensions (e.g. spectra) does not have to be
+along the first dimension. If these data arrays are provided, they will be saved into the XDIM1 extensions instead of INPUT_DATA.
+One data array per ANA provided. Can be a data array, if only one ANA is provided.
 
 ## data_id
 A string vector of same length as 'ana', or if 'ana' is not provided scalar string. These strings are used to identify the data, i.e. they will be used in the extension names of the FITS file. Each dataset will get 7 extensions, which all have the same ID, but the extension name will be 'data_id'+' '+extension_type (='results', 'data', 'lambda', 'residuals', 'weights', 'includes', 'constants'). Default is the dataset numbers.
+
+## EXT_DATA_PATH
+A string array or a string. This contains the relative path to the external extension, which contains
+the data cube. If this is provided the data is not saved in the new FITS file, but the header is.
+The header keyword DATAEXT in the headers will get EXT_DATA_PATH as a prefix to point to the external extension.
+See also Appendix VII aobut External Extensions in https://arxiv.org/abs/2011.12139
+## LEVEL
+Number or string. The data level. If not provided this keyword will not be in the header.
+## VERSION
+Number or string. The version number of this file. If not provided this keyword will not be in the header.
+## CREATOR
+String. The name of the creator of this FITS file. If not provided this keyword will not be in the header.
+## PROJ_KEYWORDS
+A list or array of hashes with entries ('name',xxx1, 'value',xxx2, 'comment',xxx3}
+where, xxx2 can be a string or a number. These are additional project-related
+keywords that should be added to the header.
+This can also be a pointer array, if each window should get their own sets of keywords.
+It must then be of the same size as the RESULT pointer array or the ANA array.
+## PROC_STEPS
+A list, each element stands for one processing step, i.e. gets a new number.
+Each processing step consists of an array of hashes with entries ('name',xxx1, 'value',xxx2, 'comment',xxx3}
+where, xxx2 can be a string or a number.  
+The name can be any of the following:  
+PRSTEP|PRPROC|PRPVER|PRMODE|PRPARA|PRREF|PRLOG|PRENV|PRVER|PRHSH|PRBRA|PRLIB  
+PRSTEP should be included. The name and the comment will get the processing step number added.
+This can also be a pointer array, if each window should get their own sets of keywords.
+It must then be of the same size as the RESULT pointer array or the ANA array.
 
 All of the following optional inputs must be provided if 'ana' is not provided. If 'ana' is provided, they will be overwritten and can be used as output.
 ## HISTORY
