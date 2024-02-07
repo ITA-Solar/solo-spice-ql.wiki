@@ -34,10 +34,12 @@ l3_filename = spice_object->create_l3_file( [window_index] [, /no_masking] [, /a
 The path and name of the Level 3 FITS file. And a level 3 FITS file, 
 saved to directory $SPICE_DATA/level3/ .
 
+# Arguments
+## window_index
+A scalar integer or an array of integers, giving the index/indices of the window(s) 
+to be analysed. Default is all windows if this is input is not provided.
+
 # Optional inputs
-## top_dir
-A path to a directory in which the file should be saved. The necessary subdirectories will
-be created (e.g. level2/2020/03/26).
 ## VELOCITY
 Set this equal to the initial velocity if you want
 the line position represented by the velocity
@@ -52,11 +54,13 @@ A path to a directory in which the file should be saved. The necessary subdirect
 If $SPICE_DATA contains multiple paths, then this keyword allows you to specify to which path you send the file. Default is 0.
 ## progress_widget
 An object of type [[SPICE_CREATE_L3_PROGRESS|SPICE_CREATE_L3_PROGRESS]], to display the progress of the creation.
+## group_leader
+Widget ID of parent widget.
+## force_version
+The version number (integer) the level 3 file must have.
+## pipeline_dir
+The path to the output directory used by the pipeline where L3 file is saved.
 
-# Arguments
-## window_index
-A scalar integer or an array of integers, giving the index/indices of the window(s) 
-to be analysed. Default is all windows.
 
 # Keywords
 ## no_masking
