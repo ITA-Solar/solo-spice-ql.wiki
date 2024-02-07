@@ -163,3 +163,23 @@ The MISSING value, used to flag missing data points, and parameter values at poi
 This is assumed to be NAN.
 ## LABEL
 A string.
+
+# OPTIONAL OUTPUT:
+## headers_results
+A pointer array, containing the headers of the results extensions as string arrays. 
+One string array per ANA provided.
+## headers_data
+A pointer array, containing the headers of the data extensions as string arrays. 
+One string array per ANA provided. May be empty strings if this extension was not saved.
+## headers_xdim1
+A pointer array, containing the headers of the xdim1 extensions as string arrays.
+One string array per ANA provided. May be empty strings if this extension was not saved.
+## headers_weights
+A pointer array, containing the headers of the weights extensions as string arrays.
+One string array per ANA provided. May be empty strings if this extension was not saved.
+## headers_include
+A pointer array, containing the headers of the include extensions as string arrays.
+One string array per ANA provided. May be empty strings if this extension was not saved.
+## headers_constants
+A pointer array, containing the headers of the constants extensions as string arrays.
+One string array per ANA provided. May be empty strings if this extension was not saved.
