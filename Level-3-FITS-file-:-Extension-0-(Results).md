@@ -1,4 +1,4 @@
-- [[Level 3 FITS file|Level-3-FITS-file]]
+- [Level 3 FITS file|Level-3-FITS-file]
 - [Extension 0 - Results (Fit components and parameters)](#extension-0---results--fit-components-and-parameters-)
   * [Data cube](#data-cube)
   * [General Keywords](#general-keywords)
