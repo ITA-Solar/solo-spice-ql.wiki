@@ -103,25 +103,54 @@ PRSTEP should be included. The name and the comment will get the processing step
 This can also be a pointer array, if each window should get their own sets of keywords.
 It must then be of the same size as the RESULT pointer array or the ANA array.
 
-All of the following optional inputs must be provided if 'ana' is not provided. If 'ana' is provided, they will be overwritten and can be used as output.
+# OPTIONAL INPUTS/OUTPUTS:
+All of the following optional inputs **MUST** be provided if 'ANA' is not provided.
+If 'ANA' is provided, they will be overwritten and can be used as OPTIONAL OUTPUT.
+
+## RESULT
+The array to contain the result parameter values (and the Chi^2) values.
+This may also be a pointer array, if more than one window should be saved at a time.
+## FIT
+The component fit structure
+This may also be a pointer array, if more than one window should be saved at a time.
+It must then be of the same size as the RESULT pointer array.
+
+All of the following optional inputs may be provided if 'ANA' is not provided. If not
+provided, it is assumed they contain only default values.
+If 'ANA' is provided, they will be overwritten and can be used as OPTIONAL OUTPUT.
+
+
 ## HISTORY
 A string array.
-## LAMBDA
-An array of wavelength values. Either one value for every point in the data array, or a one-dimensional array to go with all the spectra in the data array.
 ## INPUT_DATA
-Data Array. Up to 7-dimensional data array, with spectra along the first dimension.
+Data Array. Up to 7-dimensional data array, with absorbed dimension (e.g. spectra)
+along the first dimension. This is ignored if PROGENITOR_DATA is provided.
+This may also be a pointer array, if more than one window should be saved at a time.
+It must then be of the same size as the RESULT pointer array.
+## XDIM1
+Array of same size as the input data to xcfit_block. It contains the values of the
+absorbed dimension for each point (e.g wavelength).
+This may also be a pointer array, if more than one window should be saved at a time.
+It must then be of the same size as the RESULT pointer array.in the data array.
 ## WEIGHTS
-Weights to use in the fitting process. No default!
-## FIT
-The component fit structure.
-## RESULT
-The array to contain the result parameter values (and the Chi^2) values. May contain current results.
-## RESIDUAL
-Array to contain the residual. Same size as DATA, may be undefined on input.
+Weights to use in the fitting process.
+This may also be a pointer array, if more than one window should be saved at a time.
+It must then be of the same size as the RESULT pointer array.
 ## INCLUDE
 Array to keep the INCLUDE status of each component at each point.
+This may also be a pointer array, if more than one window should be saved at a time.
+It must then be of the same size as the RESULT pointer array.
 ## CONST
 Array to keep the CONST status of each parameter at each point.
+This may also be a pointer array, if more than one window should be saved at a time.
+It must then be of the same size as the RESULT pointer array.
+
+
+The following optional inputs will be ignored.
+If 'ANA' is provided, they will be overwritten and can be used as OPTIONAL OUTPUT.
+
+## RESIDUAL: Array to contain the residual. Same size as INPUT_DATA, this will
+be ignored and not saved into the FITS file.
 ## FILENAME_ANA
 The filename of the ANA-file.
 ## DATASOURCE
@@ -130,12 +159,6 @@ A string.
 A string.
 ## MISSING
 The MISSING value, used to flag missing data points, and parameter values at points where the fit has been declared as "FAILED".
+This is assumed to be NAN.
 ## LABEL
 A string.
-
-# RESTRICTIONS:
-It is possible to call this procedure multiple times with the same filepath_out, if in these cases the EXTENSION keyword is set, the windows will be appended to the existing FITS file. However, one needs to 
-
-**MAKE SURE THAT THE HEADER KEYWORD "NWIN" IS CORRECTLY SET.**
-
-See description of n_windows for more details.
