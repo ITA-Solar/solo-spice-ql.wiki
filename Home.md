@@ -42,7 +42,8 @@ included in SSW_INSTR.
 
 SPICE FITS files can be downloaded with the tool [[SPICE_WGET_FILES|spice_wget_files]].
 
-Alternatively, files can be downloaded manually using the [Solar Orbiter Archive](https://soar.esac.esa.int/soar/#home).
+Alternatively, files can be downloaded manually from [this website](http://astro-sdc-db.uio.no/vol/spice/fits/) 
+or by using the [Solar Orbiter Archive](https://soar.esac.esa.int/soar/#home).
 
 
 
