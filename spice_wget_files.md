@@ -26,7 +26,7 @@ Subdirectory path to mirror.  If not passed, the entire directory tree is mirror
 
 ## Keywords
 ### level
-Data level, either 1 or 2.  Default=2.
+Data level, either 1, 2 or 3.  Default=2.
 
 ## Environment Variables
 ### SPICE_DATA
