@@ -33,6 +33,10 @@ Update SolarSoft to include the SPICE tools:
 ssw_upgrade, /so, /spice, /iris, /spawn
 ```
 
+Some of the software from the IRIS branch is used in the SPICE software and is therefore required.
+It is not necessary to set it as an instrument, since it will be included implicitly when SPICE is
+included in SSW_INSTR.
+
 
 ## Downloading SPICE FITS files
 
