@@ -9,15 +9,17 @@ If you find any bugs in the quicklook software, please [report the issue](https:
 ## Table of Content
 
 - [Setup](#setup)
+- [Downloading SPICE FITS files](#downloading-spice-fits-files)
 - [Quicklook Software](#quicklook-software)
 - [Data Analysis Software](#data-analysis-software)
 - [SPICE Data Object](#spice-data-object)
 - [Level 3 Data Products](#level-3-data-products)
 - [General Utilities](#general-utilities)
 - [File Management Utilities](#file-management-utilities)
-- [SPICE unspecific tools](#spice-unspecific-tools)
+- [SPICE-unspecific tools](#spice-unspecific-tools)
 - [Currently Planned Software](#currently-planned-software)
 - [For Developers](#for-developers)
+
 
 
 ## Setup
