@@ -32,6 +32,14 @@ ssw_upgrade, /so, /spice, /iris, /spawn
 ```
 
 
+## Downloading SPICE FITS files
+
+SPICE FITS files can be downloaded with the tool [[SPICE_WGET_FILES|spice_wget_files]].
+
+Alternatively, files can be downloaded manually using the [Solar Orbiter Archive](https://soar.esac.esa.int/soar/#home).
+
+
+
 ## Quicklook Software
 
 All quicklook software can be accessed through the GUI [[SPICE_XFILES|spice_xfiles]]. You can call it using this command:
