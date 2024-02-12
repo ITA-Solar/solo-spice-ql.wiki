@@ -16,7 +16,15 @@ Here is a collection of some tools that are unspecific to any project.
     This function finds peaks and widths of lines in a given spectrum. It returns those values in form of fit components, defined in mk_comp_gauss().
 
 * [[GET_LAST_PRSTEP_KEYWORD|GET_LAST_PRSTEP_KEYWORD]]
-   This function searches a FITS keyword header for all processing step keywords defined in the Solarnet_Metadata_Recommendations document.
+    This function searches a FITS keyword header for all processing step keywords defined in the Solarnet_Metadata_Recommendations document.
 
 * [[OSLO_FITS_UTIL|OSLO_FITS_UTIL]]
-   This is an object with methods to manipulate a FITS keyword header.
+    This is an object with methods to manipulate a FITS keyword header.
+
+* [[DEFAULT|DEFAULT]]
+    It supplies default values for variables.
+
+* [[CHECK_EQUALITY|CHECK_EQUALITY]]
+    A tool to compare two values, allows the difference to have som tolerance, or the values to be NAN or INF.
+
+* [[REMOVE_TRENDS|REMOVE_TRENDS]]
