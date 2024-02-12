@@ -28,7 +28,10 @@ Here is a collection of some tools that are unspecific to any project.
     A tool to compare two values, allows the difference to have som tolerance, or the values to be NAN or INF.
 
 * [[SPICE_CENTER_OVERLAY_WINDOW|SPICE_CENTER_OVERLAY_WINDOW]]
-    Centers a top-level base relative to another one
+    Centers a top-level base relative to another one.
+
+* [[SPICE_CENTER_WINDOW|SPICE_CENTER_WINDOW]]
+    Centers a top-level base on the screen.
 
 * [[WIDGET_POSITIONER|WIDGET_POSITIONER]]
     This object can be used to position a new widget relative to another widget, or relative to the screen. This also works with multiple screens.
