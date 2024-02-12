@@ -11,3 +11,5 @@ Here is a collection of some tools that are unspecific to any project.
 * [[FITS2ANA|FITS2ANA]]: This function reads a FITS file that was written by ANA2FITS and returns one or more ANA structures.
 
 * [[GENERATE_ADEF|GENERATE_ADEF]]: This function finds peaks and widths of lines in a given spectrum. It returns those values in form of fit components, defined in mk_comp_gauss().
+
+* [[GET_LAST_PRSTEP_KEYWORD|GET_LAST_PRSTEP_KEYWORD]]: searches a FITS keyword header for all processing step keywords defined in the Solarnet_Metadata_Recommendations document.
