@@ -22,7 +22,7 @@ Integer or string, scalar or vector of valid types:
   - 0 = `undefined`
   - 1 = `byte` ;       2 = `int` ;     3 = `long`
   - 4 = `float` ;      5 = `double` ;  6 = `complex`
-  - 7 = `string` ;     8 = `struct` ;  9 = `complex`
+  - 7 = `string` ;     8 = `struct` ;  9 = `dcomplex`
   - 12 = `uint` ;      13 = `ulong` ;  14 = `long64`
   - 15 = `ulong64`
   - 10 = `pointer`
