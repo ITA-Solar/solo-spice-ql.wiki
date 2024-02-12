@@ -9,3 +9,5 @@ Here is a collection of some tools that are unspecific to any project.
 * [[ANA2FITS|ANA2FITS]]: This procedure saves all information of one or more ANA structures into a FITS file. ANA structures are used in CFIT, CFit_BLOCK, XCFIT, and XCFIT_BLOCK.
 
 * [[FITS2ANA|FITS2ANA]]: This function reads a FITS file that was written by ANA2FITS and returns one or more ANA structures.
+
+* [[GENERATE_ADEF|GENERATE_ADEF]]: This function finds peaks and widths of lines in a given spectrum. It returns those values in form of fit components, defined in mk_comp_gauss().
