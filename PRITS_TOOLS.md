@@ -5,3 +5,7 @@ Here is a collection of some tools that are unspecific to any project.
 
 * [[WRITE_IMAGE_REAL_SIZE|PRITS_TOOLS::WRITE_IMAGE_REAL_SIZE]]
     This routine creates images that have the exact desired size, by default 1 data pixel corresponds exactly to 1 image pixel. Axis ranges and titles can optionally be provided.
+
+* [[ANA2FITS|ANA2FITS]]: This procedure saves all information of one or more ANA structures into a FITS file. ANA structures are used in CFIT, CFit_BLOCK, XCFIT, and XCFIT_BLOCK.
+
+* [[FITS2ANA|FITS2ANA]]: This function reads a FITS file that was written by ANA2FITS and returns one or more ANA structures.
