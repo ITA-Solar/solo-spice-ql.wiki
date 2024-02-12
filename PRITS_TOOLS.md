@@ -39,3 +39,7 @@ Here is a collection of some tools that are unspecific to any project.
     This function computes the convex hull, a polygon, that encloses all input points.
 
 * [[REMOVE_TRENDS|REMOVE_TRENDS]]
+
+* [[PRITS_TOOLS__DATE_ADDONS|PRITS_TOOLS__DATE_ADDONS]]
+
+* [[PRITS_TOOLS__GEN_ADDONS|PRITS_TOOLS__GEN_ADDONS]]
