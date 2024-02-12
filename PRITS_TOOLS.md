@@ -55,3 +55,5 @@ Here is a collection of some tools that are unspecific to any project.
 * [[MAKE_TRUE_COLOR|MAKE_TRUE_COLOR]]
 
 * [[SDC_UTIL|SDC_UTIL]]
+
+* [[SHADOW_CHECK|SHADOW_CHECK]]
