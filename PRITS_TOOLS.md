@@ -50,3 +50,5 @@ Here is a collection of some tools that are unspecific to any project.
 * [[PRITS_TOOLS__VSO_ADDONS|PRITS_TOOLS__VSO_ADDONS]]
 
 * [[MAKE_TRUE_COLOR|MAKE_TRUE_COLOR]]
+
+* [[SDC_UTIL|SDC_UTIL]]
