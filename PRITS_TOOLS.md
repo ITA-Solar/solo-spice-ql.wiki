@@ -33,4 +33,9 @@ Here is a collection of some tools that are unspecific to any project.
 * [[WIDGET_POSITIONER|WIDGET_POSITIONER]]
     This object can be used to position a new widget relative to another widget, or relative to the screen. This also works with multiple screens.
 
+* [[SPICE_MODAL_MESSAGES|SPICE_MODAL_MESSAGES]]
+
+* [[VECTOR2POLYGON|VECTOR2POLYGON]]
+    This function computes the convex hull, a polygon, that encloses all input points.
+
 * [[REMOVE_TRENDS|REMOVE_TRENDS]]
