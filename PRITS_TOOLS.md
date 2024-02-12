@@ -17,3 +17,6 @@ Here is a collection of some tools that are unspecific to any project.
 
 * [[GET_LAST_PRSTEP_KEYWORD|GET_LAST_PRSTEP_KEYWORD]]
    This function searches a FITS keyword header for all processing step keywords defined in the Solarnet_Metadata_Recommendations document.
+
+* [[OSLO_FITS_UTIL|OSLO_FITS_UTIL]]
+   This is an object with methods to manipulate a FITS keyword header.
