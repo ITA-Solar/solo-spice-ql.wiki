@@ -24,6 +24,9 @@ Here is a collection of some tools that are unspecific to any project.
 * [[DEFAULT|DEFAULT]]
     It supplies default values for variables.
 
+* [[SPICE_DEFAULT|SPICE_DEFAULT]]
+    It supplies default values for variables.
+
 * [[CHECK_EQUALITY|CHECK_EQUALITY]]
     A tool to compare two values, allows the difference to have som tolerance, or the values to be NAN or INF.
 
