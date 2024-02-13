@@ -4,7 +4,7 @@ Class: [[PRITS_TOOLS|PRITS_TOOLS]]
 
 # Description
 This function computes the convex hull, a polygon, that encloses all input points.
-The QHULL procedure is used for this purpose (https://www.l3harrisgeospatial.com/docs/qhull.html).
+The QHULL procedure is used for this purpose (https://www.nv5geospatialsoftware.com/docs/qhull.html).
 
 # Syntax
 `polygon = PRITS_TOOLS.VECTOR2POLYGON( x [, y] [, xpolygon=xpolygon] [, ypolygon=ypoligon] )`
