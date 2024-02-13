@@ -1,10 +1,10 @@
 # Description
 This procedure creates images from level 3 data. The filename is constructed with this formula:  
-  `filename = l3_filename + '_' + fns('##',hdr.l2winno) + '_' + fns('##',icomp+1) + '_' + param.name + '_' + image_type(see list below) + file-suffix`
+  `filename = l3_filename(but replace 'spice' with 'spice-ql' and the l3 fileversionnumber with the new fileversionnumber) + '_' + fns('##',hdr.winno) + '_' + fns('##',icomp+1) + '_' + param.name + '_' + image_type(see list below) + file-suffix`
 
 It will create these images per fit parameter of each fit component for each window:
-- 1 JPG image where data area has the original size (i.e. 1 pixel of data is 1 pixel in the image). (`image_type='original'`)
-- 1 PNG image without any axis of height 64 pixels. (`image_type='64'`)
+- 1 JPG image where data area has the original size (i.e. 1 pixel of data is 1 pixel in the image). (`image_type=''`)
+- 1 PNG image without any axis of height 64 pixels. (`image_type='thumb'`)
 
 # Syntax
 `spice_create_l3_images, l3_file, out_dir [,/NO_TREE_STRUCT]`
