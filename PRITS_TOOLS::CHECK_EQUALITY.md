@@ -9,6 +9,7 @@ reference value and still be considered equal.
 YOU MAY BE BETTER SERVED BY USING THE FUNCTIONS:
 WHERE_MISSING, WHERE_NOT_MISSING, IS_MISSING, IS_NOT_MISSING
 because those are already in the 'gen' branch of solarsoft.
+But those are less flexible.
 
 # Syntax
 `equal = PRITS_TOOLS::CHECK_EQUALITY ( VARIABLE, REFERENCE_VALUE [, TOLERANCE=TOLERANCE] [, /NANorINF] [, /SIGN] )`
