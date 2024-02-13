@@ -18,6 +18,21 @@ The full path to the level 3 SPICE FITS file.
 ## out_dir
 The directory in which the images should be saved to.
 
+# OPTIONAL INPUTS:
+## SMOOTH
+An integer. The width of the boxcar used when smoothing the image using the smooth function. If not set no smoothing is performed.
+## VERSION
+A string giving the version number of the file. Default is '01'.
+
 # Keywords
+## INTERPOLATION
+If set, then the image is expanded with bilinear interpolation.
+This keyword should not be set, if SMOOTH input is provided.
+## SHOW_PLOT
+If set, then the image is shown on the screen and not saved into a file.
+## REMOVE_TRENDS
+If set, remove horizontal and vertical trends in the image
+## no_background_images
+If set, then the images for the background component will not be created.
 ## NO_TREE_STRUCT
 If set, then the date tree structure won't be appended to OUT_DIR (e.g. OUT_DIR/ instead of OUT_DIR/2020/06/21/).
