@@ -1,3 +1,7 @@
+Source code: [prits_tools__check_equality.pro](https://github.com/ITA-Solar/solo-spice-ql/blob/develop/prits-tools/prits_tools__check_equality.pro)
+
+Class: [[PRITS_TOOLS|PRITS_TOOLS]]
+
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 
