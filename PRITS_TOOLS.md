@@ -18,6 +18,12 @@ Here is a collection of some tools that are not specific to any project.
 
 * [[MAKE_TRUE_COLOR|PRITS_TOOLS::MAKE_TRUE_COLOR]]
 
+* [[PRITS_TOOLS__DATE_ADDONS|PRITS_TOOLS__DATE_ADDONS]]
+
+* [[PRITS_TOOLS__GEN_ADDONS|PRITS_TOOLS__GEN_ADDONS]]
+
+* [[PRITS_TOOLS__VSO_ADDONS|PRITS_TOOLS__VSO_ADDONS]]
+
 
 
 # Other tools
@@ -51,12 +57,6 @@ Here is a collection of some tools that are not specific to any project.
 
 * [[VECTOR2POLYGON|VECTOR2POLYGON]]
     This function computes the convex hull, a polygon, that encloses all input points.
-
-* [[PRITS_TOOLS__DATE_ADDONS|PRITS_TOOLS__DATE_ADDONS]]
-
-* [[PRITS_TOOLS__GEN_ADDONS|PRITS_TOOLS__GEN_ADDONS]]
-
-* [[PRITS_TOOLS__VSO_ADDONS|PRITS_TOOLS__VSO_ADDONS]]
 
 * [[SDC_UTIL|SDC_UTIL]]
 
