@@ -1,3 +1,7 @@
+Source code: [prits_tools__check_equality.pro](https://github.com/ITA-Solar/solo-spice-ql/blob/develop/prits-tools/prits_tools__check_equality.pro)
+
+Class: [[PRITS_TOOLS|PRITS_TOOLS]]
+
 # Description
 Checks if a variable is equal to another variable. The variable may
 be an array, in that case the output is also an array of same size of type byte.
