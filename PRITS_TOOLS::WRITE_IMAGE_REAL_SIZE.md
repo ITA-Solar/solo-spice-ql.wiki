@@ -6,7 +6,7 @@ Class: [[PRITS_TOOLS|PRITS_TOOLS]]
 This routine creates an image of the data including optional axis titles and ranges. The focus of this procedure is the size of the data image. The size of the image is calculated so that the data image itself has the exact desired size, by default the same size as the input data array, so that each pixel in the data array is represented by one pixel in the output file. The size of the image can be manipulated with the keywords SCALE_FACTOR, HEIGHT and WIDTH. The image can be saved in different file formats.
 
 # Syntax
-`prits_tools.write_image_real_size, IMAGE_DATA [, FILENAME] [, COLORTABLE=COLORTABLE] [, FORMAT=FORMAT] [, XRANGE1=XRANGE1] [, XRANGE2=XRANGE2] [, YRANGE1=YRANGE1] [, YRANGE2=YRANGE2] [, XTITLE1=XTITLE1] [, XTITLE2=XTITLE2] [, YTITLE1=YTITLE1] [, YTITLE2=YTITLE2] [, TITLE=TITLE] [, BACKGROUND_COLOR=BACKGROUND_COLOR] [, TEXT_COLOR=TEXT_COLOR] [, BORDER=BORDER] [, SCALE_FACTOR=SCALE_FACTOR] [, HEIGHT=HEIGHT] [, WIDTH=WIDTH] [, CUTOFF_THRESHOLD=CUTOFF_THRESHOLD] [, COLOR_CENTER_VALUE=COLOR_CENTER_VALUE] [, JPEG_QUALITY=JPEG_QUALITY] [, /SHOW_PLOT] [, /REVERSE_COLORTABLE] [, _EXTRA=_EXTRA]`
+`prits_tools.write_image_real_size, IMAGE_DATA [, FILENAME] [, /REMOVE_TRENDS] [,SMOOTH=SMOOTH] [, COLORTABLE=COLORTABLE] [, FORMAT=FORMAT] [, XRANGE1=XRANGE1] [, XRANGE2=XRANGE2] [, YRANGE1=YRANGE1] [, YRANGE2=YRANGE2] [, XTITLE1=XTITLE1] [, XTITLE2=XTITLE2] [, YTITLE1=YTITLE1] [, YTITLE2=YTITLE2] [, TITLE=TITLE] [, BACKGROUND_COLOR=BACKGROUND_COLOR] [, TEXT_COLOR=TEXT_COLOR] [, BORDER=BORDER] [, SCALE_FACTOR=SCALE_FACTOR] [, HEIGHT=HEIGHT] [, WIDTH=WIDTH] [, /SCALE_TO_RANGE] [, /NO_AXIS] [, CUTOFF_THRESHOLD=CUTOFF_THRESHOLD] [, COLOR_CENTER_VALUE=COLOR_CENTER_VALUE] [, JPEG_QUALITY=JPEG_QUALITY] [, /SHOW_PLOT] [, /REVERSE_COLORTABLE] [, _EXTRA=_EXTRA]`
 
 # Return value
 This routine saves the image into a file.
@@ -18,6 +18,9 @@ A 2-dimensional numeric array. This is the data/image to be plotted.
 A string. The filename (and path) for the output file, in which the image should be saved. Default is 'image.xxx' (where xxx is the chosen file format) in the current directory.
 
 # Optional Input
+## SMOOTH:
+An integer. The width of the boxcar used when smoothing the
+image using the smooth function. If not set no smoothing is performed.
 ## COLORTABLE
 An integer. The number of the color table to be used. See here for a list of color tables: https://www.l3harrisgeospatial.com/docs/loadingdefaultcolortables.html
 ## FORMAT
@@ -62,6 +65,20 @@ This keyword specifies the quality index, in the range of 0 (terrible) to 100 (e
 Extra keywords sent to PIH and through it to PLOT and to WRITE_IMAGE and through it to WRITE_BMP, WRITE_GIF, WRITE_JPEG, WRITE_PNG, WRITE_PPM, WRITE_SRF, WRITE_TIFF and WRITE_JPEG2000.
 
 # Keywords
+## INTERPOLATION
+If set, then the image is expanded with bilinear interpolation.
+This keyword should not be set, if SMOOTH input is provided.
+## REMOVE_TRENDS
+If set, remove horizontal and vertical trends in the image
+## SCALE_TO_RANGE
+If set, then the width/height ratio of the image will be adjusted to the given
+XRANGE1 and YRANGE1. If neither HEIGHT nor WIDTH is provided, then the width of the 
+image will be adjusted. 
+This keyword is ignored if XRANGE1 and YRANGE1 are not provided, or if both HEIGHT and WIDTH
+are provided.
+## NO_AXIS
+If set, then no axis will be plotted, eventhough XRANGEn and/or YRANGEn is provided.
+Useful if you want to provide XRANGE1 and YRANGE1 to be able to set SCALE_TO_RANGE.
 ## SHOW_PLOT
 If set, then the image is shown on the screen and not saved into a file.
 ## REVERSE_COLORTABLE
