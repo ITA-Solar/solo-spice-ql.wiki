@@ -7,7 +7,7 @@ It will create these images per fit parameter of each fit component for each win
 - 1 PNG image without any axis of height 64 pixels. (`image_type='thumb'`)
 
 # Syntax
-`spice_create_l3_images, l3_file, out_dir [,/NO_TREE_STRUCT]`
+`spice_create_l3_images, l3_file, out_dir [, smooth=smooth] [, /interpolation] [, version=version] [, /remove_trends] [, /no_background_images] [, /NO_TREE_STRUCT] [, /show_plot]`
 
 # Return value
 Writes jpeg and png files with images into out_dir.
