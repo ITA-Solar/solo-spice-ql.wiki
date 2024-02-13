@@ -14,6 +14,12 @@ Here is a collection of some tools that are not specific to any project.
 * [[CHECK_EQUALITY|PRITS_TOOLS::CHECK_EQUALITY]]
     A tool to compare two values, allows the difference to have som tolerance, or the values to be NAN or INF.
 
+* [[SPICE_CENTER_WINDOW|PRITS_TOOLS::SPICE_CENTER_WINDOW]]
+    Centers a top-level base on the screen.
+
+* [[SPICE_CENTER_OVERLAY_WINDOW|PRITS_TOOLS::SPICE_CENTER_OVERLAY_WINDOW]]
+    Centers a top-level base relative to another one.
+
 * [[REMOVE_TRENDS|PRITS_TOOLS::REMOVE_TRENDS]]
 
 * [[MAKE_TRUE_COLOR|PRITS_TOOLS::MAKE_TRUE_COLOR]]
@@ -38,20 +44,14 @@ Here is a collection of some tools that are not specific to any project.
 * [[GENERATE_ADEF|GENERATE_ADEF]]
     This function finds peaks and widths of lines in a given spectrum. It returns those values in form of fit components, defined in mk_comp_gauss().
 
-* [[GET_LAST_PRSTEP_KEYWORD|GET_LAST_PRSTEP_KEYWORD]]
-    This function searches a FITS keyword header for all processing step keywords defined in the Solarnet_Metadata_Recommendations document.
+* [[WIDGET_POSITIONER|WIDGET_POSITIONER]]
+    This object can be used to position a new widget relative to another widget, or relative to the screen. This also works with multiple screens.
 
 * [[OSLO_FITS_UTIL|OSLO_FITS_UTIL]]
     This is an object with methods to manipulate a FITS keyword header.
 
-* [[SPICE_CENTER_OVERLAY_WINDOW|SPICE_CENTER_OVERLAY_WINDOW]]
-    Centers a top-level base relative to another one.
-
-* [[SPICE_CENTER_WINDOW|SPICE_CENTER_WINDOW]]
-    Centers a top-level base on the screen.
-
-* [[WIDGET_POSITIONER|WIDGET_POSITIONER]]
-    This object can be used to position a new widget relative to another widget, or relative to the screen. This also works with multiple screens.
+* [[GET_LAST_PRSTEP_KEYWORD|GET_LAST_PRSTEP_KEYWORD]]
+    This function searches a FITS keyword header for all processing step keywords defined in the Solarnet_Metadata_Recommendations document.
 
 * [[VECTOR2POLYGON|VECTOR2POLYGON]]
     This function computes the convex hull, a polygon, that encloses all input points.
