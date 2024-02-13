@@ -1,4 +1,4 @@
-Source code: [prits_tools__check_equality.pro](https://github.com/ITA-Solar/solo-spice-ql/blob/develop/prits-tools/prits_tools__check_equality.pro)
+Source code: [prits_tools__vector2polygon.pro](https://github.com/ITA-Solar/solo-spice-ql/blob/develop/prits-tools/prits_tools__vector2polygon.pro)
 
 Class: [[PRITS_TOOLS|PRITS_TOOLS]]
 
