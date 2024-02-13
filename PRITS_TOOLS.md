@@ -20,6 +20,9 @@ Here is a collection of some tools that are not specific to any project.
 * [[SPICE_CENTER_OVERLAY_WINDOW|PRITS_TOOLS::SPICE_CENTER_OVERLAY_WINDOW]]
     Centers a top-level base relative to another one.
 
+* [[VECTOR2POLYGON|PRITS_TOOLS::VECTOR2POLYGON]]
+    This function computes the convex hull, a polygon, that encloses all input points.
+
 * [[REMOVE_TRENDS|PRITS_TOOLS::REMOVE_TRENDS]]
 
 * [[MAKE_TRUE_COLOR|PRITS_TOOLS::MAKE_TRUE_COLOR]]
@@ -52,9 +55,6 @@ Here is a collection of some tools that are not specific to any project.
 
 * [[GET_LAST_PRSTEP_KEYWORD|GET_LAST_PRSTEP_KEYWORD]]
     This function searches a FITS keyword header for all processing step keywords defined in the Solarnet_Metadata_Recommendations document.
-
-* [[VECTOR2POLYGON|VECTOR2POLYGON]]
-    This function computes the convex hull, a polygon, that encloses all input points.
 
 * [[SPICE_MODAL_MESSAGES|SPICE_MODAL_MESSAGES]]
 
