@@ -22,7 +22,7 @@ if they contain non-default values.
 l3_filename = spice_object->create_l3_file( [window_index] [, /no_masking] [, /approximated_slit]  
     [, /no_fitting] [, /no_widget] [, /no_xcfit_block] [, /position] [, velocity=velocity] 
     [, /no_line_list] [, force_version=force_version] 
-    [, top_dir=top_dir] [path_index=path_index] [, /save_not] 
+    [, top_dir=top_dir] [, path_index=path_index] [, /save_not] 
     [, all_ana=all_ana] [, all_result_headers=all_result_headers] [, all_data_headers=all_data_headers]
     [, all_proc_steps=all_proc_steps]
     [, /SAVE_XDIM1] [, /PRINT_HEADERS]
