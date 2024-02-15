@@ -46,6 +46,18 @@ Adds keyword signal to call to (spice_)xtvscale. Adds 'else' to case in event pr
 * **Used in:**
 spice_xcfit_block.pro
 
+## spice_fitshead2struct.pro
+
+* **Original name:**
+fitshead2struct.pro
+* **Original directory:**
+gen/idl/fits/
+* **Reason for copying it:**
+Add keyword /MULTIVALUE. Ignore empty keywords (unesc_key).
+* **Used in:**
+spice_data__define.pro and ana_wcs_get_transform.pro
+
+
 
 
 # Files with unknown status
@@ -96,7 +108,7 @@ As a backup. In case we update the original file with our changes and something 
 * 
 * spice_cfit_block.pro
 * 
-* spice_fitshead2struct.pro
+* 
 * spice_gt_peaks.pro
 * spice_histo_opt.pro
 * spice_mk_comp_gauss.pro
