@@ -68,6 +68,19 @@ Because this file is in the HINODE branch and we need it in the SPICE branch and
 * **Used in:**
 spice_data__define.pro and generate_adef.pro
 
+## spice_histo_opt.pro
+
+* **Original name:**
+histo_opt.pro
+* **Original directory:**
+iris/idl/uio/utils/
+* **Reason for copying it:**
+The procedure handles now NAN and INF values correctly.
+* **Used in:**
+spice_xcfit_block.pro
+
+
+
 
 
 
@@ -121,7 +134,7 @@ As a backup. In case we update the original file with our changes and something 
 * 
 * 
 * spice_gt_peaks.pro
-* spice_histo_opt.pro
+* 
 * spice_mk_comp_gauss.pro
 * spice_xcfit_block.pro
 * spice_xlineplot.pro
