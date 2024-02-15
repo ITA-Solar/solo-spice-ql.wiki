@@ -42,7 +42,7 @@ cw_cubeview.pro
 * **Original directory:**
 gen/idl/widgets/
 * **Reason for copying it:**
-Whenever variables are checked for 'missing' values, it uses now the procedures WHERE_MISSING, WHERE_NOT_MISSING, IS_MISSING or IS_NOT_MISSING
+Adds keyword signal to call to (spice_)xtvscale. Adds 'else' to case in event procedure. Uses spice_xtvscale.
 * **Used in:**
 spice_xcfit_block.pro
 
