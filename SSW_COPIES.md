@@ -1,7 +1,17 @@
 These files were copied from other branches in the Solarsoft software library to the SPICE branch. This was done to improve the code, and eventually, this code may be used to update the original file in the SSW.
 
+# Files in use
 
-* cdscongrid.pro
+# Files with unknown status
+
+## cdscongrid.pro
+
+* Original name: cdscongrid.pro
+* Original directory: soho/cds/idl/sci/data_handling/soho/cds/
+* Reason for copying it:
+
+
+
 * cfit_block_old_ssw_version.pro
 * obsolete
 * spice_br_panel.pro
