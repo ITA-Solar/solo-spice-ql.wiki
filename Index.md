@@ -40,5 +40,5 @@
 * [[SPICE_XMAP|spice_xmap]]: This tool is used to display 2-D (or higher) data. FITS file must contain more than one exposure.
 * [[SPICE_XRASTER|spice_xraster]]: This tool displays all exposures of the selected windows in a row.
 * [[SPICE_XWHISKER|spice_xwhisker]]: This tool is used to display 2-D spectroscopic data as whisker plots (images), i.e. Intensity[wavelength, y]. FITS file must contain more than one exposure.
-* [[SSW-Copies|SSW_COPIES]] Files that were copied into SPICE branch of SSW from another branch in order to improve them.
+* [[SSW-Copies|SSW_COPIES]] Files that were copied into the SPICE branch of SSW from another branch in order to improve them.
 * [[WIDGET_POSITIONER|WIDGET_POSITIONER]]
