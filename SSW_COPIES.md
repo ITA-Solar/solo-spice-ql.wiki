@@ -101,6 +101,17 @@ Whenever variables are checked for 'missing' values, it uses now the procedures 
 * **Used in:**
 spice_data__define.pro and spice_data_l3__define.pro and spice_xcontrol_l23.pro
 
+## spice_xlineplot.pro
+
+* **Original name:**
+xlineplot.pro
+* **Original directory:**
+hinode/eis/idl/util/
+* **Reason for copying it:**
+Because this file is in the HINODE branch and we need it in the SPICE branch and don't want to import unnecessary branches. No other edits.
+* **Used in:**
+spice_xdetector.pro and spice_xmap.pro and spice_xwhisker.pro
+
 
 
 
@@ -160,7 +171,7 @@ As a backup. In case we update the original file with our changes and something 
 * 
 * 
 * 
-* spice_xlineplot.pro
+* 
 * spice_xtvscale.pro
 * spice_xzoom.pro
 * 
