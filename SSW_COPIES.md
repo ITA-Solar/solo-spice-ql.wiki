@@ -24,6 +24,16 @@ Because this file is in the HINODE branch and we need it in the SPICE branch and
 * **Used in:**
 spice_br_panel.pro
 
+## spice_cfit_block.pro
+
+* **Original name:**
+cfit_block.pro
+* **Original directory:**
+gen/idl/fitting/
+* **Reason for copying it:**
+Because this file is in the HINODE branch and we need it in the SPICE branch and don't want to import unnecessary branches. No other edits.
+* **Used in:**
+spice_xcfit_block.pro and spice_data__define.pro
 
 
 
