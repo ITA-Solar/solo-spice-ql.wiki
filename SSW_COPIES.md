@@ -185,3 +185,21 @@ gen/idl/fitting/
 * **Reason for copying it:**
 As a backup. In case we update the original file with our changes and something breaks.
 * **Used in:** -
+
+
+
+
+
+# Obsolete files
+
+## spice_get_calldetails.pro
+
+* **Original name:**
+get_calldetails.pro
+* **Original directory:**
+gen/idl/system/
+* **Reason for copying it:**
+Unknown. No edits.
+* **Used in:** 
+spice_inline_text.pro
+
