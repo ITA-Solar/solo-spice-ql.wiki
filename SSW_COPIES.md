@@ -79,6 +79,18 @@ The procedure handles now NAN and INF values correctly.
 * **Used in:**
 spice_xcfit_block.pro
 
+## spice_mk_comp_gauss.pro
+
+* **Original name:**
+mk_comp_gauss.pro
+* **Original directory:**
+gen/idl/fitting/
+* **Reason for copying it:**
+Changed the parameter names. And Changed explanation of the meaning of the sign of the linear transformation coefficient to be more in line with how we actually do it with SPICE (redshift is positive)
+* **Used in:**
+generate_adef.pro
+
+
 
 
 
@@ -135,7 +147,7 @@ As a backup. In case we update the original file with our changes and something 
 * 
 * spice_gt_peaks.pro
 * 
-* spice_mk_comp_gauss.pro
+* 
 * spice_xcfit_block.pro
 * spice_xlineplot.pro
 * spice_xtvscale.pro
