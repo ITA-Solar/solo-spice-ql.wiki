@@ -112,6 +112,16 @@ Because this file is in the HINODE branch and we need it in the SPICE branch and
 * **Used in:**
 spice_xdetector.pro and spice_xmap.pro and spice_xwhisker.pro
 
+## spice_xtvscale.pro
+
+* **Original name:**
+xtvscale.pro
+* **Original directory:**
+gen/idl/display/
+* **Reason for copying it:**
+Because this file is in the HINODE branch and we need it in the SPICE branch and don't want to import unnecessary branches. No other edits.
+* **Used in:**
+spice_cw_cubeview.pro
 
 
 
@@ -172,6 +182,6 @@ As a backup. In case we update the original file with our changes and something 
 * 
 * 
 * 
-* spice_xtvscale.pro
+* 
 * spice_xzoom.pro
 * 
