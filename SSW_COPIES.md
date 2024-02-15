@@ -2,6 +2,20 @@ These files were copied from other branches in the Solarsoft software library to
 
 # Files in use
 
+## spice_br_panel.pro
+
+* **Original name:**
+br_panel.pro
+* **Original directory:**
+iris/idl/uio/utils/
+* **Reason for copying it:**
+To be able to use spice_calc_margin.pro
+* **Used in:**
+spice_xraster.pro
+
+
+
+
 # Files with unknown status
 
 ## cdscongrid.pro
@@ -46,7 +60,7 @@ As a backup. In case we update the original file with our changes and something 
 
 * 
 * obsolete
-* spice_br_panel.pro
+* 
 * spice_calc_margin.pro
 * spice_cfit_block.pro
 * spice_cw_cubeview.pro
