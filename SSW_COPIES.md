@@ -119,7 +119,7 @@ xtvscale.pro
 * **Original directory:**
 gen/idl/display/
 * **Reason for copying it:**
-Because this file is in the HINODE branch and we need it in the SPICE branch and don't want to import unnecessary branches. No other edits.
+Fixed a typo (info.int.events -> info.int.signals). Added 'else' in case in event procedure.
 * **Used in:**
 spice_cw_cubeview.pro
 
