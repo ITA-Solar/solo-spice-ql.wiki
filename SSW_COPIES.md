@@ -31,6 +31,17 @@ As a backup. In case we update the original file with our changes and something 
 * **Used in:**
 Not used.
 
+## xcfit_block_old_ssw_version.pro
+
+* **Original name:**
+cfit_block.pro
+* **Original directory:**
+gen/idl/fitting/
+* **Reason for copying it:**
+As a backup. In case we update the original file with our changes and something breaks.
+* **Used in:**
+Not used.
+
 
 
 
@@ -49,4 +60,4 @@ Not used.
 * spice_xlineplot.pro
 * spice_xtvscale.pro
 * spice_xzoom.pro
-* xcfit_block_old_ssw_version.pro
+* 
