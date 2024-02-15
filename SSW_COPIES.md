@@ -35,6 +35,17 @@ Whenever variables are checked for 'missing' values, it uses now the procedures 
 * **Used in:**
 spice_xcfit_block.pro and spice_data__define.pro
 
+## spice_cw_cubeview.pro
+
+* **Original name:**
+cw_cubeview.pro
+* **Original directory:**
+gen/idl/widgets/
+* **Reason for copying it:**
+Whenever variables are checked for 'missing' values, it uses now the procedures WHERE_MISSING, WHERE_NOT_MISSING, IS_MISSING or IS_NOT_MISSING
+* **Used in:**
+spice_xcfit_block.pro
+
 
 
 # Files with unknown status
@@ -84,7 +95,7 @@ As a backup. In case we update the original file with our changes and something 
 * 
 * 
 * spice_cfit_block.pro
-* spice_cw_cubeview.pro
+* 
 * spice_fitshead2struct.pro
 * spice_gt_peaks.pro
 * spice_histo_opt.pro
