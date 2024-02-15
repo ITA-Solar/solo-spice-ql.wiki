@@ -28,8 +28,7 @@ cfit_block.pro
 gen/idl/fitting/
 * **Reason for copying it:**
 As a backup. In case we update the original file with our changes and something breaks.
-* **Used in:**
--
+* **Used in:** -
 
 ## xcfit_block_old_ssw_version.pro
 
@@ -39,8 +38,7 @@ cfit_block.pro
 gen/idl/fitting/
 * **Reason for copying it:**
 As a backup. In case we update the original file with our changes and something breaks.
-* **Used in:**
--
+* **Used in:** -
 
 
 
