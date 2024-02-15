@@ -6,9 +6,12 @@ These files were copied from other branches in the Solarsoft software library to
 
 ## cdscongrid.pro
 
-* Original name: cdscongrid.pro
-* Original directory: soho/cds/idl/sci/data_handling/soho/cds/
-* Reason for copying it:
+### Original name
+cdscongrid.pro
+### Original directory
+soho/cds/idl/sci/data_handling/soho/cds/
+### Reason for copying it
+asdf
 
 
 
