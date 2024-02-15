@@ -13,6 +13,17 @@ To be able to use spice_calc_margin.pro, instead of calc_margin.pro.
 * **Used in:**
 spice_xraster.pro
 
+## spice_calc_margin.pro
+
+* **Original name:**
+calc_margin.pro
+* **Original directory:**
+hinode/eis/idl/util/
+* **Reason for copying it:**
+To be able to use spice_calc_margin.pro, instead of calc_margin.pro.
+* **Used in:**
+spice_br_panel.pro
+
 
 
 
@@ -61,7 +72,7 @@ As a backup. In case we update the original file with our changes and something 
 * 
 * obsolete
 * 
-* spice_calc_margin.pro
+* 
 * spice_cfit_block.pro
 * spice_cw_cubeview.pro
 * spice_fitshead2struct.pro
