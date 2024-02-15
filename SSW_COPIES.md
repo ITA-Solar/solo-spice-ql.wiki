@@ -31,7 +31,7 @@ cfit_block.pro
 * **Original directory:**
 gen/idl/fitting/
 * **Reason for copying it:**
-Because this file is in the HINODE branch and we need it in the SPICE branch and don't want to import unnecessary branches. No other edits.
+Whenever variables are checked for 'missing' values, it uses now the procedures WHERE_MISSING, WHERE_NOT_MISSING, IS_MISSING or IS_NOT_MISSING
 * **Used in:**
 spice_xcfit_block.pro and spice_data__define.pro
 
