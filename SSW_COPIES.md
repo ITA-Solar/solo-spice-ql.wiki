@@ -2,28 +2,6 @@ These files were copied from other branches in the Solarsoft software library to
 
 # Files in use
 
-## spice_br_panel.pro
-
-* **Original name:**
-br_panel.pro
-* **Original directory:**
-iris/idl/uio/utils/
-* **Reason for copying it:**
-To be able to use spice_calc_margin.pro instead of calc_margin.pro. No other edits.
-* **Used in:**
-spice_xraster.pro
-
-## spice_calc_margin.pro
-
-* **Original name:**
-calc_margin.pro
-* **Original directory:**
-hinode/eis/idl/util/
-* **Reason for copying it:**
-Because this file is in the HINODE branch and we need it in the SPICE branch and don't want to import unnecessary branches. No other edits.
-* **Used in:**
-spice_br_panel.pro
-
 ## spice_cfit_block.pro
 
 * **Original name:**
@@ -56,17 +34,6 @@ gen/idl/fits/
 Add keyword /MULTIVALUE. Ignore empty keywords (unesc_key).
 * **Used in:**
 spice_data__define.pro and ana_wcs_get_transform.pro
-
-## spice_gt_peaks.pro
-
-* **Original name:**
-gt_peaks.pro
-* **Original directory:**
-hinode/eis/idl/atest/osdc/
-* **Reason for copying it:**
-Because this file is in the HINODE branch and we need it in the SPICE branch and don't want to import unnecessary branches. No other edits.
-* **Used in:**
-spice_data__define.pro and generate_adef.pro
 
 ## spice_histo_opt.pro
 
@@ -101,17 +68,6 @@ Whenever variables are checked for 'missing' values, it uses now the procedures 
 * **Used in:**
 spice_data__define.pro and spice_data_l3__define.pro and spice_xcontrol_l23.pro
 
-## spice_xlineplot.pro
-
-* **Original name:**
-xlineplot.pro
-* **Original directory:**
-hinode/eis/idl/util/
-* **Reason for copying it:**
-Because this file is in the HINODE branch and we need it in the SPICE branch and don't want to import unnecessary branches. No other edits.
-* **Used in:**
-spice_xdetector.pro and spice_xmap.pro and spice_xwhisker.pro
-
 ## spice_xtvscale.pro
 
 * **Original name:**
@@ -137,6 +93,55 @@ spice_xdetector.pro and spice_xmap.pro and spice_xwhisker.pro
 
 
 
+# Files with no edits
+
+## spice_br_panel.pro
+
+* **Original name:**
+br_panel.pro
+* **Original directory:**
+iris/idl/uio/utils/
+* **Reason for copying it:**
+To be able to use spice_calc_margin.pro instead of calc_margin.pro. No other edits.
+* **Used in:**
+spice_xraster.pro
+
+## spice_calc_margin.pro
+
+* **Original name:**
+calc_margin.pro
+* **Original directory:**
+hinode/eis/idl/util/
+* **Reason for copying it:**
+Because this file is in the HINODE branch and we need it in the SPICE branch and don't want to import unnecessary branches. No other edits.
+* **Used in:**
+spice_br_panel.pro
+
+## spice_gt_peaks.pro
+
+* **Original name:**
+gt_peaks.pro
+* **Original directory:**
+hinode/eis/idl/atest/osdc/
+* **Reason for copying it:**
+Because this file is in the HINODE branch and we need it in the SPICE branch and don't want to import unnecessary branches. No other edits.
+* **Used in:**
+spice_data__define.pro and generate_adef.pro
+
+## spice_xlineplot.pro
+
+* **Original name:**
+xlineplot.pro
+* **Original directory:**
+hinode/eis/idl/util/
+* **Reason for copying it:**
+Because this file is in the HINODE branch and we need it in the SPICE branch and don't want to import unnecessary branches. No other edits.
+* **Used in:**
+spice_xdetector.pro and spice_xmap.pro and spice_xwhisker.pro
+
+
+
+
 
 
 # Files with unknown status
@@ -151,6 +156,10 @@ soho/cds/idl/sci/data_handling/soho/cds/
 This file is not in the 'gen' branch and was or is (?) used in one of the functions/procedures used in SPICE, possibly in the IRIS branch.
 * **Used in:**
 Unknown, not directly in the SPICE branch.
+
+
+
+
 
 
 
@@ -176,23 +185,3 @@ gen/idl/fitting/
 * **Reason for copying it:**
 As a backup. In case we update the original file with our changes and something breaks.
 * **Used in:** -
-
-
-
-
-
-* 
-* obsolete
-* 
-* 
-* spice_cfit_block.pro
-* 
-* 
-* spice_gt_peaks.pro
-* 
-* 
-* 
-* 
-* 
-* 
-* 
