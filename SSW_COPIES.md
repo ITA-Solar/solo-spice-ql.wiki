@@ -11,7 +11,7 @@ cdscongrid.pro
 * **Original directory:**
 soho/cds/idl/sci/data_handling/soho/cds/
 * **Reason for copying it:**
-This file is not in the 'gen' branch and was or is (?) used in one of the functions/procedure used in SPICE, possibly in the IRIS branch.
+This file is not in the 'gen' branch and was or is (?) used in one of the functions/procedures used in SPICE, possibly in the IRIS branch.
 * **Used in:**
 Unknown, not directly in the SPICE branch.
 
@@ -29,7 +29,7 @@ gen/idl/fitting/
 * **Reason for copying it:**
 As a backup. In case we update the original file with our changes and something breaks.
 * **Used in:**
-Not used.
+-
 
 ## xcfit_block_old_ssw_version.pro
 
@@ -40,7 +40,7 @@ gen/idl/fitting/
 * **Reason for copying it:**
 As a backup. In case we update the original file with our changes and something breaks.
 * **Used in:**
-Not used.
+-
 
 
 
