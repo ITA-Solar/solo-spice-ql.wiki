@@ -5,7 +5,7 @@
 * [[Level 2 FITS file|Level-2-FITS-file]]: Level 2 FITS header
 * [[Level 3 FITS file|Level-3-FITS-file]]: Level 3 FITS file description and of how to create and read, view and edit one.
 * oslo_fits_util__define: FITS header manipulation tool
-* [[PRITS_TOOLS|PRITS_TOOLS]]: This is a collection of various, useful tools.
+* [[PRITS_TOOLS|PRITS_TOOLS]]: This is a collection of various, useful tools that are not specific to SPICE.
 * rget
 * shadow_check
 * spice_br_panel
