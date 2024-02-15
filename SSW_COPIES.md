@@ -9,7 +9,7 @@ br_panel.pro
 * **Original directory:**
 iris/idl/uio/utils/
 * **Reason for copying it:**
-To be able to use spice_calc_margin.pro
+To be able to use spice_calc_margin.pro, instead of calc_margin.pro.
 * **Used in:**
 spice_xraster.pro
 
