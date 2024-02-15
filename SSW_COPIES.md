@@ -86,9 +86,20 @@ mk_comp_gauss.pro
 * **Original directory:**
 gen/idl/fitting/
 * **Reason for copying it:**
-Changed the parameter names. And Changed explanation of the meaning of the sign of the linear transformation coefficient to be more in line with how we actually do it with SPICE (redshift is positive)
+Changed the parameter names. And Changed explanation of the meaning of the sign of the linear transformation coefficient to be more in line with how we actually do it with SPICE (redshift is positive).
 * **Used in:**
 generate_adef.pro
+
+## spice_xcfit_block.pro
+
+* **Original name:**
+xcfit_block.pro
+* **Original directory:**
+gen/idl/fitting/
+* **Reason for copying it:**
+Whenever variables are checked for 'missing' values, it uses now the procedures WHERE_MISSING, WHERE_NOT_MISSING, IS_MISSING or IS_NOT_MISSING. INCLUDE, CONST, ORIGIN, SCALE, PHYS_SCALE input variables will now overwrite values within ANALYSIS structure if provided. New keyword DISPLAY_THRESHOLD. SPICE_HISTO_OPT is applied to all data being displayed (data, result, residual) without altering the original cubes. SPICE_HISTO_OPT because HISTO_OPT does not handle NAN correctly. Does no longer set the keyword 'modal' when calling xmanager.
+* **Used in:**
+spice_data__define.pro and spice_data_l3__define.pro and spice_xcontrol_l23.pro
 
 
 
@@ -148,7 +159,7 @@ As a backup. In case we update the original file with our changes and something 
 * spice_gt_peaks.pro
 * 
 * 
-* spice_xcfit_block.pro
+* 
 * spice_xlineplot.pro
 * spice_xtvscale.pro
 * spice_xzoom.pro
