@@ -17,7 +17,25 @@ Unknown, not directly in the SPICE branch.
 
 
 
-* cfit_block_old_ssw_version.pro
+
+# Original files
+
+## cfit_block_old_ssw_version.pro
+
+* **Original name:**
+cfit_block.pro
+* **Original directory:**
+gen/idl/fitting/
+* **Reason for copying it:**
+As a backup. In case we update the original file with our changes and something breaks.
+* **Used in:**
+Not used.
+
+
+
+
+
+* 
 * obsolete
 * spice_br_panel.pro
 * spice_calc_margin.pro
