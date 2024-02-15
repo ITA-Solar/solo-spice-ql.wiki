@@ -9,7 +9,7 @@ br_panel.pro
 * **Original directory:**
 iris/idl/uio/utils/
 * **Reason for copying it:**
-To be able to use spice_calc_margin.pro, instead of calc_margin.pro.
+To be able to use spice_calc_margin.pro instead of calc_margin.pro. No other edits.
 * **Used in:**
 spice_xraster.pro
 
@@ -20,7 +20,7 @@ calc_margin.pro
 * **Original directory:**
 hinode/eis/idl/util/
 * **Reason for copying it:**
-To be able to use spice_calc_margin.pro, instead of calc_margin.pro.
+Because this file is in the HINODE branch and we need it in the SPICE branch and don't want to import unnecessary branches. No other edits.
 * **Used in:**
 spice_br_panel.pro
 
