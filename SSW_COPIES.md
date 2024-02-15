@@ -57,6 +57,17 @@ Add keyword /MULTIVALUE. Ignore empty keywords (unesc_key).
 * **Used in:**
 spice_data__define.pro and ana_wcs_get_transform.pro
 
+## spice_gt_peaks.pro
+
+* **Original name:**
+gt_peaks.pro
+* **Original directory:**
+hinode/eis/idl/atest/osdc/
+* **Reason for copying it:**
+Because this file is in the HINODE branch and we need it in the SPICE branch and don't want to import unnecessary branches. No other edits.
+* **Used in:**
+spice_data__define.pro and generate_adef.pro
+
 
 
 
