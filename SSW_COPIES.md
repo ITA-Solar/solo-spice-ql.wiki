@@ -6,14 +6,14 @@ These files were copied from other branches in the Solarsoft software library to
 
 ## cdscongrid.pro
 
-* Original name
+* Original name:
 cdscongrid.pro
-* Original directory
+* Original directory:
 soho/cds/idl/sci/data_handling/soho/cds/
-#### Reason for copying it
+* Reason for copying it:
 This file is not in the 'gen' branch and was or is (?) used in one of the functions/procedure used in SPICE, possibly in the IRIS branch.
-#### Used in
-Not directly in the SPICE branch.
+* Used in
+Unknown, not directly in the SPICE branch.
 
 
 
