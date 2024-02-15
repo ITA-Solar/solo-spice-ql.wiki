@@ -11,13 +11,10 @@
 * spice_br_panel
 * spice_calc_margin
 * [[SPICE_CAT|spice_cat]]: This program allows filtering/sorting/selection of the contents in spice_catalog.txt which contains information about all available (not necessarily locally) SPICE FITS   files. This tool can also be called from within [[SPICE_XFILES\|spice_xfiles]].
-* spice_center_overlay_window.pro
-* spice_center_window.pro
 * [[SPICE_CREATE_L3_DRIVER|SPICE_CREATE_L3_DRIVER]]
 * [[SPICE_CREATE_L3_IMAGES|SPICE_CREATE_L3_IMAGES]]
 * spice_create_l3_widget.pro
 * [[SPICE_DATA|spice_data]]
-* spice_default.pro
 * [[SPICE_FILE2INFO|spice_file2info]]: This routine takes as input a SPICE filename (or list of files) and extracts information from the filename.
 * [[SPICE_FIND_FILE|spice_find_file]]: This program is also used by SPICE_XFILES. It is a very flexible tool to search for files on your local hard drive.
 * [[SPICE_FIND_OBSERVATIONS|SPICE_FIND_OBSERVATIONS]]: This routine searches the SPICE catalog to find observations where the specified pointing falls within the SPICE field-of-view at the specified date/time or range.
