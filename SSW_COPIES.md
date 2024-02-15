@@ -123,6 +123,17 @@ Fixed a typo (info.int.events -> info.int.signals). Added 'else' in case in even
 * **Used in:**
 spice_cw_cubeview.pro
 
+## spice_xzoom.pro
+
+* **Original name:**
+xzoom.pro
+* **Original directory:**
+gen/idl/display/
+* **Reason for copying it:**
+Added keyword /NAN to calls of bytscl(). Fixed bug, x/yscale was not defined in spice_xzoom_ps. It uses now widget_positioner.
+* **Used in:**
+spice_xdetector.pro and spice_xmap.pro and spice_xwhisker.pro
+
 
 
 
@@ -183,5 +194,5 @@ As a backup. In case we update the original file with our changes and something 
 * 
 * 
 * 
-* spice_xzoom.pro
+* 
 * 
