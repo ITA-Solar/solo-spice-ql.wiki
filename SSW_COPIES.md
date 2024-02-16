@@ -1,4 +1,4 @@
-- [Files in use](#files-in-use)
+- [Improved files](#improved-files)
   * [spice_cfit_block.pro](#spice-cfit-blockpro)
   * [spice_cw_cubeview.pro](#spice-cw-cubeviewpro)
   * [spice_fitshead2struct.pro](#spice-fitshead2structpro)
@@ -7,7 +7,7 @@
   * [spice_xcfit_block.pro](#spice-xcfit-blockpro)
   * [spice_xtvscale.pro](#spice-xtvscalepro)
   * [spice_xzoom.pro](#spice-xzoompro)
-- [Files with no edits](#files-with-no-edits)
+- [Imported files](#imported-files)
   * [spice_br_panel.pro](#spice-br-panelpro)
   * [spice_calc_margin.pro](#spice-calc-marginpro)
   * [spice_gt_peaks.pro](#spice-gt-peakspro)
@@ -26,7 +26,7 @@
 
 This is a list of files that were copied from other branches in the Solarsoft software library to the SPICE branch. There are two main reasons to copying these files: improving the code are having them available in the SPICE branch without having to import another branch.
 
-# Files in use
+# Improved files
 
 These files were edited to improve the code and eventually, this code may be used to update the original files in the SSW.
 
@@ -121,7 +121,7 @@ spice_xdetector.pro and spice_xmap.pro and spice_xwhisker.pro
 
 
 
-# Files with no edits
+# Imported files
 
 These files were copied so that the user doesn't need to import another branch.
 
