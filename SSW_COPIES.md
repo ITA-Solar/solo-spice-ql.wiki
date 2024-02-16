@@ -1,3 +1,29 @@
+- [Files in use](#files-in-use)
+  * [spice_cfit_block.pro](#spice-cfit-blockpro)
+  * [spice_cw_cubeview.pro](#spice-cw-cubeviewpro)
+  * [spice_fitshead2struct.pro](#spice-fitshead2structpro)
+  * [spice_histo_opt.pro](#spice-histo-optpro)
+  * [spice_mk_comp_gauss.pro](#spice-mk-comp-gausspro)
+  * [spice_xcfit_block.pro](#spice-xcfit-blockpro)
+  * [spice_xtvscale.pro](#spice-xtvscalepro)
+  * [spice_xzoom.pro](#spice-xzoompro)
+- [Files with no edits](#files-with-no-edits)
+  * [spice_br_panel.pro](#spice-br-panelpro)
+  * [spice_calc_margin.pro](#spice-calc-marginpro)
+  * [spice_gt_peaks.pro](#spice-gt-peakspro)
+  * [spice_xlineplot.pro](#spice-xlineplotpro)
+- [Files with unknown status](#files-with-unknown-status)
+  * [cdscongrid.pro](#cdscongridpro)
+- [Original files](#original-files)
+  * [cfit_block_old_ssw_version.pro](#cfit-block-old-ssw-versionpro)
+  * [xcfit_block_old_ssw_version.pro](#xcfit-block-old-ssw-versionpro)
+- [Obsolete files](#obsolete-files)
+  * [spice_get_calldetails.pro](#spice-get-calldetailspro)
+  * [spice_inline_text.pro](#spice-inline-textpro)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
+
 This is a list of files that were copied from other branches in the Solarsoft software library to the SPICE branch. There are two main reasons to copying these files: improving the code are having them available in the SPICE branch without having to import another branch.
 
 # Files in use
