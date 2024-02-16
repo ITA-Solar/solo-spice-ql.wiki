@@ -203,3 +203,13 @@ Unknown. No edits.
 * **Used in:** 
 spice_inline_text.pro
 
+## spice_inline_text.pro
+
+* **Original name:**
+inline_text.pro
+* **Original directory:**
+gen/idl/util/
+* **Reason for copying it:**
+To be able to use spice_get_calldetails.pro instead of get_calldetails.pro. No other edits.
+* **Used in:** -
+
