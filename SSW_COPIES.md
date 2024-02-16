@@ -1,6 +1,8 @@
-These files were copied from other branches in the Solarsoft software library to the SPICE branch. This was done to improve the code, and eventually, this code may be used to update the original file in the SSW.
+This is a list of files that were copied from other branches in the Solarsoft software library to the SPICE branch. There are two main reasons to copying these files: improving the code are having them available in the SPICE branch without having to import another branch.
 
 # Files in use
+
+These files were edited to improve the code and eventually, this code may be used to update the original files in the SSW.
 
 ## spice_cfit_block.pro
 
@@ -94,6 +96,8 @@ spice_xdetector.pro and spice_xmap.pro and spice_xwhisker.pro
 
 
 # Files with no edits
+
+These files were copied so that the user doesn't need to import another branch.
 
 ## spice_br_panel.pro
 
@@ -191,6 +195,8 @@ As a backup. In case we update the original file with our changes and something 
 
 
 # Obsolete files
+
+These files were copied to the SPICE repository for unknown reasons, and probably may be deleted.
 
 ## spice_get_calldetails.pro
 
