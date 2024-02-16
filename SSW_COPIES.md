@@ -1,5 +1,5 @@
 - [Improved files](#improved-files)
-  * [spice_cfit_block.pro](#spice-cfit-block-pro)
+  * [spice_cfit_block.pro](#spice_cfit_blockpro)
   * [spice_cw_cubeview.pro](#spice-cw-cubeviewpro)
   * [spice_fitshead2struct.pro](#spice-fitshead2structpro)
   * [spice_histo_opt.pro](#spice-histo-optpro)
