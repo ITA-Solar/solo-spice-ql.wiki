@@ -24,7 +24,7 @@
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 
-This is a list of files that were copied from other branches in the Solarsoft software library to the SPICE branch. There are two main reasons to copying these files: improving the code are having them available in the SPICE branch without having to import another branch.
+This is a list of files that were copied from other branches in the Solarsoft software library to the SPICE branch. There are two main reasons to copying these files: to improve the code or to have them available in the SPICE branch without having to import another branch.
 
 # Improved files
 
