@@ -109,7 +109,7 @@ We use the fit components and the transformed data cube to create an ANA(lysis) 
 [[MK_ANALYSIS|MK_ANALYSIS]].
 
 
-Steps 1 to 4 are done in the function [[SPICE_DATA::mk_analysis|SPICE_DATA::mk_analysis]].
+-> Steps 1 to 4 are done in the function [[SPICE_DATA::mk_analysis|SPICE_DATA::mk_analysis]].
 
 
 ## Step 5: Fitting parameters to data (optional)
@@ -138,7 +138,7 @@ Most interesting is the first header, where all general information about the AN
 All data cubes and their headers are then saved into a FITS file. At the end, there will be up to 6 extensions per window in the FITS file. In most cases there will be only 2 extensions, the results extension and the data extension, but the latter without the data, only the header and a link to an external extension which contains the level 2 data.
 
 
-Steps 7 and 8 are done in the function [[ANA2FITS|ANA2FITS]].
+-> Steps 7 and 8 are done in the function [[ANA2FITS|ANA2FITS]].
 
 
 ## Step 9: Move file to correct place
