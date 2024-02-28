@@ -42,7 +42,7 @@ is positioned and realised by this object.
 Note, this is similar to the xrealize procedure, but slightly more sophisticated.
 
 
-# CALLING SEQUENCE:
+# Calling sequence
 ```
 parent = widget_base(/column, title='Parent Widget', xsize=300, ysize=400)
 widget_control, parent, /realize
