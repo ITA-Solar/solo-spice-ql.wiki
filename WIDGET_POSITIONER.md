@@ -1,3 +1,37 @@
+- [INIT](#init)
+  * [INPUTS](#inputs)
+    + [WIDGET](#widget)
+    + [PARENT](#parent)
+  * [OUTPUT](#output)
+- [HELP](#help)
+  * [KEYWORD](#keyword)
+    + [DESCRIPTION](#description)
+- [POSITION](#position)
+  * [INPUTS:](#inputs-)
+    + [XOFFSET](#xoffset)
+    + [YOFFSET](#yoffset)
+    + [N_SUBPLOT](#n-subplot)
+  * [KEYWORDS:](#keywords-)
+    + [LEFT_ALIGN](#left-align)
+    + [RIGHT_ALIGN](#right-align)
+    + [TOP_ALIGN](#top-align)
+    + [BOTTOM_ALIGN](#bottom-align)
+    + [CENTER](#center)
+- [SET_WIDGET](#set-widget)
+  * [INPUT:](#input-)
+    + [WIDGET](#widget-1)
+- [GET_WIDGET](#get-widget)
+  * [OUTPUT:](#output-)
+- [SET_PARENT](#set-parent)
+  * [INPUT:](#input--1)
+    + [PARENT](#parent-1)
+- [GET_PARENT](#get-parent)
+  * [OUTPUT:](#output--1)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
+
+
 # INIT
 
 The INIT function initialises the WIDGET_POSITIONER object.
