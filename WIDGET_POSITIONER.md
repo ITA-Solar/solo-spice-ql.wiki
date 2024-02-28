@@ -28,3 +28,40 @@ wp_object->HELP [, /DESCRIPTION]
 ## KEYWORD
 ### DESCRIPTION
 If set, the header info of the class will also be printed.
+
+
+
+# POSITION
+
+This procedure calculates where the new widget should be placed and checks, whether the
+whole widget is within the display. If this is not the case it alters the new position,
+so that it is fully, if possible, within the display. It also sets the new offset to the
+widget and realises the widget then.
+
+## INPUTS:
+### xoffset
+Optional. The offset in x-direction relativ to the parent widget or the display.
+Default=50 pixels. Overwritten if left_align or right_align is set.
+### yoffset
+Optional. The offset in y-direction relativ to the parent widget or the display.
+Default=50 pixels. Overwritten if top_align or bottom_align is set.
+### n_subplot
+Optional. Number of widgets already shifted. Each widget is positioned in a slightly
+different position.
+
+## KEYWORDS:
+### left_align
+If set, the widget will be positioned to the left of the parent, if there is 
+enough space.
+### right_align
+If set, the widget will be positioned to the left of the parent, if there is
+enough space. Ignored if left_align is set.
+### top_align
+If set, the widget will be positioned to the left of the parent, if there is
+enough space.
+### bottom_align
+If set, the widget will be positioned to the left of the parent, if there is
+enough space. Ignored if top_align is set.
+### center
+If set, the widget will be positioned in the center of the parent, or of the screen
+if no parent is provided.
