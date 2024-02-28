@@ -31,6 +31,27 @@
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 
+# Purpose
+
+This object can be used to position a new widget relative to another widget,
+or relative to the screen. This also works with multiple screens. The widget
+is positioned and realised by this object.
+
+Note, this is similar to the xrealize procedure, but slightly more sophisticated.
+
+
+# CALLING SEQUENCE:
+```
+parent = widget_base(/column, title='Parent Widget', xsize=300, ysize=400)
+widget_control, parent, /realize
+
+new_window = widget_base(/row, title='New Widget', xsize=400, ysize=300, group_leader=parent)
+
+wp = widget_positioner(new_window, parent=parent)
+wp->position, xoffset=xoffset, yoffset=yoffset
+```
+
+
 
 # INIT
 
