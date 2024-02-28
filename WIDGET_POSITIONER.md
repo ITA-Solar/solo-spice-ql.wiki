@@ -1,3 +1,5 @@
+- [Purpose](#purpose)
+- [CALLING SEQUENCE:](#calling-sequence-)
 - [INIT](#init)
   * [INPUTS](#inputs)
     + [WIDGET](#widget)
