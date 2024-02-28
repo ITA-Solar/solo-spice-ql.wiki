@@ -38,30 +38,34 @@ whole widget is within the display. If this is not the case it alters the new po
 so that it is fully, if possible, within the display. It also sets the new offset to the
 widget and realises the widget then.
 
+```
+wp_object-> POSITION [, XOFFSET=XOFFSET] [, YOFFSET=YOFFSET] [, N_SUBPLOT=N_SUBPLOT] [, /LEFT_ALIGN] [, /RIGHT_ALIGN] [, /TOP_ALIGN] [, /BOTTOM_ALIGN] [, /CENTER]
+```
+
 ## INPUTS:
-### xoffset
+### XOFFSET
 Optional. The offset in x-direction relativ to the parent widget or the display.
 Default=50 pixels. Overwritten if left_align or right_align is set.
-### yoffset
+### YOFFSET
 Optional. The offset in y-direction relativ to the parent widget or the display.
 Default=50 pixels. Overwritten if top_align or bottom_align is set.
-### n_subplot
+### N_SUBPLOT
 Optional. Number of widgets already shifted. Each widget is positioned in a slightly
 different position.
 
 ## KEYWORDS:
-### left_align
+### LEFT_ALIGN
 If set, the widget will be positioned to the left of the parent, if there is 
 enough space.
-### right_align
+### RIGHT_ALIGN
 If set, the widget will be positioned to the left of the parent, if there is
 enough space. Ignored if left_align is set.
-### top_align
+### TOP_ALIGN
 If set, the widget will be positioned to the left of the parent, if there is
 enough space.
-### bottom_align
+### BOTTOM_ALIGN
 If set, the widget will be positioned to the left of the parent, if there is
 enough space. Ignored if top_align is set.
-### center
+### CENTER
 If set, the widget will be positioned in the center of the parent, or of the screen
 if no parent is provided.
