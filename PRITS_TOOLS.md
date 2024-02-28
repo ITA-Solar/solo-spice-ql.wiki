@@ -57,6 +57,7 @@ Here is a collection of some tools that are not specific to any project.
     This function searches a FITS keyword header for all processing step keywords defined in the Solarnet_Metadata_Recommendations document.
 
 * [[SPICE_MODAL_MESSAGES|SPICE_MODAL_MESSAGES]]
+    This creates a modal widget that shows a message and is destroyed whenever the user presses a button or clicks with the mouse.
 
 * [[SDC_UTIL|SDC_UTIL]]
 
