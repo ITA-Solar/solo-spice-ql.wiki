@@ -39,7 +39,7 @@ so that it is fully, if possible, within the display. It also sets the new offse
 widget and realises the widget then.
 
 ```
-wp_object-> POSITION [, XOFFSET=XOFFSET] [, YOFFSET=YOFFSET] [, N_SUBPLOT=N_SUBPLOT] [, /LEFT_ALIGN] [, /RIGHT_ALIGN] [, /TOP_ALIGN] [, /BOTTOM_ALIGN] [, /CENTER]
+wp_object->POSITION [, XOFFSET=XOFFSET] [, YOFFSET=YOFFSET] [, N_SUBPLOT=N_SUBPLOT] [, /LEFT_ALIGN] [, /RIGHT_ALIGN] [, /TOP_ALIGN] [, /BOTTOM_ALIGN] [, /CENTER]
 ```
 
 ## INPUTS:
@@ -69,3 +69,55 @@ enough space. Ignored if top_align is set.
 ### CENTER
 If set, the widget will be positioned in the center of the parent, or of the screen
 if no parent is provided.
+
+
+
+# SET_WIDGET
+
+Sets a new widget that can be positioned.
+
+```
+wp_object->SET_WIDGET, WIDGET
+```
+
+## INPUT:
+### WIDGET
+The widget ID of the widget to be set.
+
+
+
+# GET_WIDGET
+
+Sets a new widget that can be positioned.
+
+```
+widget_id = wp_object->GET_WIDGET()
+```
+
+## OUTPUT:
+Returns the widget that can be positioned.
+
+
+# SET_PARENT
+
+Sets a new parent widget to which the widget should be relatively positioned. Set to a negative value to remove parent.
+
+```
+wp_object->SET_PARENT, PARENT
+```
+
+## INPUT:
+### PARENT
+The widget ID of the new parent widget.
+
+
+# GET_PARENT
+
+Gets the parent widget to which the widget should be relatively positioned.
+
+```
+parent_id = wp_object->GET_PARENT()
+```
+
+## OUTPUT:
+Returns the widget ID of the parent widget.
