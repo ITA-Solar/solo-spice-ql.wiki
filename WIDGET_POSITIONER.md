@@ -3,7 +3,7 @@
 The INIT function initialises the WIDGET_POSITIONER object.
 
 ```
-result = WIDGET_POSITIONER( WIDGET [, PARENT=PAREN] )
+wp_object = WIDGET_POSITIONER( WIDGET [, PARENT=PAREN] )
 ```
 
 ## INPUTS
