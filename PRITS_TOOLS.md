@@ -14,10 +14,10 @@ Here is a collection of some tools that are not specific to any project.
 * [[CHECK_EQUALITY|PRITS_TOOLS::CHECK_EQUALITY]]
     A tool to compare two values, allows the difference to have som tolerance, or the values to be NAN or INF.
 
-* [[SPICE_CENTER_WINDOW|PRITS_TOOLS::SPICE_CENTER_WINDOW]]
+* [[CENTER_WINDOW|PRITS_TOOLS::CENTER_WINDOW]]
     Centers a top-level base on the screen.
 
-* [[SPICE_CENTER_OVERLAY_WINDOW|PRITS_TOOLS::SPICE_CENTER_OVERLAY_WINDOW]]
+* [[CENTER_OVERLAY_WINDOW|PRITS_TOOLS::CENTER_OVERLAY_WINDOW]]
     Centers a top-level base relative to another one.
 
 * [[VECTOR2POLYGON|PRITS_TOOLS::VECTOR2POLYGON]]
