@@ -1,3 +1,9 @@
+Source code: [widget_positioner__define.pro](https://github.com/ITA-Solar/solo-spice-ql/blob/develop/prits-tools/widget_positioner__define.pro)
+
+Class: [[PRITS_TOOLS|PRITS_TOOLS]]
+
+
+
 - [Purpose](#purpose)
 - [CALLING SEQUENCE:](#calling-sequence-)
 - [INIT](#init)
