@@ -11,7 +11,7 @@ to the data by calling cfit_block.
 This may take a while. After that, the xcfit_block routine is called with
 the data and the fit, where one can view the result and make adjustments to the fit.
 After exiting xcfit_block by using the 'Exit' button, the routine saves the fits
-into a level 3 FITS file and moves this file into the $SPICE_DATA/user/ directory.
+into a level 3 FITS file and moves this file into the $SPICE_DATA/user/level3/ directory.
 The resulting file will by default contain only one extension per window, the RESULTS extension.
 The DATA is linked to the level 2 file as an external extension. RESIDUALS and LAMBDA can be
 reconstructed when reading the file, and WEIGHTS, INCLUDE and CONSTANT are only saved
@@ -32,7 +32,7 @@ l3_filename = spice_object->create_l3_file( [window_index] [, /no_masking] [, /a
 
 # Return Value
 The path and name of the Level 3 FITS file. And a level 3 FITS file, 
-saved to directory $SPICE_DATA/level3/ .
+saved to directory $SPICE_DATA/user/level3/ .
 
 # Arguments
 ## window_index
