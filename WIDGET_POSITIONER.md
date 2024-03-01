@@ -66,7 +66,7 @@ wp->position, xoffset=xoffset, yoffset=yoffset
 The INIT function initialises the WIDGET_POSITIONER object.
 
 ```
-wp_object = WIDGET_POSITIONER( WIDGET [, PARENT=PAREN] )
+wp_object = WIDGET_POSITIONER( WIDGET [, PARENT=PARENT] )
 ```
 
 ## INPUTS
