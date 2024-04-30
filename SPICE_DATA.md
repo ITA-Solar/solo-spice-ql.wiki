@@ -63,3 +63,8 @@ SPICE_DATA can also be initialised with compressed files (*.fits.gz).
 * [[SPICE_DATA::get_bintable_data|SPICE_DATA::get_bintable_data]]
 * [[SPICE_DATA::read_file|SPICE_DATA::read_file]]
 * [[SPICE_DATA::get_filename|SPICE_DATA::get_filename]]
+
+
+
+![image](https://github.com/ITA-Solar/solo-spice-ql/assets/57953617/e235abc6-e415-4b9b-8751-d25d164e44b7)
+
