@@ -4,7 +4,7 @@ places them in the SPICE data tree, creating new directories if necessary. The e
 variable SPICE_DATA needs to be defined.
 
 # Syntax
-`spice_ingest, filename [, path_index= path_index] [, /force] [, /nolevel] [, /search_subdir] [, /help] 
+`spice_ingest [, filename] [, path_index= path_index] [, /force] [, /nolevel] [, /search_subdir] [, /help] 
 [, /user_dir] [, top_dir=top_dir] [, dry_run=dry_run] 
 [, destination=destination] [, file_moved=file_moved] [, files_found=files_found]`
 
@@ -12,6 +12,7 @@ variable SPICE_DATA needs to be defined.
 ## filename
 The name and path of a SPICE file. Can be an array of names. Or a directory (scalar), then all 
 spice files in this directory will be moved.
+If not provided, all files from the current directory will be moved.
 
 # Optional inputs
 ## path_index
@@ -55,4 +56,5 @@ Contains all files that have been found, if input was a directory. Else it is id
 # Example
 This would move all SPICE FITS files from the current directory into the $SPICE_DATA directory:
 
-`spice_ingest, './'`
+`spice_ingest`
+
