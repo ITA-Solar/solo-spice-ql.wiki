@@ -10,7 +10,7 @@ The DATA is automatically transformed, if necessary so that the absorbed dimensi
 XDIM1, WEIGHTS, INCLUDE and CONSTANTS extensions are optional.
 
 If not present:
-  - a dummy DATA cube will be created.
+  - a dummy DATA cube will be created, but only if create_dummy_data keyword is set.
   - XDIM1 will be created using the WCS parameters given in the data header.
   - WEIGHTS, INCLUDE and CONSTANTS will be created with default values.
   - RESIDUALS is created using the fits components and the DATA cube.
@@ -20,7 +20,7 @@ An ANA structure is used by e.g. XCFIT_BLOCK, it is created by e.g. MK_ANALYSIS.
 # Syntax
 `anas = fits2ana( fitsfile [, windows=windows] [ ,headers_results=headers_results] [, headers_data=headers_data] 
 [, headers_lambda=headers_lambda] [, headers_residuals=headers_residuals] [, headers_weights=headers_weights] 
-[, headers_include=headers_include] [, headers_contants=headers_contants] [, /headers_only] [, /loud] [, /quiet] )`
+[, headers_include=headers_include] [, headers_contants=headers_contants] [, /headers_only] [, /create_dummy_data] [, /loud] [, /quiet] )`
 
 # Return Value
 An array of ANA structures, the number of elements is the same as the number of windows in the FITS file. 
@@ -39,6 +39,8 @@ A scalar or array of indices of windows to be returned. If not provided all wind
 # Keywords
 ## headers_only
 If set, then the data is not loaded, only the headers, the function returns a zero.
+## create_dummy_data
+If set, then a dummy data cube will be created in case the original data is not found.
 ## loud
 If set, then the function will output messages about non-existing extensions.
 ## quiet
