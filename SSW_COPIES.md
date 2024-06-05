@@ -36,7 +36,7 @@ cfit_block.pro
 * **Original directory:**
 gen/idl/fitting/
 * **Reason for copying it:**
-Whenever variables are checked for 'missing' values, it uses now the procedures WHERE_MISSING, WHERE_NOT_MISSING, IS_MISSING or IS_NOT_MISSING
+  - Whenever variables are checked for 'missing' values, it uses now the procedures WHERE_MISSING, WHERE_NOT_MISSING, IS_MISSING or IS_NOT_MISSING
 * **Used in:**
 spice_xcfit_block.pro and spice_data__define.pro
 
@@ -47,7 +47,9 @@ cw_cubeview.pro
 * **Original directory:**
 gen/idl/widgets/
 * **Reason for copying it:**
-Adds keyword signal to call to (spice_)xtvscale. Adds 'else' to case in event procedure. Uses spice_xtvscale.
+  - Adds keyword signal to call to (spice_)xtvscale.
+  - Adds 'else' to case in event procedure.
+  - Uses spice_xtvscale.
 * **Used in:**
 spice_xcfit_block.pro
 
@@ -58,7 +60,8 @@ fitshead2struct.pro
 * **Original directory:**
 gen/idl/fits/
 * **Reason for copying it:**
-Add keyword /MULTIVALUE. Ignore empty keywords (unesc_key).
+  - Add keyword /MULTIVALUE.
+  - Ignore empty keywords (unesc_key).
 * **Used in:**
 spice_data__define.pro and ana_wcs_get_transform.pro
 
@@ -69,7 +72,7 @@ histo_opt.pro
 * **Original directory:**
 iris/idl/uio/utils/
 * **Reason for copying it:**
-The procedure handles now NAN and INF values correctly.
+  - The procedure handles now NAN and INF values correctly.
 * **Used in:**
 spice_xcfit_block.pro
 
@@ -80,7 +83,8 @@ mk_comp_gauss.pro
 * **Original directory:**
 gen/idl/fitting/
 * **Reason for copying it:**
-Changed the parameter names. And Changed explanation of the meaning of the sign of the linear transformation coefficient to be more in line with how we actually do it with SPICE (redshift is positive).
+  - Changed the parameter names.
+  - Changed explanation of the meaning of the sign of the linear transformation coefficient to be more in line with how we actually do it with SPICE (redshift is positive).
 * **Used in:**
 generate_adef.pro
 
@@ -91,7 +95,12 @@ xcfit_block.pro
 * **Original directory:**
 gen/idl/fitting/
 * **Reason for copying it:**
-Whenever variables are checked for 'missing' values, it uses now the procedures WHERE_MISSING, WHERE_NOT_MISSING, IS_MISSING or IS_NOT_MISSING. INCLUDE, CONST, ORIGIN, SCALE, PHYS_SCALE input variables will now overwrite values within ANALYSIS structure if provided. New keyword DISPLAY_THRESHOLD. SPICE_HISTO_OPT is applied to all data being displayed (data, result, residual) without altering the original cubes. SPICE_HISTO_OPT because HISTO_OPT does not handle NAN correctly. Does no longer set the keyword 'modal' when calling xmanager.
+  - Whenever variables are checked for 'missing' values, it uses now the procedures WHERE_MISSING, WHERE_NOT_MISSING, IS_MISSING or IS_NOT_MISSING.
+  - INCLUDE, CONST, ORIGIN, SCALE, PHYS_SCALE input variables will now overwrite values within ANALYSIS structure if provided. New keyword DISPLAY_THRESHOLD.
+  - SPICE_HISTO_OPT is applied to all data being displayed (data, result, residual) without altering the original cubes. SPICE_HISTO_OPT because HISTO_OPT does not handle NAN correctly.
+  - Does no longer set the keyword 'modal' when calling xmanager.
+  - Returns if result array only has 1 dimension, apart from first one, with size GT 1.
+  - Added keyword no_save_option
 * **Used in:**
 spice_data__define.pro and spice_data_l3__define.pro and spice_xcontrol_l23.pro
 
@@ -102,7 +111,8 @@ xtvscale.pro
 * **Original directory:**
 gen/idl/display/
 * **Reason for copying it:**
-Fixed a typo (info.int.events -> info.int.signals). Added 'else' in case in event procedure.
+  - Fixed a typo (info.int.events -> info.int.signals).
+  - Added 'else' in case in event procedure.
 * **Used in:**
 spice_cw_cubeview.pro
 
@@ -113,7 +123,9 @@ xzoom.pro
 * **Original directory:**
 gen/idl/display/
 * **Reason for copying it:**
-Added keyword /NAN to calls of bytscl(). Fixed bug, x/yscale was not defined in spice_xzoom_ps. It uses now widget_positioner.
+  - Added keyword /NAN to calls of bytscl().
+  - Fixed bug, x/yscale was not defined in spice_xzoom_ps.
+  - It uses now widget_positioner.
 * **Used in:**
 spice_xdetector.pro and spice_xmap.pro and spice_xwhisker.pro
 
@@ -131,7 +143,7 @@ br_panel.pro
 * **Original directory:**
 iris/idl/uio/utils/
 * **Reason for copying it:**
-To be able to use spice_calc_margin.pro instead of calc_margin.pro. No other edits.
+  - To be able to use spice_calc_margin.pro instead of calc_margin.pro. No other edits.
 * **Used in:**
 spice_xraster.pro
 
@@ -142,7 +154,7 @@ calc_margin.pro
 * **Original directory:**
 hinode/eis/idl/util/
 * **Reason for copying it:**
-Because this file is in the HINODE branch and we need it in the SPICE branch and don't want to import unnecessary branches. No other edits.
+  - Because this file is in the HINODE branch and we need it in the SPICE branch and don't want to import unnecessary branches. No other edits.
 * **Used in:**
 spice_br_panel.pro
 
@@ -153,7 +165,7 @@ gt_peaks.pro
 * **Original directory:**
 hinode/eis/idl/atest/osdc/
 * **Reason for copying it:**
-Because this file is in the HINODE branch and we need it in the SPICE branch and don't want to import unnecessary branches. No other edits.
+  - Because this file is in the HINODE branch and we need it in the SPICE branch and don't want to import unnecessary branches. No other edits.
 * **Used in:**
 spice_data__define.pro and generate_adef.pro
 
@@ -164,7 +176,7 @@ xlineplot.pro
 * **Original directory:**
 hinode/eis/idl/util/
 * **Reason for copying it:**
-Because this file is in the HINODE branch and we need it in the SPICE branch and don't want to import unnecessary branches. No other edits.
+  - Because this file is in the HINODE branch and we need it in the SPICE branch and don't want to import unnecessary branches. No other edits.
 * **Used in:**
 spice_xdetector.pro and spice_xmap.pro and spice_xwhisker.pro
 
@@ -182,7 +194,7 @@ cdscongrid.pro
 * **Original directory:**
 soho/cds/idl/sci/data_handling/soho/cds/
 * **Reason for copying it:**
-This file is not in the 'gen' branch and was or is (?) used in one of the functions/procedures used in SPICE, possibly in the IRIS branch.
+  - This file is not in the 'gen' branch and was or is (?) used in one of the functions/procedures used in SPICE, possibly in the IRIS branch.
 * **Used in:**
 Unknown, not directly in the SPICE branch.
 
@@ -202,7 +214,7 @@ cfit_block.pro
 * **Original directory:**
 gen/idl/fitting/
 * **Reason for copying it:**
-As a backup. In case we update the original file with our changes and something breaks.
+  - As a backup. In case we update the original file with our changes and something breaks.
 * **Used in:** -
 
 ## xcfit_block_old_ssw_version.pro
@@ -212,7 +224,7 @@ cfit_block.pro
 * **Original directory:**
 gen/idl/fitting/
 * **Reason for copying it:**
-As a backup. In case we update the original file with our changes and something breaks.
+  - As a backup. In case we update the original file with our changes and something breaks.
 * **Used in:** -
 
 
@@ -230,7 +242,7 @@ get_calldetails.pro
 * **Original directory:**
 gen/idl/system/
 * **Reason for copying it:**
-Unknown. No edits.
+  - Unknown. No edits.
 * **Used in:** 
 spice_inline_text.pro
 
@@ -241,6 +253,6 @@ inline_text.pro
 * **Original directory:**
 gen/idl/util/
 * **Reason for copying it:**
-To be able to use spice_get_calldetails.pro instead of get_calldetails.pro. No other edits.
+  - To be able to use spice_get_calldetails.pro instead of get_calldetails.pro. No other edits.
 * **Used in:** -
 
