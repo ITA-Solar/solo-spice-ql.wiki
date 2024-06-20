@@ -101,6 +101,7 @@ gen/idl/fitting/
   - Does no longer set the keyword 'modal' when calling xmanager.
   - Returns if result array only has 1 dimension, apart from first one, with size GT 1.
   - Added keyword no_save_option
+  - Sets keyword 'modal' in widget_base if group_leader is provided. And does not reset ANA when widget is NOT modal.
 * **Used in:**
 spice_data__define.pro and spice_data_l3__define.pro and spice_xcontrol_l23.pro
 
