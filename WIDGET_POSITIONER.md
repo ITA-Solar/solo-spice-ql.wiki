@@ -45,7 +45,7 @@ This object can be used to position a new widget relative to another widget,
 or relative to the screen. This also works with multiple screens. The widget
 is positioned and realised by this object.
 
-Note, this is similar to the xrealize procedure, but slightly more sophisticated.
+Note, this is similar to the xrealize procedure, but more sophisticated.
 
 
 # Calling sequence
