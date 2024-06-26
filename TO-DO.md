@@ -1,6 +1,9 @@
 - Items that are done: [[TO-DO---done|TO-DO---done]]
 - A more complete list of [[work done in 2022|Work-done-in-2022]]
 
+# SPICE_XCFIT_BLOCK
+- [ ] 1-exposure data needs to be displayed properly, implement show_result everywhere
+- [ ] remove data/result/residual_display_h but use instead sigrange from xtvscale
 
 # SPICE_DATA object
 
