@@ -50,6 +50,7 @@ gen/idl/widgets/
   - Adds keyword signal to call to (spice_)xtvscale.
   - Adds 'else' to case in event procedure.
   - Uses spice_xtvscale.
+  - New keywords SIGRANGE and FRACTION, which are passed to spice_xtvscale.
 * **Used in:**
 spice_xcfit_block.pro
 
@@ -102,10 +103,11 @@ gen/idl/fitting/
   - Returns if result array only has 1 dimension, apart from first one, with size GT 1.
   - Added keyword no_save_option
   - Sets errorbars in microplot to 'OFF' by default. May want to change that when error is correct.
-  - Added new toggle button 'Show/Hide fit', which shows/hides a new window that shows the microplot in a bigger version 
+  - Added new toggle button 'Show/Hide fit', which shows/hides a new window that shows the microplot in a bigger version. Kill events are handled from this new window, but not other events (yet). 
   - New keyword MODAL, which if set, makes widget modal, requires group_leader.
   - New keyword SIGNAL_ID. A number to be sent back to the caller, when exits XCFIT_BLOCK.
   - All necessary restoration of the data is now done in the event loop, when clicks on exit.
+  - New keyword IMAGE_DIM.
 
 * **Used in:**
 spice_data__define.pro and spice_data_l3__define.pro and spice_xcontrol_l23.pro
