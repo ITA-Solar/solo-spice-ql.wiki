@@ -38,6 +38,8 @@
 - [x] add mask_regions_outside_slit on/off in xcontrol and call this function before calling a ql software.~~
   - [x] Or possibly add this toggle in the ql software, so that the user can toggle while looking at it. Now masking is by default on, except on xdetector.
 
+- [x] check window size for spice_xcontrol_l23, too big on laptop -> adjust
+
 
 # Level 3 creation (PRIORITY)
 - [x] clean up method xcfit_block (several methods)
@@ -65,6 +67,28 @@
 - [x] Write method to create l3 files and jpeg images
   - [x] Write a wrapper to create multiple l3 files and optionally images
   - [x] Write general tool to make images from l3 files
+
+- [x] Add keyword PUNITnna, containing the unit of each parameter
+- [x] Remove some unnecessary keywords: ANA_SRC, ANA_FILE, ANA_DEF, ANA_LABL, PVALnna
+- [x] ANA_HIST should go into HISTORY
+- [x] Rename some keywords:
+  - [x] L2FILENA -> PGFILENA
+  - [x] L2EXTNAM -> PGEXTNAM
+  - [x] XDIMEXn -> XDIMXTn
+- [x] CTYPE = PARAMETER
+
+- [x] drop extensions
+  - [x] 1. round: residuals
+  - [x] 2. round: lambda, instead include WCS values to recalculate lambda (but lambda is still optional and if present has priority)
+  - [x] 3. round: include, const, weights
+    - [x] check when saving FITS file, whether they have default values, if not save in FITS file
+  - [x] 4. round: data? link to level 2 file or create dummy data
+- [x] level 2 keywords should be in data extension, not in results extension
+
+
+# SPICE_XCFIT_BLOCK
+- [x] 1-exposure data needs to be displayed properly, implement show_result everywhere
+- [x] remove data/result/residual_display_h but use instead sigrange from xtvscale
 
 
 # WIKI pages
