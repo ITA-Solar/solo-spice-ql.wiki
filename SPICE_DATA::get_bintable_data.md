@@ -3,14 +3,14 @@ Source code: [SPICE_DATA::get_bintable_data](https://github.com/ITA-Solar/solo-s
 Class: [[SPICE_DATA|SPICE_DATA]]
 
 # Description
-This method returns the content of one or more columns found in the binary extension table. If the given tag does not exist, the same structure is returned with empty fields, except the tag 'TTYPE' is populated with the provided ttype. When requesting the data of only one TTYPE, one can set the keyword VALUES_ONLY to receive the data only as an array, instead of the structure.
+This method returns the content of one or more columns found in the binary extension table. The provided TTYPES are expanded, i.e. all instances of a TTYPE are returned, except if the window tag is included in the TTYPE. TTYPES that are not in the binary table are silently ignored. When requesting the data of only one TTYPE, one can set the keyword VALUES_ONLY to receive the data only as an array, instead of the structure.
 
 # Syntax
 `data = spice_object->get_bintable_data( [ttypes] [, /values_only] )`
 
 # Return Value
 array of structure of type:  
-`{wcsn:'', tform:'', ttype:'', tdim:'', tunit:'', tunit_desc:'', tdmin:'', tdmax:'', tdesc:'', extension:'', values:ptr_new()}`  
+`{wcsn:'', tform:'', ttype:'', tdim:'', tunit:'', tunit_desc:'', tdmin:'', tdmax:'', tdesc:'', tag:'', bin_extension_name:'', data_extension_name:'', data_extension_index:-1, values:ptr_new()}`  
 or the data only, i.e. an array of numbers.
 
 # Arguments
