@@ -1,4 +1,4 @@
-Source code: [SPICE_DATA::expand_ttypes](https://github.com/ITA-Solar/solo-spice-ql/blob/develop/objects/spice_data__define.pro#L2282)
+Source code: [SPICE_DATA::expand_ttypes](https://github.com/ITA-Solar/solo-spice-ql/blob/ad98f20de6c82ec4205e170aec08351a7907e614/objects/spice_data__define.pro#L2736)
 
 Class: [[SPICE_DATA|SPICE_DATA]]
 
