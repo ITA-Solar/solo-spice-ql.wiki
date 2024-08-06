@@ -15,6 +15,7 @@ SPICE_DATA can also be initialised with compressed files (*.fits.gz).
 * [[SPICE_DATA::check_window_index|SPICE_DATA::check_window_index]]
 * [[SPICE_DATA::create_l3_file|SPICE_DATA::create_l3_file]]
 * [[SPICE_DATA::descale_array|SPICE_DATA::descale_array]]
+* [[SPICE_DATA::expand_ttypes|SPICE_DATA::expand_ttypes]]
 * [[SPICE_DATA::get_axis_title|SPICE_DATA::get_axis_title]]
 * [[SPICE_DATA::get_bintable_data|SPICE_DATA::get_bintable_data]]
 * [[SPICE_DATA::get_bintable_ttypes |SPICE_DATA::get_bintable_ttypes]]
