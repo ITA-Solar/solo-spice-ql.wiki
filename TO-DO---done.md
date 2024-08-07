@@ -84,6 +84,9 @@
     - [x] check when saving FITS file, whether they have default values, if not save in FITS file
   - [x] 4. round: data? link to level 2 file or create dummy data
 - [x] level 2 keywords should be in data extension, not in results extension
+- [x] May have to translate CMPTYPnn from and to IDL/FITS, see SOLARNET_Metadata_Recommendations_v1.6
+  - [x] Need also translation back from FITS to IDL?
+- [x] ANA_MISS can be removed, missing data should be NAN, translate on in/output (ceil(min(DATA)-1)
 
 
 # SPICE_XCFIT_BLOCK
