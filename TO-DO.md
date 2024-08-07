@@ -20,9 +20,6 @@
 - [ ] line fitting:
   - [ ] check results, i.e. residuals
   - [ ] may hav to implement some peak searching in addition to predefined lines
-- [x] May have to translate CMPTYPnn from and to IDL/FITS, see SOLARNET_Metadata_Recommendations_v1.6
-  - [x] Need also translation back from FITS to IDL?
-- [x] ANA_MISS can be removed, missing data should be NAN, translate on in/output (ceil(min(DATA)-1)
 - [ ] Add all P-related keywords to all extensions
 - [x] SOLARNET = 0.5 or 1. 
   - [ ] check comment of keyword
