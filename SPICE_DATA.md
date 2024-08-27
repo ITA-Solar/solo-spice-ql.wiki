@@ -61,6 +61,7 @@ SPICE_DATA can also be initialised with compressed files (*.fits.gz).
 * [[SPICE_DATA::mask_regions_outside_slit|SPICE_DATA::mask_regions_outside_slit]]
 * [[SPICE_DATA::mk_analysis|SPICE_DATA::mk_analysis]]
 * [[SPICE_DATA::read_file|SPICE_DATA::read_file]]
+* [[SPICE_DATA::return_extension_index|SPICE_DATA::return_extension_index]]
 * [[SPICE_DATA::show_lines|SPICE_DATA::show_lines]]
 * [[SPICE_DATA::transform_data_for_ana|SPICE_DATA::transform_data_for_ana]]
 * [[SPICE_DATA::xcfit_block|SPICE_DATA::xcfit_block]]
