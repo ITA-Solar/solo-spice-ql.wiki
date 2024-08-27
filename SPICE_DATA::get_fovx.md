@@ -9,11 +9,11 @@ and the difference between the maximum and the minimum value is
 defined as the FOV in x-direction.
 
 # Syntax
-`fovx = spice_object->get_fovx( window_index )`
+`fovx = spice_object->get_fovx( window )`
 
 # Return Value
 Float array, FOV in arcsec.
 
 # Arguments
-## window_index
-The index of the window.
+## window
+The index or name of the window.
