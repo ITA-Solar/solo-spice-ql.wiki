@@ -6,14 +6,14 @@ Class: [[SPICE_DATA|SPICE_DATA]]
 Returns a vector containing the resolution of each dimension, or a scalar number representing the resolution of one dimension.
 
 # Syntax
-`resolution = spice_object->get_resolution( window_index [, pixels] [, /x] [, /y] [, /lambda] [, /time] )`
+`resolution = spice_object->get_resolution( window [, pixels] [, /x] [, /y] [, /lambda] [, /time] )`
 
 # Return value
 This function returns either a number or a number array, depending on keywords set.
 
 # Arguments
-## window_index
-The index of the window.
+## window
+The index or name of the window.
 
 # Keywords
 These keyword parameters are exclusive, and if more than one is set, then the first one in the list below is returned.
