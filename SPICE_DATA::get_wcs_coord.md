@@ -8,7 +8,7 @@ pixels is not provided, for all pixels. Returns coordinate(s) either
 for all dimensions or just the one specified.
 
 # Syntax
-`coords = spice_object->get_wcs_coord( window_index [, pixels] [, /x] [, /y] [, /lambda] 
+`coords = spice_object->get_wcs_coord( window [, pixels] [, /x] [, /y] [, /lambda] 
 [, /time] )`
 
 # Return value
@@ -23,8 +23,8 @@ keywords set.
 - 5D: No pixels provided, no keywords set (4 x NAXIS1 x NAXIS2 x NAXIS3 x NAZIS4 array)
 
 # Arguments
-## window_index
-The index of the window.
+## window
+The index or name of the window.
 
 # Optional Input
 ## pixels
