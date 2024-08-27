@@ -7,11 +7,11 @@ Returns XCEN in arcsec. This method returns the value of the keyword CRVAL1.
 XCEN is the coordinate of the pixel in the middle of the detector.
 
 # Syntax
-`xcen = spice_object->get_xcen( window_index )`
+`xcen = spice_object->get_xcen( window )`
 
 # Return Value
 Float array, coordinate in arcsec.
 
 # Arguments
-## window_index
-The index of the window.
+## window
+The index or name of the window.
