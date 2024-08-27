@@ -3,14 +3,14 @@ Source code: [SPICE_DATA::check_extension_index](https://github.com/ITA-Solar/so
 Class: [[SPICE_DATA|SPICE_DATA]]
 
 # Description
-Checks whether a given extension index is valid.
+Checks whether a given extension index or name is valid.
 
 # Syntax
-`result = spice_object->check_extension_index( extension_index )`
+`result = spice_object->check_extension_index( extension )`
 
 # Return value
-This function returns either a boolean. True if input is a valid extension index.
+This function returns either a boolean. True if input is a valid extension index or name.
 
 # Arguments
-## extension_index
-The index of the extension.
+## extension
+The index or name of the extension.
