@@ -3,16 +3,16 @@ Source code: [SPICE_DATA::get_number_y_pixels](https://github.com/ITA-Solar/solo
 Class: [[SPICE_DATA| SPICE_DATA]]
 
 # Description
-Returns the number of pixels in y in the window, or if window_index
+Returns the number of pixels in y in the window(s), or if WINDOW
 is not provided, a vector containing the numbers of pixels in y
 for each window
 
 # Syntax
-`n_exp = spice_object->get_number_y_pixels( [window_index] )`
+`n_pix_y = spice_object->get_number_y_pixels( [window] )`
 
 # Return Value
 Number or number array.
 
 # Arguments
-## window_index
-Optional. Scalar index of a window. 
+## window
+Optional. Scalar or vector of indices or names of a windows. 
