@@ -7,14 +7,14 @@ Returns a vector containing the coordinates (wavelength) for each pixel
 in the third dimension, either the actual size of the selected window or the full CCD size.
 
 # Syntax
-`lambda_coords = spice_object->get_lambda_vector( window_index [, /full_ccd] )`
+`lambda_coords = spice_object->get_lambda_vector( window [, /full_ccd] )`
 
 # Return Value
 Float array, coordinates in nm.
 
 # Arguments
-## window_index
-The index of the window.
+## window
+The index or name of the window.
 
 # Keywords
 ## full_ccd
