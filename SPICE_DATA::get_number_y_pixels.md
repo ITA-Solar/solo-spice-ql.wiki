@@ -4,7 +4,7 @@ Class: [[SPICE_DATA| SPICE_DATA]]
 
 # Description
 Returns the number of pixels in y in the window(s), or if WINDOW
-is not provided, a vector containing the numbers of pixels in y
+is not provided, a vector containing the numbers of pixels in y direction
 for each window
 
 # Syntax
