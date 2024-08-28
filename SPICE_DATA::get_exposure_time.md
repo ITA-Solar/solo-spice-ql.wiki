@@ -7,11 +7,11 @@ This method returns the exposure time of the given window per exposure, taken fr
 keyword 'XPOSURE'.
 
 # Syntax
-`unit = spice_object->get_exposure_time()`
+`unit = spice_object->get_exposure_time( window )`
 
 # Return Value
 Returns a number, the exposure time.
 
 # Arguments
-## window_index
-The index of the window.
+## window
+The index or name of the window.
