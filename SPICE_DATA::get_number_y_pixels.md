@@ -15,4 +15,4 @@ Number or number array.
 
 # Arguments
 ## window
-Optional. Scalar or vector of indices or names of a windows. 
+Optional. The index or name of a window.
