@@ -9,15 +9,15 @@ and adds fit components to the analysis structure. After exiting xcfit_block
 by using the 'Exit' button, the routine returns the analysis structure.
 
 # Syntax
-`ana = spice_object->xcfit_block( [window_index] [velocity=velocity] [, /position] 
+`ana = spice_object->xcfit_block( window [velocity=velocity] [, /position] 
 [, /no_masking] [, /approximated_slit] )`
 
 # Return Value
 An analysis structure, which contains handles to the different data cubes, see also documentation of cfit, xcfit, cfit_block and xcfit_block.
 
 # Arguments
-## window_index
-A scalar integer, giving the index of the window to be analysed. Default is 0.
+## window
+A scalar integer or string, giving the index or name of the window to be analysed.
 
 # Keywords
 ## VELOCITY
