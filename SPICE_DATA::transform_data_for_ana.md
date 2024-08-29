@@ -7,7 +7,7 @@ This procedure transforms the data of a chosen window, so that it can be used
 in CFIT_BLOCK and XCFIT_BLOCK.
 
 # Syntax
-`spice_object->transform_data_for_ana, window_index [, /no_masking] [, /approximated_slit] [, /debug_plot] 
+`spice_object->transform_data_for_ana, window [, /no_masking] [, /approximated_slit] [, /debug_plot] 
 [, DATA=DATA] [, LAMBDA=LAMBDA] [, WEIGHTS=WEIGHTS] [, MISSING=MISSING]`
 
 # Optional Output
@@ -23,8 +23,8 @@ and parameter values at points where the fit has been
 declared as "FAILED". This is set to -1000.0 for now, because cfit_block does not handle NAN.
 
 # Arguments
-## window_index
-The index of the desired window, default is 0.
+## window
+The index or name of the desired window.
 
 # Keywords
 ## no_masking
