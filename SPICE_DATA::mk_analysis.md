@@ -8,15 +8,15 @@ in CFIT_BLOCK and XCFIT_BLOCK. Fit components are estimated and added to ANA.
 Calls [[SPICE_DATA::transform_data_for_ana|SPICE_DATA::transform_data_for_ana]].
 
 # Syntax
-`ana = spice_object->mk_analysis( window_index [, /no_masking] [, /approximated_slit] [, /init_all_cubes] 
+`ana = spice_object->mk_analysis( window [, /no_masking] [, /approximated_slit] [, /init_all_cubes] 
 [, /position] [, velocity=velocity] [, /no_line_list] [, /debug_plot] )`
 
 # Return Value
 This procedure returns an ANA structure, which can be used in CFIT_BLOCK and XCFIT_BLOCK.
 
 # Arguments
-## window_index
-The index of the desired window, default is 0.
+## window
+The index or name of the desired window.
 
 # Keywords
 ## init_all_cubes
