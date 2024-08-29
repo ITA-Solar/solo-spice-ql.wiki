@@ -12,7 +12,7 @@ The array is also transposed, so that it can be directly plotted, i.e.
 array = [lambda, instrument-Y].
 
 # Syntax
-`image = spice_object->get_one_image( window_index, exposure_index, [, /noscale] [, /debin] 
+`image = spice_object->get_one_image( window, exposure_index, [, /noscale] [, /debin] 
 [, /no_masking] [, /approximated_slit] )`
 
 # Return Value
@@ -20,8 +20,8 @@ Returns a transposed 2D subset of the data from the specified window
 and exposure (array = [lambda, instrument-Y]).
 
 # Arguments
-## window_index
-A scalar integer giving the index of the window to be returned.
+## window
+A scalar integer or string giving the index or name of the window to be returned.
 ## exposure_index
 The index of the desired exposure.
 
