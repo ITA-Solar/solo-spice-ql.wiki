@@ -3,26 +3,21 @@ Source code: [SPICE_DATA::get_window_data](https://github.com/ITA-Solar/solo-spi
 Class: [[SPICE_DATA| SPICE_DATA]]
 
 # Description
-This method returns the data of the specified window. If 'noload' keyword is set, 
-the function returns a link to the array in the file, otherwise a copy of the array. 
-Pixels below and above the slit are set to NaN in the returned array, except if 
-either 'noload' or 'no_masking' is set.
+This method returns the data of the specified window.
+Pixels below and above the slit are set to NaN in the returned array, except if 'no_masking' is set.
 
 # Syntax
-`data = spice_object->get_window_data( window_index [, /noload] [, /noscale] [, /no_masking] 
-[, /approximated_slit] [, /debug_plot] )`
+`data = spice_object->get_window_data( window [, /noscale] [, /no_masking] 
+[, /approximated_slit] [, /debug_plot] [, max_saturation_fraction=max_saturation_fraction] )`
 
 # Return Value
-Returns either the data of the window as an array or a link to the data.
+Returns the data of the window as an array.
 
 # Arguments
-## window_index
-The index of the desired window.
+## window
+The index or name of the desired window.
 
 # Keywords
-## noload
-If set, the data is NOT read from the file and returned as an array, 
-instead a link to the data is returned.
 ## noscale
 If present and non-zero, then the output data will not be
 scaled using the optional BSCALE and BZERO keywords in the 
