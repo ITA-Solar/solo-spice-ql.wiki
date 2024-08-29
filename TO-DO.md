@@ -14,7 +14,7 @@
 
 
 # Level 3 creation (PRIORITY)
-- [ ] Do NOT assume extension number, always check extension name
+- [x] Do NOT assume extension number, always check extension name
 - [ ] add keyword output_filename
   - [x] added instead keyword top_dir. I do not want to change the filenames if possible
 - [ ] line fitting:
