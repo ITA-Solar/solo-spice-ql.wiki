@@ -19,7 +19,7 @@ if they contain non-default values.
 
 # Syntax
 ```
-l3_filename = spice_object->create_l3_file( [window_index] [, /no_masking] [, /approximated_slit]  
+l3_filename = spice_object->create_l3_file( [window] [, /no_masking] [, /approximated_slit]  
     [, /no_fitting] [, /no_widget] [, /no_xcfit_block] [, /position] [, velocity=velocity] 
     [, /no_line_list] [, force_version=force_version] 
     [, top_dir=top_dir] [, path_index=path_index] [, /save_not] 
@@ -35,8 +35,8 @@ The path and name of the Level 3 FITS file. And a level 3 FITS file,
 saved to directory $SPICE_DATA/user/level3/ .
 
 # Arguments
-## window_index
-A scalar integer or an array of integers, giving the index/indices of the window(s) 
+## window
+A scalar or an array of integers or strings, giving the indices or names of the window(s) 
 to be analysed. Default is all windows if this is input is not provided.
 
 # Optional inputs
