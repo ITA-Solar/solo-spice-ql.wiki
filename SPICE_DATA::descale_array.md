@@ -8,7 +8,7 @@ If you get the data from this object via get_window_data() while
 setting the keyword 'noload', you will have to call this method yourself.
 
 # Syntax
-`array = spice_object->descale_array( array, window_index )`
+`array = spice_object->descale_array( array, window )`
 
 # Return Value
 Returns the descaled array (=array * bscale + bzero).
@@ -16,5 +16,5 @@ Returns the descaled array (=array * bscale + bzero).
 # Arguments
 ## array
 A numeric array, which is returned by [[SPICE_DATA::get_window_data|SPICE_DATA::get_window_data]].
-## window_index
-The index of the window this array belongs to.
+## window
+The index or name of the window this array belongs to.
