@@ -35,6 +35,14 @@ dumbbell extension or if NOLOAD has been set.
 If set, routine uses a fixed (conservative) value for the slit range, 
 i.e. does not estimate the slit length based on the position of the dumbbells.
 The keyword is ignored if NO_MASKING is set.
+## max_saturation_fraction
+Pixels with a contribution fraction from saturated L1 pixels above this limit 
+are set to nan. Default is 0, i.e. all pixels influenced by saturated pixels are nan. 
+Pixels with a saturation fraction below this limit are set to the value calculated by 
+spice_prep when setting saturated L1 pixels to 0 before the geometrical correction, 
+and then correcting for the filling factor by upscaling the L2 pixel value to 
+value /= (1-fraction). The coordinates of pixels influenced by saturated and the
+corresponding upscaled values are stored in a pixel list binary table extension SATPIXLIST(...) 
 ## debug_plot
 If set, make plots to illustrate which part of the window is being masked.
 This keyword is ignored if NO_MASKING is set.
