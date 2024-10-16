@@ -26,3 +26,8 @@ Some notes:
 
 - "control" : "upper" ( instead of "lower" as is default in the plugin )
   I think this makes the code more readable. Otherwise we would have only lower letters and no upper letters at all.
+
+
+### Task formatting
+may use upper?
+check out. not possible to change in settings, possibly somewhere in json file?
