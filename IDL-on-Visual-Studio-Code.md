@@ -22,10 +22,13 @@ except for 'control', which I would set to 'Upper'.
 Some notes:
 
 - "methods": "dots" ( instead of "arrow" )
-  this is new (at least for me) and I was, at first, unsure and thought that the arrow indicates clearer that we want a method from a class and not a value from a structure. But the "dot" is much easier to write and in the context, it's clear whether we deal with a class/object or a structure.
+  
+The dot instead of the arrow is new (at least for me) and I was, at first, unsure and thought that the arrow indicates clearer that we want a method from a class and not a value from a structure. But the "dot" is much easier to write and in the context, it's clear whether we deal with a class/object or a structure. So I think we should go with the 'modern' format.
 
 - "control": "upper" ( instead of "lower" as is the default in the plugin )
-  I think this makes the code more readable. Otherwise, we would have only lower letters and no upper letters at all.
+
+This parameter governs the look of 'control' elements, such as PRO, FUNCTION, END, IF, FOR.  
+I think using uppercase letters for these elements makes the code more readable. Otherwise, we would have only lower letters and no upper letters in the whole code.
 
 
 ### Task formatting
