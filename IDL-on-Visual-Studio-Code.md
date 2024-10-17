@@ -76,4 +76,6 @@ I think that we should use Visual Studio Code together with the IDL plugin so th
 
 Everyone should then enable format on save and use the same configuration.
 
+The switch should be done in a separate git branch, with no other changes involved. The amount of work is not that huge, it consists mainly of opening and saving all files that should be formatted.
+
 # Auto documentation
