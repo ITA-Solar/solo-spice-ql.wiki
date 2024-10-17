@@ -30,3 +30,8 @@ The dot instead of the arrow is new (at least for me) and I was, at first, unsur
 This parameter governs the look of 'control' elements, such as PRO, FUNCTION, END, IF, FOR.  
 I think using uppercase letters for these elements makes the code more readable. Otherwise, we would have only lower letters and no upper letters in the whole code.
 
+## Conclusion
+
+I think that we should use Visual Studio Code together with the IDL plugin so that we can make use of the auto-formatter and possibly the GitHub copilot plugin. Furthermore, Visual Studio Code seems to be a good and widely used editor.
+
+# Auto documentation
