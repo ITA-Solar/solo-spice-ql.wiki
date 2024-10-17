@@ -25,7 +25,9 @@ Some notes:
 
 ```
 a = object.MyMethod(b)
+```
 vs.
+```
 a = object->MyMethod(b)
 ```
 
