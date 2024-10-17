@@ -9,11 +9,11 @@ If we want to use autoformatting of the code, it makes sense to allow the plugin
 https://interactive-data-language.github.io/vscode-idl/code-comments/formatting/setup.html
 
 It is possible to disable the 'format-on-save' feature. At the developers' request, a button does the formatting.
-However, then the code won't always be consistently formatted.
+However, then the code won't always be formatted.
 
 ## Formatting configuration
 
-I would keep the default values for the formatter as given here:
+I would keep the default values for the formatting as given here:
 
 https://interactive-data-language.github.io/vscode-idl/code-comments/formatting/configuration.html
 
@@ -21,11 +21,11 @@ except for 'control', which I would set to 'Upper'.
 
 Some notes:
 
-- "methods" : "dots" ( instead of "arrow" )
-  this is new (at least for me) and I was first unsure, and thought that the arrow indicates clearer that we want a method from a class, and not a value from a structure. But then, first the "dot" is much easier to write and in the context it's clear whether we deal with a class/pbject or a structure.
+- "methods": "dots" ( instead of "arrow" )
+  this is new (at least for me) and I was, at first, unsure and thought that the arrow indicates clearer that we want a method from a class and not a value from a structure. But the "dot" is much easier to write and in the context, it's clear whether we deal with a class/object or a structure.
 
-- "control" : "upper" ( instead of "lower" as is default in the plugin )
-  I think this makes the code more readable. Otherwise we would have only lower letters and no upper letters at all.
+- "control": "upper" ( instead of "lower" as is the default in the plugin )
+  I think this makes the code more readable. Otherwise, we would have only lower letters and no upper letters at all.
 
 
 ### Task formatting
