@@ -30,7 +30,3 @@ The dot instead of the arrow is new (at least for me) and I was, at first, unsur
 This parameter governs the look of 'control' elements, such as PRO, FUNCTION, END, IF, FOR.  
 I think using uppercase letters for these elements makes the code more readable. Otherwise, we would have only lower letters and no upper letters in the whole code.
 
-
-### Task formatting
-may use upper?
-check out. not possible to change in settings, possibly somewhere in json file?
