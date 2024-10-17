@@ -74,4 +74,6 @@ I think using uppercase letters for these elements makes the code more readable.
 
 I think that we should use Visual Studio Code together with the IDL plugin so that we can make use of the auto-formatter and possibly the GitHub copilot plugin. Furthermore, Visual Studio Code seems to be a good and widely used editor.
 
+Everyone should then enable format on save and use the same configuration.
+
 # Auto documentation
