@@ -21,7 +21,7 @@ except for 'control', which I would set to 'Upper'.
 
 Some notes:
 
-- "methods": "dots" ( instead of "arrow" )
+- "methods": "dots" ( instead of "arrow", the old style )
   
 The dot instead of the arrow is new (at least for me) and I was, at first, unsure and thought that the arrow indicates clearer that we want a method from a class and not a value from a structure. But the "dot" is much easier to write and in the context, it's clear whether we deal with a class/object or a structure. So I think we should go with the 'modern' format.
 
