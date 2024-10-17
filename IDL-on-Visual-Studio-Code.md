@@ -33,6 +33,38 @@ The dot instead of the arrow is new (at least for me) and I was, at first, unsur
 
 - "control": "upper" ( instead of "lower" as is the default in the plugin )
 
+```
+FUNCTION test_format_func, input1, asdf = asdf
+  COMPILE_OPT IDL2
+
+  IF keyword_set(asdf) THEN help, input1
+
+  result = 0
+  FOR j = 0, n_elements(input1) - 1 DO BEGIN
+    result += j
+  ENDFOR
+
+  return, result
+END
+```
+
+vs.
+
+```
+function test_format_func, input1, asdf = asdf
+  compile_opt idl2
+
+  if keyword_set(asdf) then help, input1
+
+  result = 0
+  for j = 0, n_elements(input1) - 1 do begin
+    result += j
+  endfor
+
+  return, result
+end
+```
+
 This parameter governs the look of 'control' elements, such as PRO, FUNCTION, END, IF, FOR.  
 I think using uppercase letters for these elements makes the code more readable. Otherwise, we would have only lower letters and no upper letters in the whole code.
 
