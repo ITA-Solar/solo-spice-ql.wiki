@@ -93,11 +93,12 @@ This is by default disabled. And it can only be toggled on/off, there are no con
 - The documentation is formatted in a (semi-)consistent way. Only semi because user-define paragraphs are not ordered.
 - In Visual Studio Code this formatting leads to better coloring of the documentation, thus better readability.
 - VScode shows info about input arguments and keywords when hovering over them, also within the procedure.
+- Might be a good idea to check the documentation anyway
 
 ## Cons
 
 - A lot of the solarsoft code already has a relatively consistent format for the documentation. But definitely not all of them.
-- It would be quite **a lot of work** to integrate the current documentation into the new automatic one. Somebody would have to look at all the procedures and functions and make adjustments. I.e.
+- It would be quite `**a lot of work**` to integrate the current documentation into the new automatic one. Somebody would have to look at all the procedures and functions and make adjustments. I.e.
   - Copy content of arguments and keywords to proper place
   - Reformat the user defined paragraph
   - Order the user define paragraph
