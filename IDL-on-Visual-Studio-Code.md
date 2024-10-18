@@ -118,4 +118,4 @@ After AutoDoc:
 
 These two documentations would have to be integrated by hand, and it would look something like this in the end:
 
-![spice_ingest docu after autodoc and after manual editing](https://github.com/user-attachments/assets/29ebc770-d230-4a78-a9cc-5dac5e764701)
+![spice_ingest docu after autodoc and after manual editing](https://github.com/user-attachments/assets/b987fab5-75e6-4693-9d8c-19e23634075f)
