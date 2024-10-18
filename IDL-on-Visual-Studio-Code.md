@@ -78,4 +78,29 @@ Everyone should then enable format on save and use the same configuration.
 
 The switch should be done in a separate git branch, with no other changes involved. The amount of work is not that huge, it consists mainly of opening and saving all files that should be formatted.
 
+
 # Auto documentation
+
+The plugin also has the feature to auto-correct and -create the documentation.
+
+https://interactive-data-language.github.io/vscode-idl/code-comments/auto_doc.html
+
+This is by default disabled. And it can only be toggled on/off, there are no configuration parameters (yet?).
+
+## Pro
+
+- All input arguments and keywords are automatically added to the documentation, with a generic text. I like this, so it's easy to see when a (new) input argument is not described in the document.
+- The documentation is formatted in a (semi-)consistent way. Only semi because user-define paragraphs are not ordered.
+- In Visual Studio Code this formatting leads to better coloring of the documentation, thus better readability.
+
+## Cons
+
+- A lot of the solarsoft code already has a relatively consistent format for the documentation. But definitely not all of them.
+- It would be quite a lot of work to integrate the current documentation into the new automatic one. Somebody would have to look at all the procedures and functions and make adjustments. I.e.
+  - Copy content of arguments and keywords to proper place
+  - Reformat the user defined paragraph
+  - Order the user define paragraph
+  - Add missing descriptions of input
+
+E.g.
+![Screenshot 2024-10-18 at 14 11 32](https://github.com/user-attachments/assets/ff68f5ee-4015-4d73-b87c-c3cd01f6e736)
