@@ -90,7 +90,7 @@ This is by default disabled. And it can only be toggled on/off, there are no con
 ## Pro
 
 - All input arguments and keywords are automatically added to the documentation, with a generic text. I like this, so it's easy to see when a (new) input argument is not described in the document.
-- The documentation is formatted in a (semi-)consistent way. Only semi because user-define paragraphs are not ordered.
+- The documentation is formatted in a (semi-)consistent way. Only semi because user-defined paragraphs are not ordered.
 - In Visual Studio Code this formatting leads to better coloring of the documentation, thus better readability.
 - VScode shows info about input arguments and keywords when hovering over them, also within the procedure.
 - Might be a good idea to check the documentation anyway
@@ -101,7 +101,7 @@ This is by default disabled. And it can only be toggled on/off, there are no con
 - It would be quite `A LOT OF WORK` to integrate the current documentation into the new automatic one. Somebody would have to look at all the procedures and functions and make adjustments. I.e.
   - Copy content of arguments and keywords to proper place
   - Reformat the user defined paragraph
-  - Order the user define paragraph
+  - Order the user defined paragraph
   - Add missing descriptions of input
 - The keywords and arguments are ordered alphabetically, this may affect the readability negatively. I.e. in spice_ingest the keywords were ordered into different paragraphs according to usage ('inputs', 'optional inputs', 'keywords', 'optional outputs'), see example below.
 
