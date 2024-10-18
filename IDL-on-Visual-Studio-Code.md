@@ -92,6 +92,7 @@ This is by default disabled. And it can only be toggled on/off, there are no con
 - All input arguments and keywords are automatically added to the documentation, with a generic text. I like this, so it's easy to see when a (new) input argument is not described in the document.
 - The documentation is formatted in a (semi-)consistent way. Only semi because user-define paragraphs are not ordered.
 - In Visual Studio Code this formatting leads to better coloring of the documentation, thus better readability.
+- VScode shows info about input arguments and keywords when hovering over them, also within the procedure.
 
 ## Cons
 
