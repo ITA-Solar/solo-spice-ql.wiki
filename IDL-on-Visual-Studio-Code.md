@@ -111,5 +111,8 @@ Now:
 
 After AutoDoc:
 
-![Screenshot 2024-10-18 at 14 17 27](https://github.com/user-attachments/assets/3313ef3a-4b51-475b-b725-3f7c6c5db07b)
+![spice_ingest docu after autodoc](https://github.com/user-attachments/assets/3313ef3a-4b51-475b-b725-3f7c6c5db07b)
+
+
+These two documentations would have to be integrated by hand, and it would look something like this in the end:
 
