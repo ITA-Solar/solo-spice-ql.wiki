@@ -102,6 +102,7 @@ This is by default disabled. And it can only be toggled on/off, there are no con
   - Reformat the user defined paragraph
   - Order the user define paragraph
   - Add missing descriptions of input
+- The keywords and arguments are ordered alphabetically, this may affect the readability negatively. I.e. in spice_ingest the keywords were ordered into different paragraphs according to usage ('inputs', 'optional inputs', 'keywords', 'optional outputs'), see example below.
 
 E.g. Documentation of spice_ingest
 
