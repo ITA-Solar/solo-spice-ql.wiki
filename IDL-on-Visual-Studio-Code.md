@@ -98,7 +98,7 @@ This is by default disabled. And it can only be toggled on/off, there are no con
 ## Cons
 
 - A lot of the solarsoft code already has a relatively consistent format for the documentation. But definitely not all of them.
-- It would be quite `**a lot of work**` to integrate the current documentation into the new automatic one. Somebody would have to look at all the procedures and functions and make adjustments. I.e.
+- It would be quite `A LOT OF WORK` to integrate the current documentation into the new automatic one. Somebody would have to look at all the procedures and functions and make adjustments. I.e.
   - Copy content of arguments and keywords to proper place
   - Reformat the user defined paragraph
   - Order the user define paragraph
