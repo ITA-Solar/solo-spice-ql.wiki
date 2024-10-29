@@ -120,3 +120,13 @@ After AutoDoc:
 These two documentations would have to be integrated by hand, and it would look something like this in the end:
 
 ![spice_ingest docu after autodoc and after manual editing](https://github.com/user-attachments/assets/b987fab5-75e6-4693-9d8c-19e23634075f)
+
+
+# Error message
+
+'Unable to format code due to syntax error or problem in file'
+
+- spice_fitshead2struct.pro
+- spice_xcfit_block.pro
+- spice_xcfit_block_old_ssw_version.pro
+- 
