@@ -49,6 +49,10 @@ We don't want default values because:
 
 - "autofix": It mainly adds COMPILE_OPT to each function and procedure if not present. If present, it doesn't change anything. If present it adds it with the option IDL2. It also corrects all brackets to square-brackets if it thinks they come after a variable. But this 'variable' may well be a function, but a real variable with the same name exists in the vicinity.
 - "quotes": We don't like strings like 'I don''t like it', instead of "I don't like it"
+- "control": It makes the code more readable if these control commands (IF, FOR, BEGIN, END) are in capital letters. Everything else is already in lower letters.
+- "routines": some routine's definition is written in all capital letters, some not. Now they are all in lower letters.
+
+
 
 except for 'control', which I would set to 'Upper'.
 
