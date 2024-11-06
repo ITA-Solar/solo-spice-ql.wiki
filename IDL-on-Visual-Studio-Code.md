@@ -67,7 +67,10 @@ Stein Vidar plans to rsync those bits of the solarsoft library that we need to a
 
 ## Ignore Problems
 
-There is an option in the idl plugin extension settings (idl.problems.ignoreProblems) where it is possible to add some problems, which should never be reported. There we can add 'no-comp-opt' to get a lot less 'problems'.
+There is an option in the idl plugin extension settings (idl.problems.ignoreProblems) where it is possible to add some problems, which should never be reported. There we can add 
+- no-comp-opt
+
+ to get a lot less 'problems'.
 
 In case you have the SPICE git repository in the IDL path, but outside of solarsoft, then you will get a lot of duplicate error messages. You can turn them off by adding:
 - duplicate-func
