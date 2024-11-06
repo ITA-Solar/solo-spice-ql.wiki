@@ -45,6 +45,10 @@ We decided to use these values:
 }
 ```
 
+We don't want default values because:
+
+- "autofix": alsdkfj
+asdfasdf
 
 except for 'control', which I would set to 'Upper'.
 
