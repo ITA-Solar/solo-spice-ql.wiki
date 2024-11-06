@@ -83,6 +83,13 @@ and possibly also:
 but then you may miss some real duplicates.
 
 
+## Known issues
+
+- spice_xcfit_block.pro and spice_fitshead2struct.pro create error message: 'Unable to format code due to syntax error or problem in file'
+
+I am quite sure this is due to the fact that brackets are used instead of square brackets in many places, mostly in conjunction with size()
+
+
 
 ## Old notes
 
