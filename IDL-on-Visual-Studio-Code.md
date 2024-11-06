@@ -44,7 +44,6 @@ except for those values:
 }
 
 "idl.code.formatting": {
-  "tabWidth": 2,
   "autoFix": false
 }
 ```
