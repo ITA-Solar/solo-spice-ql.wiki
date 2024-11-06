@@ -20,6 +20,36 @@ https://interactive-data-language.github.io/vscode-idl/code-comments/formatting/
 except for those values:
 
 ```
+{
+  "autoFix": false,
+  "autoDoc": false,
+  "styleAndFormat": true,
+  "tabWidth": 2,
+  "style": {
+    "quotes": "single",
+    "methods": "dot",
+    "keywords": "lower",
+    "properties": "camel",
+    "control": "lower",
+    "numbers": "lower",
+    "hex": "lower",
+    "octal": "lower",
+    "binary": "lower",
+    "routines": "match",
+    "routineMethods": "camel",
+    "systemVariables": "lower",
+    "structureNames": "pascal",
+    "localVariables": "match"
+  }
+}
+
+"idl.code.formatting": {
+  "tabWidth": 2,
+  "autoFix": false
+}
+```
+
+```
 "idl.code.formattingStyle": {
   "control": "upper",
   "quotes": "none",
