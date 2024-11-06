@@ -17,6 +17,15 @@ I would keep the default values for the formatting as given here:
 
 https://interactive-data-language.github.io/vscode-idl/code-comments/formatting/configuration.html
 
+```
+"idl.code.formattingStyle": {
+  "control": "upper",
+  "quotes": "none",
+  "routines": "camel"
+}
+```
+
+
 except for 'control', which I would set to 'Upper'.
 
 Some notes:
