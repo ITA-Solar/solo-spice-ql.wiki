@@ -86,3 +86,4 @@ but then you may miss some real duplicates.
 
 ## Old notes
 
+[[IDL-on-Visual-Studio-Code-%E2%80%90-Old-notes]]
