@@ -13,46 +13,35 @@ However, then the code won't always be formatted.
 
 ## Formatting configuration
 
-I would keep the default values for the formatting as given here:
+The description and default values of the formatting configuration can be found here:
 
 https://interactive-data-language.github.io/vscode-idl/code-comments/formatting/configuration.html
 
-except for those values:
+We decided to use these values:
 
 ```
 {
-  "autoFix": false,
   "autoDoc": false,
+  "autoFix": false,    -- NON-DEFAULT --
+  "eol": "lf",
   "styleAndFormat": true,
   "tabWidth": 2,
   "style": {
-    "quotes": "single",
+    "quotes": "none",    -- NON-DEFAULT --
     "methods": "dot",
     "keywords": "lower",
     "properties": "camel",
-    "control": "lower",
+    "control": "upper",    -- NON-DEFAULT --
     "numbers": "lower",
     "hex": "lower",
     "octal": "lower",
     "binary": "lower",
-    "routines": "match",
+    "routines": "camel",    -- NON-DEFAULT --
     "routineMethods": "camel",
     "systemVariables": "lower",
     "structureNames": "pascal",
     "localVariables": "match"
   }
-}
-
-"idl.code.formatting": {
-  "autoFix": false
-}
-```
-
-```
-"idl.code.formattingStyle": {
-  "control": "upper",
-  "quotes": "none",
-  "routines": "camel"
 }
 ```
 
