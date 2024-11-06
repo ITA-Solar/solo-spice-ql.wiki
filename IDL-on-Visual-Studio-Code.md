@@ -53,6 +53,34 @@ We don't want default values because:
 - "routines": some routine's definition is written in all capital letters, some not. Now they are all in lower letters.
 
 
+## Add IDL paths
+
+This option allows to add paths to the IDL path. It is important to include solarsoft to be able to run our software. That also means that these added paths will be parsed, whenever one starts Visual Studio Code. The more files, the longer it takes. So add here only the subdirectories of the solarsoft directory that you need.
+
+E.g. 
+```
+  +/astro/local/opt/solasoft/hinode/eis
+```
+
+Stein Vidar plans to rsync those bits of the solarsoft library that we need to another location. We can then add this location instead.
+
+
+## Ignore Problems
+
+There is an option in the idl plugin extension settings (idl.problems.ignoreProblems) where it is possible to add some problems, which should never be reported. There we can add 'no-comp-opt' to get a lot less 'problems'.
+
+In case you have the SPICE git repository in the IDL path, but outside of solarsoft, then you will get a lot of duplicate error messages. You can turn them off by adding:
+- duplicate-func
+- duplicate-pro
+possibly also:
+- duplicate-func-method
+- duplicate-pro-method
+
+but then you may miss some real duplicates.
+
+
+
+## Old notes
 
 except for 'control', which I would set to 'Upper'.
 
