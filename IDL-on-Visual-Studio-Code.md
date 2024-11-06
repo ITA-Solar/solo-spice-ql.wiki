@@ -75,7 +75,8 @@ There is an option in the idl plugin extension settings (idl.problems.ignoreProb
 In case you have the SPICE git repository in the IDL path, but outside of solarsoft, then you will get a lot of duplicate error messages. You can turn them off by adding:
 - duplicate-func
 - duplicate-pro
-possibly also:
+
+and possibly also:
 - duplicate-func-method
 - duplicate-pro-method
 
