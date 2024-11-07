@@ -1,5 +1,19 @@
 This page describes the settings we want to use for the auto-formatting feature in Visual Studio Code.
 
+- [Code formatting](#code-formatting)
+  * [Setup](#setup)
+  * [Formatting configuration](#formatting-configuration)
+  * [Add IDL paths](#add-idl-paths)
+  * [Ignore Problems](#ignore-problems)
+    + [Ignore specific problems via settings](#ignore-specific-problems-via-settings)
+    + [Ignore all problems of a file](#ignore-all-problems-of-a-file)
+  * [Outcome](#outcome)
+  * [Known issues](#known-issues)
+  * [Old notes](#old-notes)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
+
 # Code formatting
 
 ## Setup
