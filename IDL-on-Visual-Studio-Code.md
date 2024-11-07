@@ -67,6 +67,8 @@ Stein Vidar plans to rsync those bits of the solarsoft library that we need to a
 
 ## Ignore Problems
 
+### Ignore specific problems via settings
+
 There is an option in the idl plugin extension settings (idl.problems.ignoreProblems) where it is possible to add some problems, which should never be reported. There we can add 
 - no-comp-opt
 
@@ -81,6 +83,19 @@ and possibly also:
 - duplicate-pro-method
 
 but then you may miss some real duplicates.
+
+
+### Ignore all problems of a file
+
+One can add a line to a file
+
+```
+; idl-disable
+```
+
+this would disable reporting of any problems within this file.
+
+Stein Vidar will add this line to all files in the synced solarsoft directory.
 
 
 ## Known issues
