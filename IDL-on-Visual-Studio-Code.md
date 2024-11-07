@@ -47,10 +47,10 @@ We decided to use these values:
 
 We don't want default values because:
 
-- "autofix": It mainly adds COMPILE_OPT to each function and procedure if not present. If present, it doesn't change anything. If present it adds it with the option IDL2. It also corrects all brackets to square-brackets if it thinks they come after a variable. But this 'variable' may well be a function, but a real variable with the same name exists in the vicinity.
-- "quotes": We don't like strings like 'I don''t like it', instead of "I don't like it"
+- "autofix": It mainly adds COMPILE_OPT to each function and procedure if not present. If present, it doesn't change anything, i.e. it does NOT add option IDL2. If not present it adds it with the option IDL2. It also corrects all brackets to square-brackets if it thinks they come after a variable. But this 'variable' may well be a function, but a real variable with the same name exists in the vicinity. So manual checking is necessary.
+- "quotes": We don't like strings like 'I don''t like it', instead of "I don't like it", so we leave the quotes as is.
 - "control": It makes the code more readable if these control commands (IF, FOR, BEGIN, END) are in capital letters. Everything else is already in lower letters.
-- "routines": some routine's definition is written in all capital letters, some not. Now they are all in lower letters.
+- "routines": some routine's definition is written in all capital letters, some not. With this option they will be reformatted to lower letter when used in other code.
 
 
 ## Add IDL paths
@@ -87,7 +87,7 @@ but then you may miss some real duplicates.
 
 - spice_xcfit_block.pro and spice_fitshead2struct.pro create error message: 'Unable to format code due to syntax error or problem in file'
 
-I am quite sure this is due to the fact that brackets are used instead of square brackets in many places, mostly in conjunction with size()
+I am quite sure this is due to the fact that brackets are used instead of square brackets in many places, mostly in conjunction with size(). This would need to be fixed manually, but no hurry, since we might want to replace the original files eventually.
 
 
 
