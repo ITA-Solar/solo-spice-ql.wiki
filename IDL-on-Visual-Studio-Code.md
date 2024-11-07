@@ -1,4 +1,4 @@
-This page describes the pros and cons of the IDL plugin's auto-formatting feature in Visual Studio Code.
+This page describes the settings we want to use for the auto-formatting feature in Visual Studio Code.
 
 # Code formatting
 
@@ -96,6 +96,16 @@ One can add a line to a file
 this would disable reporting of any problems within this file.
 
 Stein Vidar will add this line to all files in the synced solarsoft directory.
+
+
+## Outcome
+
+See how the Autoformat would change the code:
+
+[Autoformat-commit](https://github.com/ITA-Solar/solo-spice-ql/commit/b7ade7fde1d7dd3a80389a0e15d8e12171b665c0)
+
+[Autofix-commit](https://github.com/ITA-Solar/solo-spice-ql/commit/03392643fa97feee98e670bffb794bf9205b177a)
+
 
 
 ## Known issues
