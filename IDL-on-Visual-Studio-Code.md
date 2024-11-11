@@ -109,7 +109,9 @@ There is an option in the idl plugin extension settings (`idl.problems.ignorePro
 
  to get a lot less 'problems'.
 
-In case you have the SPICE git repository in the IDL path, but outside of solarsoft, then you will get a lot of duplicate error messages. You can turn them off by adding:
+There is a bug in the IDL extension ([bug report](https://github.com/interactive-data-language/vscode-idl/issues/48). That means some problems are still reported even though we set the line `; idl-disable`, which should suppress all problem reporting. This bug may be resolved in the future. 
+
+Meanwhile you can turn those warnings off by adding:
 - duplicate-func
 - duplicate-pro
 
