@@ -22,6 +22,8 @@ This page describes the settings we want to use for the auto-formatting feature 
 
 - Make sure that format-on-save is enabled ([Setup](#setup))
 - Set the correct values for the settings `idl.code.formatting` and `idl.code.formattingStyle` ([Formatting configuration](#formatting-configuration))
+- Add required solarsoft paths to `idl.IDL.path` ([Add IDL paths](#add-idl-paths))
+
 
 
 ## Setup
