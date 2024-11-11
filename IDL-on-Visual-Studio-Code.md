@@ -132,7 +132,7 @@ One can add a line to a file
 
 this would disable reporting of any problems within this file.
 
-Stein Vidar adds this line to all files in the synced solarsoft directory.
+Stein Vidar adds this line to all files in the synced solarsoft directory. We can turn this script off once this [feature request](https://github.com/interactive-data-language/vscode-idl/issues/46) is resolved.
 
 
 ## Outcome
