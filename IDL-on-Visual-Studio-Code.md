@@ -109,7 +109,7 @@ There is an option in the idl plugin extension settings (`idl.problems.ignorePro
 
  to get a lot less 'problems'.
 
-There is a bug in the IDL extension ([bug report](https://github.com/interactive-data-language/vscode-idl/issues/48). That means some problems are still reported even though we set the line `; idl-disable`, which should suppress all problem reporting. This bug may be resolved in the future. 
+There is a bug in the IDL extension ([bug report](https://github.com/interactive-data-language/vscode-idl/issues/48)). That means some problems are still reported even though we set the line `; idl-disable`, which should suppress all problem reporting. This bug may be resolved in the future. 
 
 Meanwhile you can turn those warnings off by adding:
 - duplicate-func
