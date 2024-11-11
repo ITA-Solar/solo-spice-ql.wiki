@@ -35,6 +35,9 @@ https://interactive-data-language.github.io/vscode-idl/code-comments/formatting/
 It is possible to disable the 'format-on-save' feature. At the developers' request, a button does the formatting.
 However, then the code won't always be formatted.
 
+An IDL-unspecific option for format-on-save exists as well here: `editor.formatOnSave`. Although this doesn't have to enabled when the IDL-specific one is enabled.
+
+
 ## Formatting configuration
 
 The description and default values of the formatting configuration can be found here:
