@@ -71,7 +71,8 @@ We don't want default values because:
 
 This option allows to add paths to the IDL path. It is important to include solarsoft to be able to run our software. That also means that these added paths will be parsed, whenever one starts Visual Studio Code. The more files, the longer it takes. So add here only the subdirectories of the solarsoft directory that you need.
 
-E.g. 
+These are the paths to the synced solarsoft repository, in which Stein Vidar added a line to disable reporting of problems.
+Spice quicklook software is explicitly not included in this list, since when I use and edit it, I have it open in the workspace. The workspace is always parsed and problems are reported.
 ```
 "idl.IDL.path": [
   "+/mn/alruba2/astro/local/opt/solarsoft_vscode/gen/idl",
@@ -84,7 +85,9 @@ E.g.
 ]
 ```
 
-Stein Vidar plans to rsync those bits of the solarsoft library that we need to another location. We can then add this location instead.
+You can also add paths to the IDL_PATH environment variable, for which by default problems are NOT reported. This behaviour can be controlled with this setting: idl.problems.includeProblemsFromIDLPath.
+
+Add environment variables here: idl.IDL.environment
 
 
 ## Ignore Problems
