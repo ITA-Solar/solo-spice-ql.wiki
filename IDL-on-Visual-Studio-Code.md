@@ -114,10 +114,9 @@ There is a bug in the IDL extension ([bug report](https://github.com/interactive
 Meanwhile you can turn those warnings off by adding:
 - duplicate-func
 - duplicate-pro
-
-and possibly also:
 - duplicate-func-method
 - duplicate-pro-method
+- duplicate-struct
 
 but then you may miss some real duplicates.
 
