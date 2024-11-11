@@ -73,7 +73,15 @@ This option allows to add paths to the IDL path. It is important to include sola
 
 E.g. 
 ```
-  +/astro/local/opt/solasoft/hinode/eis
+"idl.IDL.path": [
+  "+/mn/alruba2/astro/local/opt/solarsoft_vscode/gen/idl",
+  "+/mn/alruba2/astro/local/opt/solarsoft_vscode/iris/idl",
+  "+/mn/alruba2/astro/local/opt/solarsoft_vscode/hinode/eis/idl",
+  "+/mn/alruba2/astro/local/opt/solarsoft_vscode/so/gen/idl/sunspice",
+  "+/mn/alruba2/astro/local/opt/solarsoft_vscode/so/spice/idl/pipeline",
+  "+/mn/alruba2/astro/local/opt/solarsoft_vscode/so/spice/idl/planning",
+  "+/mn/alruba2/astro/local/opt/solarsoft_vscode/so/stix/idl"
+]
 ```
 
 Stein Vidar plans to rsync those bits of the solarsoft library that we need to another location. We can then add this location instead.
