@@ -1,6 +1,7 @@
 This page describes the settings we want to use for the auto-formatting feature in Visual Studio Code.
 
 - [Code formatting](#code-formatting)
+  * [In short](#in-short)
   * [Setup](#setup)
   * [Formatting configuration](#formatting-configuration)
   * [Add IDL paths](#add-idl-paths)
@@ -15,6 +16,12 @@ This page describes the settings we want to use for the auto-formatting feature 
 
 
 # Code formatting
+
+
+## In short
+
+- Make sure that format-on-save is enabled ([Setup](#setup))
+
 
 ## Setup
 
