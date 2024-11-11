@@ -120,7 +120,7 @@ One can add a line to a file
 
 this would disable reporting of any problems within this file.
 
-Stein Vidar will add this line to all files in the synced solarsoft directory.
+Stein Vidar adds this line to all files in the synced solarsoft directory.
 
 
 ## Outcome
