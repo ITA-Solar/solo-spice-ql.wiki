@@ -21,6 +21,7 @@ This page describes the settings we want to use for the auto-formatting feature 
 ## In short
 
 - Make sure that format-on-save is enabled ([Setup](#setup))
+- Set the correct values for the settings `idl.code.formatting` and `idl.code.formattingStyle` ([Formatting configuration](#formatting-configuration))
 
 
 ## Setup
@@ -92,16 +93,16 @@ Spice quicklook software is explicitly not included in this list, since when I u
 ]
 ```
 
-You can also add paths to the IDL_PATH environment variable, for which by default problems are NOT reported. This behaviour can be controlled with this setting: idl.problems.includeProblemsFromIDLPath.
+You can also add paths to the IDL_PATH environment variable, for which by default problems are NOT reported. This behaviour can be controlled with this setting: `idl.problems.includeProblemsFromIDLPath`.
 
-Add environment variables here: idl.IDL.environment
+Add environment variables here: `idl.IDL.environment`
 
 
 ## Ignore Problems
 
 ### Ignore specific problems via settings
 
-There is an option in the idl plugin extension settings (idl.problems.ignoreProblems) where it is possible to add some problems, which should never be reported. There we can add 
+There is an option in the idl plugin extension settings (`idl.problems.ignoreProblems`) where it is possible to add some problems, which should never be reported. There we can add 
 - no-comp-opt
 
  to get a lot less 'problems'.
