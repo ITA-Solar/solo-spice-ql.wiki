@@ -120,6 +120,7 @@ Meanwhile you can turn those warnings off by adding:
 - duplicate-func-method
 - duplicate-pro-method
 - duplicate-struct
+- no-idl2
 
 but then you may miss some real duplicates.
 
