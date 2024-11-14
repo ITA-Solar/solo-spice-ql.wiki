@@ -121,6 +121,7 @@ Meanwhile you can turn those warnings off by adding:
 - duplicate-pro-method
 - duplicate-struct
 - no-idl2
+- no-compile-opt
 
 but then you may miss some real duplicates.
 
