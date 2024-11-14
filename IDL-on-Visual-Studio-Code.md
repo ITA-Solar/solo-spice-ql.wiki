@@ -158,4 +158,4 @@ I am quite sure this is due to the fact that brackets are used instead of square
 
 ## Old notes
 
-[[IDL on Visual Studio Code ‐ Old notes]]
+[[Old note
