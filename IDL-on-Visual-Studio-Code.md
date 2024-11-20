@@ -74,6 +74,17 @@ We decided to use these values:
 
 AND you have to do this: 
 
+```
+Selv om jeg setter routines: none virker det som om den i hvert fall av og til oppfører seg som "match", det vil si at den gir store bokstaver når definisjonen har store bokstaver.
+
+Men om man hacker seg inn i settings.json-filen (klikk på svusj-ark-ikonet øvre høyre hjørne, altså
+Screenshot 2024-11-19 at 16.24.26.png
+mens du er i settings), der kan man manuelt skrive dette på riktig sted:
+
+       "routines": "lower"
+
+Da får man en squiggle som klager over ulovlig verdi, og i GUI-settings får man en rød advarsel. Men oppførselen blir som den skal, virker det som!
+```
 
 
 We don't want default values because:
