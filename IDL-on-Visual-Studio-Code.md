@@ -65,7 +65,7 @@ We decided to use these values:
     "binary": "lower",
     "routines": "none",    -- NON-DEFAULT --
     "routineMethods": "none",    -- NON-DEFAULT --
-    "systemVariables": "lower",
+    "systemVariables": "none",    -- NON-DEFAULT --
     "structureNames": "none",    -- NON-DEFAULT --
     "localVariables": "match"
   }
