@@ -56,17 +56,17 @@ We decided to use these values:
   "style": {
     "quotes": "none",    -- NON-DEFAULT --
     "methods": "dot",
-    "keywords": "lower",
-    "properties": "camel",
+    "keywords": "none",    -- NON-DEFAULT --
+    "properties": "none",    -- NON-DEFAULT --
     "control": "upper",    -- NON-DEFAULT --
     "numbers": "lower",
     "hex": "lower",
     "octal": "lower",
     "binary": "lower",
-    "routines": "camel",    -- NON-DEFAULT --
-    "routineMethods": "camel",
+    "routines": "none",    -- NON-DEFAULT --
+    "routineMethods": "none",    -- NON-DEFAULT --
     "systemVariables": "lower",
-    "structureNames": "pascal",
+    "structureNames": "none",    -- NON-DEFAULT --
     "localVariables": "match"
   }
 }
