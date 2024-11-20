@@ -72,6 +72,10 @@ We decided to use these values:
 }
 ```
 
+AND you have to do this: 
+
+
+
 We don't want default values because:
 
 - "autofix": It mainly adds COMPILE_OPT to each function and procedure if not present. If present, it doesn't change anything, i.e. it does NOT add option IDL2. If not present it adds it with the option IDL2. It also corrects all brackets to square-brackets if it thinks they come after a variable. But this 'variable' may well be a function, but a real variable with the same name exists in the vicinity. So manual checking is necessary.
