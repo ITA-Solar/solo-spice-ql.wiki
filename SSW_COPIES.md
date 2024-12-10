@@ -109,6 +109,7 @@ gen/idl/fitting/
   - All necessary restoration of the data is now done in the event loop, when clicks on exit.
   - New keyword IMAGE_DIM.
   - Use DISPLAY_THRESHOLD for sigrange in xtvscale (called from cw_cubeview) instead of histo_opt. Calls sigrange() if DISPLAY_THRESHOLD is greater than zero, and uses 1.0-DISPLAY_THRESHOLD as fraction. Undid most changes in Version 12. SPICE_HISTO_OPT is no longer used. display_xxx cubes removed again.
+  - Changed all brackets to square brackets where necessary.
 
 * **Used in:**
 spice_data__define.pro and spice_data_l3__define.pro and spice_xcontrol_l23.pro
