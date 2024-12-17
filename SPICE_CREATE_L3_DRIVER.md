@@ -20,6 +20,8 @@ This can be in any format accepted by the ANYTIM suite of routines. For example,
 # Optional Input
 ## TIME_END
 This can be in any format accepted by the ANYTIM suite of routines. For example, '1-jan-2010', '2010-01-01 05:00'. This is the end of the time window to be searched.
+## L2_FILES
+Instead of providing a time (range), a list of level 2 files can be provided here.
 ## TOP_DIR
 Top directory in which the SPICE data lies. If not provided the path given in $SPICE_DATA is searched.
 ## PATH_INDEX
@@ -28,6 +30,8 @@ If $SPICE_DATA or TOP_DIR contains multiple paths, then this keyword allows you 
 Set this equal to the initial velocity if you want the line position represented by the velocity relative to a lab wavelength - the lab wavelength is taken from the supplied POSITION, i.e., INT_POS_FWHM(1), which is calculated/estimated within the procedure 'generate_adef'. This input is ignored if /POSITION is set. Default is zero.
 ## IMAGES_TOP_DIR
 Top directory in which to save the level 3 images. The data-tree structure will be appended to this directory. If not provided, the path is the same as the level 3 file, except that the 'level3' part of the path will be replaced by 'images'. This input is ignored, if /CREATE_IMAGES is not set.
+## pipeline_dir
+path to output directory used by the pipeline where L3 file is saved
 
 # Optional Output
 ## COUNT_FILE
@@ -54,6 +58,17 @@ If set, the procedure searches and saves in TOP_DIR/user/ instead of TOP_DIR/.
 If set then the program looks for spice level 2 files recurrently, i.e. in all subdirectories
 ## IGNORE_TIME
 If set, TIME_START and TIME_END are ignored, and all files will be returned. Ignored if NO_TREE_STRUCT is not set. This keyword is used by spice_xfiles, it makes it possible to return all files that are stored locally
+## no_line_list
+If set, then no predefined line list will be used to define gaussian fit components.
+By default, the list returned by the function spice_line_list() will be used.
+
+IMPORTANT NOTE: For now, this keyword is set by default. One has to set it explicitly to zero
+if one wants to use the predefined line list. This implementation may change in the future.
+
+Due to instrument temperature variations the wavelength scale changes significantly during
+the Solar Orbiter orbit, and this variation is not accounted for in L2 files. The wavelength shift is so large
+that using the line list when fitting fails in many cases.
+
 ## no_masking
 If set, then SPICE_DATA::mask_regions_outside_slit will NOT be called on the data. This procedure masks any y regions in a narrow slit data cube that don't contain slit data, i.e. pixels with contributions from parts of the detector that lie above/below the dumbbells, in the gap between the slit ends and the dumbbells, and the dumbbell regions themselves. The masking procedure is not called for wide-slit observations or if window_index corresponds to a regular dumbbell extension.
 ## approximated_slit
@@ -66,11 +81,10 @@ If set, xcfit_block and small window to stopp fitting will not be called.
 If set, xcfit_block will be called, for each data window before saving. This is ignored if NO_WIDGET has been set.
 ## position
 If set, then the line position is NOT represented by the velocity relative to a lab wavelength, but as the wavelength.
-## official_l3dir
-If set, the file will be moved to the directory $SPICE_DATA/level3, the directory for the official level 3 files, instead of $SPICE_DATA/user/level3.
 ## CREATE_IMAGES
 If set, then images from the level 3 data will be created. This will call [[SPICE_CREATE_L3_IMAGES| SPICE_CREATE_L3_IMAGES]].
 ## SEARCH_LEVEL3
 If set, the procedure will search level 3 SPICE FITS files, instead of level 2, and not create level 3 file, but only the images, if CREATE_IMAGES has been set.
 ## NO_OVERWRITE
-If set, then level 3 files won't be regenerated if they already exist.
+Ignored! If set, then level 3 files won't be regenerated if they already exist.
+Contact prits-group@astro.uio.no if you want this keyword to work.
