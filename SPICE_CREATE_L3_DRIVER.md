@@ -1,8 +1,14 @@
 # Description
-This function creates multiple level 3 files and optionally images.
+This function creates multiple level 3 files and optionally images. SPICE_FIND_FILE is used to find all level 2 files that should be used to create level 3 files.
+
+The input can be a time, in which case the closest level 2 file will be used, or the user can provide a time window in which to search for level 2 files. Alternatively, it is possible to provide a list of level 2 files.
+
+The level 3 files will be saved under $SPICE_DATA/user/ or 
+if TOP_DIR is provided under TOP_DIR/user/ or
+if PIPELINE_DIR is provided under PIPELINE_DIR/.
 
 # Syntax
-`spice_create_l3_driver, time_start [, time_end=time_end] [, top_dir=top_dir] [, path_index=path_index] [, count_file=count_file] [, count_seq=count_seq] [, /all] [, /sequence] [, /no_level] [, /no_tree_struct] [, /user_dir] [, search_subdir] [, ignore_time] [, /no_masking] [, /approximated_slit] [, /no_fitting] [, /no_widget] [, /show_xcfit_block] [, /position] [, velocity=velocity] [, /official_l3dir] [, /create_images] [, images_top_dir=images_top_dir] [, files_l3=files_l3] [, /search_level3] [, /no_overwrite]`
+`spice_create_l3_driver, time_start [, time_end=time_end] [, l2_files = l2_files] [, top_dir=top_dir] [, path_index=path_index] [, count_file=count_file] [, count_seq=count_seq] [, /all] [, /sequence] [, /no_level] [, /no_tree_struct] [, /user_dir] [, /search_subdir] [, /ignore_time] [, /no_masking] [, /approximated_slit] [, /no_fitting] [, /no_widget] [, /show_xcfit_block] [, /position] [, velocity=velocity] [, pipeline_dir = pipeline_dir] [, /create_images] [, images_top_dir=images_top_dir] [, files_l3=files_l3] [, /search_level3] [, /no_overwrite]`
 
 # Return value
 This procedure will create SPICE FITS level 3 files and move them to the correct directory. Optionally, it can also create level 3 images.
