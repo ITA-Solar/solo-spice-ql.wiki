@@ -79,6 +79,7 @@ Coming soon:
 
 We defined a SPICE data object, called [[SPICE_DATA|spice_data]], which can be initiated with a SPICE FITS file. This object contains many methods to handle the data and the header contained in the given FITS file. It can be created using this command:
 ```
+IDL> obj = spice_object(spice_file)          ; flexible form, accepts also level 3 files
 IDL> obj = spice_data(spice_file)
 IDL> obj->help
 ```
