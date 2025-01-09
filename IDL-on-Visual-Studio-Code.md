@@ -103,15 +103,17 @@ These are the paths to the synced solarsoft repository, in which Stein Vidar add
 Spice quicklook software is explicitly not included in this list, since when I use and edit it, I have it open in the workspace. The workspace is always parsed and problems are reported.
 ```
 "idl.IDL.path": [
-  "+/mn/alruba2/astro/local/opt/solarsoft_vscode/gen/idl",
-  "+/mn/alruba2/astro/local/opt/solarsoft_vscode/iris/idl",
-  "+/mn/alruba2/astro/local/opt/solarsoft_vscode/hinode/eis/idl",
-  "+/mn/alruba2/astro/local/opt/solarsoft_vscode/so/gen/idl/sunspice",
-  "+/mn/alruba2/astro/local/opt/solarsoft_vscode/so/spice/idl/pipeline",
-  "+/mn/alruba2/astro/local/opt/solarsoft_vscode/so/spice/idl/planning",
-  "+/mn/alruba2/astro/local/opt/solarsoft_vscode/so/stix/idl"
+  "+/Systems/Volumes/Data/mn/stornext/astro/local/opt/solarsoft_vscode/gen/idl",
+  "+/Systems/Volumes/Data/mn/stornext/astro/local/opt/solarsoft_vscode/iris/idl",
+  "+/Systems/Volumes/Data/mn/stornext/astro/local/opt/solarsoft_vscode/hinode/eis/idl",
+  "+/Systems/Volumes/Data/mn/stornext/astro/local/opt/solarsoft_vscode/so/gen/idl/sunspice",
+  "+/Systems/Volumes/Data/mn/stornext/astro/local/opt/solarsoft_vscode/so/spice/idl/pipeline",
+  "+/Systems/Volumes/Data/mn/stornext/astro/local/opt/solarsoft_vscode/so/spice/idl/planning",
+  "+/Systems/Volumes/Data/mn/stornext/astro/local/opt/solarsoft_vscode/so/stix/idl"
 ]
 ```
+
+Note: The use of the actual physical path is advised, instead of using symbolic links. Since there is still a bug in the extenion which handles symbolic links not quite correctly. I.e. you will get unnecessary problem reports.
 
 You can also add paths to the IDL_PATH environment variable, for which by default problems are NOT reported. This behaviour can be controlled with this setting: `idl.problems.includeProblemsFromIDLPath`.
 
