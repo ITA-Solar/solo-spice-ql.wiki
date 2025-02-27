@@ -33,4 +33,5 @@ If this keyword is set, then x, lambda and time provided must be within
 the actual data volume.
 ## full_ccd
 If set, a vector of size CCD-size[1] is returned with coordinate values
-for the whole detector. The data is then debinned.
+for the whole detector. The data is then debinned. This may give wrong results if
+diff_rot is also set.
