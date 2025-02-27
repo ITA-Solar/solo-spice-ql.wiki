@@ -7,7 +7,7 @@ Returns a vector containing the coordinates (instrument x-direction) for each pi
 in the first dimension.
 
 # Syntax
-`inst_x_coords = spice_object->get_instr_x_vector( window )`
+`inst_x_coords = spice_object->get_instr_x_vector( window [, y=y] [, lambda=lambda] [, time=time] [, /diff_rot] )`
 
 # Return Value
 Float array, coordinates in arcsec.
