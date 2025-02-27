@@ -15,3 +15,16 @@ Float array, coordinates in arcsec.
 # Arguments
 ## window
 The index or name of the window.
+
+# Optional Inputs
+## y
+The index of the y-coordinate of the pixel, default is the middle of the window
+## lambda
+The index of the wavelength coordinate of the pixel, default is the middle of the window
+## time
+The index of the time coordinate of the pixel, default is the middle of the window
+
+# KEYWORDS
+## diff_rot
+If set, applies the differential rotation correction to the x- and y-coordinates
+using spice_diff_rot_coord.
