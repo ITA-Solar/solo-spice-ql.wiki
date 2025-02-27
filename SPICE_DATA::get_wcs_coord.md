@@ -19,8 +19,8 @@ keywords set.
   - 1 pixel provided, no keywords set (4-element vector)
   - Several (n) pixels provided, one of the keywords set (n-element vector)
 - 2D: Several (n) pixels provided, no keywords set (4 x n array)
-- 4D: No pixels provided, one of the keywords set (NAXIS1 x NAXIS2 x NAXIS3 x NAZIS4 array)
-- 5D: No pixels provided, no keywords set (4 x NAXIS1 x NAXIS2 x NAXIS3 x NAZIS4 array)
+- 4D: No pixels provided, one of the keywords set (NAXIS1 x NAXIS2 x NAXIS3 x NAXIS4 array)
+- 5D: No pixels provided, no keywords set (4 x NAXIS1 x NAXIS2 x NAXIS3 x NAXIS4 array)
 
 # Arguments
 ## window
