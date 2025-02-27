@@ -28,3 +28,6 @@ The index of the time coordinate of the pixel, default is the middle of the wind
 ## diff_rot
 If set, applies the differential rotation correction to the x- and y-coordinates
 using spice_diff_rot_coord.
+If this keyword is set, then y, lambda and time provided must be within
+the actual data volume.
+
