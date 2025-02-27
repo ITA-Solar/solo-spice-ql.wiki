@@ -9,7 +9,7 @@ for all dimensions or just the one specified.
 
 # Syntax
 `coords = spice_object->get_wcs_coord( window [, pixels] [, /x] [, /y] [, /lambda] 
-[, /time] )`
+[, /time] [, /diff_rot] )`
 
 # Return value
 This function returns either a number or a number array, depending on input and 
@@ -42,3 +42,8 @@ If set, only coordinates of the second dimension (y-direction) are returned.
 If set, only coordinates of the third dimension (wavelength) are returned.
 ## time
 If set, only coordinates of the fourth dimension (time) are returned.
+## diff_rot
+If set, applies the differential rotation correction to the x- and y-coordinates
+using spice_diff_rot_coord.
+If this keyword is set, then all pixels provided in the pixels array must be within
+the actual data volume. Floating point indices may give wrong results.
