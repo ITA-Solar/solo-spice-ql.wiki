@@ -73,14 +73,22 @@ A pointer array of Data Arrays or a data array. Up to 7-dimensional. Absorbed di
 along the first dimension. If these data arrays are provided, they will be saved into the XDIM1 extensions instead of INPUT_DATA.
 One data array per ANA provided. Can be a data array, if only one ANA is provided.
 
-## data_id
-A string vector of same length as 'ana', or if 'ana' is not provided scalar string. These strings are used to identify the data, i.e. they will be used in the extension names of the FITS file. Each dataset will get 7 extensions, which all have the same ID, but the extension name will be 'data_id'+' '+extension_type (='results', 'data', 'lambda', 'residuals', 'weights', 'includes', 'constants'). Default is the dataset numbers.
+## DATA_ID
+A string vector of same length as 'ana', or if 'ana' is not provided, same number of windows provided.
+These strings are used to identify the data, i.e. they will
+be used in the extension names of the FITS file. Each dataset will get up to
+6 extensions, which all have the same ID, but the extension name will be
+'data_id'+' '+extension_type (='results', 'data', 'xdim1', 'weights', 'includes', 'constants').
+Default is the value of the keyword 'EXTNAME' from HEADER_INPUT_DATA. If this is provided then the data extension
+will have this EXTNAME (without 'data') as its extension name.
+If this is not provided then default is the dataset indices.
 
 ## EXT_DATA_PATH
 A string array or a string. This contains the relative path to the external extension, which contains
 the data cube. If this is provided the data is not saved in the new FITS file, but the header is.
 The header keyword DATAEXT in the headers will get EXT_DATA_PATH as a prefix to point to the external extension.
-See also Appendix VII aobut External Extensions in https://arxiv.org/abs/2011.12139
+See also Appendix VII about External Extensions in  https://solarnet-metadata.readthedocs.io/en/v3.0.0/generated/appendix-7.html or https://arxiv.org/abs/2011.12139
+
 ## LEVEL
 Number or string. The data level. If not provided this keyword will not be in the header.
 ## VERSION
