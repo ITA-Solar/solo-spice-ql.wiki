@@ -81,7 +81,7 @@ be used in the extension names of the FITS file. Each dataset will get up to
 'data_id'+' '+extension_type (='results', 'data', 'xdim1', 'weights', 'includes', 'constants').
 Default is the value of the keyword 'EXTNAME' from HEADER_INPUT_DATA. If this is provided then the data extension
 will have this EXTNAME (without 'data') as its extension name.
-If this is not provided then default is the dataset indices.
+If this is not provided then default is the window index.
 
 ## EXT_DATA_PATH
 A string array or a string. This contains the relative path to the external extension, which contains
