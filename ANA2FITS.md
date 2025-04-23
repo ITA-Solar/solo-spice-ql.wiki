@@ -10,7 +10,7 @@ The structure and keywords will be the same as a [[SPICE level 3 FITS file|Level
 # Syntax
 ```
 ana2fits, ana, filepath_out=filepath_out, TYPE_XDIM1=TYPE_XDIM1 [, data_id=data_id] [n_windows=n_windows] [, winno=winno]
-  [, EXT_DATA_PATH=EXT_DATA_PATH]
+  [, DATA_EXT_PATH=DATA_EXT_PATH]
   [, /IS_EXTENSION] [, LEVEL=LEVEL] [, VERSION=VERSION] [, CREATOR=CREATOR]
   [, PROC_STEPS=PROC_STEPS] [, PROJ_KEYWORDS=PROJ_KEYWORDS]
   [, XDIM1=XDIM1] [, INPUT_DATA=INPUT_DATA] [, FIT=FIT]
@@ -83,10 +83,10 @@ Default is the value of the keyword 'EXTNAME' from HEADER_INPUT_DATA. If this is
 will have this EXTNAME (without 'data') as its extension name.
 If this is not provided then default is the window index.
 
-## EXT_DATA_PATH
+## DATA_EXT_PATH
 A string array or a string. This contains the relative path to the external extension, which contains
 the data cube. If this is provided the data is not saved in the new FITS file, but the header is.
-The header keyword DATAEXT in the headers will get EXT_DATA_PATH as a prefix to point to the external extension.
+The header keyword DATAEXT in the headers will get DATA_EXT_PATH as a prefix to point to the external extension.
 See also Appendix VII about External Extensions in  https://solarnet-metadata.readthedocs.io/en/v3.0.0/generated/appendix-7.html or https://arxiv.org/abs/2011.12139
 
 ## LEVEL
