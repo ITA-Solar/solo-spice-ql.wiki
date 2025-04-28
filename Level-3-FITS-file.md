@@ -86,7 +86,7 @@ and the calculated parameters for each pixel are stored in the data cube.
 ### [[Extension 1 - Data|Level-3-FITS-file-:-Extension-1-(Data)]]
 
 This extension contains the original header from the level 2 file. But it does not contain the data cube itself, but rather a link
-to the extension in the level 2 file.
+to the extension in the level 2 file. The data cube may be saved upon request.
 
 ### [[Extension 2 - Lambda|Level-3-FITS-file-:-Extension-2-(Lambda)]]
 
