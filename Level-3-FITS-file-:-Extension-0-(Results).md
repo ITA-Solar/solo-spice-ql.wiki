@@ -41,7 +41,7 @@ Fit parameters include the Chi-squared parameter as the last parameter.
     PARENEXT = Parent filename, including the relative path to it, and the extension name (separated by ;)
 
     RESEXT   = Extension name of results extension
-    DATAEXT  = Extension name of data extension (this is a link to an external extension)
+    DATAEXT  = Extension name of data extension (this is a link to an external extension, if data cube is not saved in this file)
     XDIMXT1  = Extension name of 1st dimension absorbed by analysis
     WGTSEXT  = Extension name of weights extension
     INCLEXT  = Extension name of include extension
