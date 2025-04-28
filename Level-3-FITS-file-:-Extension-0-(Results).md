@@ -38,9 +38,7 @@ Fit parameters include the Chi-squared parameter as the last parameter.
 
     EXTNAME  = Extension name              
     FILENAME = Filename    
-    PGFILENA = Progenitor filename    
-    PARENT   = Parent filename    
-    PGEXTNAM = Extension name in progenitor file      
+    PARENEXT = Parent filename, including the relative path to it, and the extension name (separated by ;)
 
     RESEXT   = Extension name of results extension
     DATAEXT  = Extension name of data extension (this is a link to an external extension)
