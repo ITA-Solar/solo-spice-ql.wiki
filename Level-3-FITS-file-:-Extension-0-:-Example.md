@@ -17,9 +17,10 @@ Description of the level 3 keyword header can be found [[here|Level-3-FITS-file-
       
       EXTNAME = 'O II 718 - Peak results' /  Extension name                           
       FILENAME= 'solo_L3_spice-n-ras_20231006T142008_V02_218103906-017.fits' /  Filena  
-      PGFILENA= 'solo_L2_spice-n-ras_20231006T142008_V05_218103906-017.fits' /  Progen  
-      PARENT  = 'solo_L2_spice-n-ras_20231006T142008_V05_218103906-017.fits' /  Parent  
-      PGEXTNAM= 'O II 718 - Peak'    /  Extension name in progenitor file             
+
+      PARENEXT= '../../../../level2/2024/01/01/solo_L2_spice-n-ras_20231006T142008_Vs&'
+      CONTINUE  '05_218103906-017.fit;O II 718 - Peak&' / Parent filename and
+      CONTINUE  '' / path;extension name  
       RESEXT  = 'O II 718 - Peak results' /  Extension name of results                
       DATAEXT = 'solo_L2_spice-n-ras_20231006T142008_V05_218103906-017.fits;O II 718&'  
       CONTINUE  ' - Peak' / Extension name of data                                    
