@@ -27,13 +27,18 @@ ana2fits, ana, filepath_out=filepath_out [, XTYPE1=XTYPE1] [, data_id=data_id] [
 ```
 
 # OUTPUTS:
-This procedure saves one or more ANA structures as FITS files.
+This procedure saves one or more ANA structures into one FITS file.
 
 # Arguments
 ## ana
-The name and path of an ANA file or an ANA object. If this is not provided, then all of the optional inputs must be provided. If more than one ANA should be saved into one FITS file, then 'ana' must be provided as an array of either file paths or objects.
+An ANA object. (see also mk_analysis() documentation)
+If this is not provided, then at the least RESULTS and FIT
+must be provided. If more than one ANA should be saved into one FITS file,
+then 'ana' must be provided as an array of objects.
+
 ## filepath_out
 Full path and filename of the resulting FITS file.
+
 ## TYPE_XDIM1
 CTYPE of the absorbed dimension (e.g. 'WAVE'). A string array, or a scalar, in which case
 the same value will be used for all windows.
