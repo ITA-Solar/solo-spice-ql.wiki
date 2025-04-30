@@ -10,7 +10,7 @@ The structure and keywords will be the same as a [[SPICE level 3 FITS file|Level
 
 # Syntax
 ```
-ana2fits, ana, filepath_out=filepath_out, TYPE_XDIM1=TYPE_XDIM1 [, data_id=data_id] [n_windows=n_windows] [, winno=winno]
+ana2fits, ana, filepath_out=filepath_out [, XTYPE1=XTYPE1] [, data_id=data_id] [n_windows=n_windows] [, winno=winno]
   [, DATA_EXT_PATH=DATA_EXT_PATH]
   [, /IS_EXTENSION] [, LEVEL=LEVEL] [, VERSION=VERSION] [, CREATOR=CREATOR]
   [, PROC_STEPS=PROC_STEPS] [, PROJ_KEYWORDS=PROJ_KEYWORDS]
@@ -19,11 +19,11 @@ ana2fits, ana, filepath_out=filepath_out, TYPE_XDIM1=TYPE_XDIM1 [, data_id=data_
   [, CONST=CONST] [, FILENAME_ANA=FILENAME_ANA] [, DATASOURCE=DATASOURCE]
   [, DEFINITION=DEFINITION] [, MISSING=MISSING] [, LABEL=LABEL] [, HISTORY=HISTORY]
   [, PROGENITOR_DATA=PROGENITOR_DATA] [, HEADER_INPUT_DATA=HEADER_INPUT_DATA]
-  [, /SAVE_XDIM1] [, /NO_SAVE_DATA] [, /PRINT_HEADERS]
+  [, /SAVE_RESIDUALS] [, /SAVE_DATA] [, /PRINT_HEADERS]
   [, /SAVE_NOT]
   [, headers_results=headers_results] [, headers_data=headers_data]
-  [, headers_xdim1=headers_xdim1] [, headers_weights=headers_weights]
-  [, headers_include=headers_include] [, headers_constants=headers_constants]
+  [, headers_weights=headers_weights] [, headers_include=headers_include] 
+  [, headers_constants=headers_constants] [, headers_residuals=headers_residuals]
 ```
 
 # OUTPUTS:
