@@ -12,7 +12,7 @@ The structure and keywords will be the same as a [[SPICE level 3 FITS file|Level
 
 # Syntax
 ```
-ana2fits, ana, filepath_out=filepath_out [, XTYPE1=XTYPE1] [, data_id=data_id] [n_windows=n_windows] [, winno=winno]
+ana2fits, ANA, FILEPATH_OUT=FILEPATH_OUT [, XTYPE1=XTYPE1] [, data_id=data_id] [n_windows=n_windows] [, winno=winno]
   [, DATA_EXT_PATH=DATA_EXT_PATH]
   [, /IS_EXTENSION] [, LEVEL=LEVEL] [, VERSION=VERSION] [, CREATOR=CREATOR]
   [, PROC_STEPS=PROC_STEPS] [, PROJ_KEYWORDS=PROJ_KEYWORDS]
@@ -33,13 +33,13 @@ ana2fits, ana, filepath_out=filepath_out [, XTYPE1=XTYPE1] [, data_id=data_id] [
 This procedure saves one or more ANA structures into one FITS file.
 
 # Arguments
-## ana
+## ANA
 An ANA object. (see also mk_analysis() documentation)
 If this is not provided, then at the least RESULTS and FIT
 must be provided. If more than one ANA should be saved into one FITS file,
 then 'ana' must be provided as an array of objects.
 
-## filepath_out
+## FILEPATH_OUT
 Full path and filename of the resulting FITS file.
 
 
