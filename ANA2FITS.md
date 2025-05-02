@@ -181,11 +181,6 @@ Data Array. Up to 7-dimensional data array, with absorbed dimension (e.g. spectr
 along the first dimension. This is ignored if PROGENITOR_DATA is provided.
 This may also be a pointer array, if more than one window should be saved at a time.
 It must then be of the same size as the RESULT pointer array.
-## XDIM1
-Array of same size as the input data to xcfit_block. It contains the values of the
-absorbed dimension for each point (e.g wavelength).
-This may also be a pointer array, if more than one window should be saved at a time.
-It must then be of the same size as the RESULT pointer array.in the data array.
 ## WEIGHTS
 Weights to use in the fitting process.
 This may also be a pointer array, if more than one window should be saved at a time.
@@ -198,14 +193,20 @@ It must then be of the same size as the RESULT pointer array.
 Array to keep the CONST status of each parameter at each point.
 This may also be a pointer array, if more than one window should be saved at a time.
 It must then be of the same size as the RESULT pointer array.
+## RESIDUAL
+Array to contain the residual. Same size as INPUT_DATA.
+This may also be a pointer array, if more than one window should be saved at a time.
+It must then be of the same size as the RESULT pointer array.
 
 
 - The following optional inputs **WILL BE IGNORED**.
 If 'ANA' is provided, they will be overwritten and can be used as OPTIONAL OUTPUT.
 
-## RESIDUAL
-Array to contain the residual. Same size as INPUT_DATA, this will
-be ignored and not saved into the FITS file.
+## XDIM1
+Array of same size as the input data to xcfit_block. It contains the values of the
+absorbed dimension for each point (e.g wavelength).
+This may also be a pointer array, if more than one window should be saved at a time.
+It must then be of the same size as the RESULT pointer array.in the data array.
 ## FILENAME_ANA
 The filename of the ANA-file.
 ## DATASOURCE
