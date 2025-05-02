@@ -94,7 +94,8 @@ See also Appendix VII about External Extensions in https://solarnet-metadata.rea
 CTYPE of the absorbed dimension. A string array, or a scalar, in which case
 the same value will be used for all windows. The default is 'WAVE' (i.e. wavelength).
 
-## XDIMEN1: The dimension number(s), counting left to right starting with 1, of dimensions
+## XDIMEN1
+The dimension number(s), counting left to right starting with 1, of dimensions
 that was absorbed/removed during the fitting process (for SPICE Level 3 P files XDIMEN1=3).
 An array of integers, or a scalar, in which case the same value will be used for all windows.
 The default is the dimension number that corresponds to XTYPE1 found in HEADER_INPUT_DATA.
@@ -119,28 +120,21 @@ with FITS2ANA. But you may want to have the correct number in the header. The de
 
 # Optional Inputs
 
-## PROGENITOR_DATA
-A pointer array of Data Arrays or a data array. Up to 7-dimensional. Absorbed dimensions (e.g. spectra) does not have to be
-along the first dimension. If these data arrays are provided, they will be saved into the XDIM1 extensions instead of INPUT_DATA.
-One data array per ANA provided. Can be a data array, if only one ANA is provided.
-
 ## DATA_ID
-A string vector of same length as 'ana', or if 'ana' is not provided, same number of windows provided.
+A string vector of the same length as 'ana', or if 'ana' is not provided, the same number of windows provided.
 These strings are used to identify the data, i.e. they will
 be used in the extension names of the FITS file. Each dataset will get up to
 6 extensions, which all have the same ID, but the extension name will be
 'data_id'+' '+extension_type (='results', 'data', 'xdim1', 'weights', 'includes', 'constants').
-Default is the value of the keyword 'EXTNAME' from HEADER_INPUT_DATA. If this is provided then the data extension
+The default is the value of the keyword 'EXTNAME' from HEADER_INPUT_DATA. If this header is provided, then the data extension
 will have this EXTNAME (without 'data') as its extension name.
-If this is not provided then default is the window index.
+If this is not provided, then the default is the window index.
 
-## DATA_EXT_PATH
-A string array or a string. This contains the relative path to the external extension, which contains
-the data cube. If this is provided the data is not saved in the new FITS file, but the header is.
-The header keyword DATAEXT in the headers will get DATA_EXT_PATH as a prefix to point to the external extension.
-See also Appendix VII about External Extensions in  https://solarnet-metadata.readthedocs.io/en/v3.0.0/generated/appendix-7.html or https://arxiv.org/abs/2011.12139
-
-
+## PROGENITOR_DATA
+A pointer array of Data Arrays or a data array. Up to 7-dimensional. Absorbed dimensions (e.g. spectra) does not have to be
+along the first dimension. If these data arrays are provided, they will be saved into the DATA extensions instead of INPUT_DATA
+if the keyword SAVE_DATA is set.
+One data array per ANA provided. Can be a data array if only one ANA is provided.
 
 ## LEVEL
 Number or string. The data level. If not provided this keyword will not be in the header.
