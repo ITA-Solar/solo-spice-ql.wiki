@@ -90,14 +90,35 @@ In case the data cube is not saved into the FITS file, but linked to an external
 point to the external extension.
 See also Appendix VII about External Extensions in https://solarnet-metadata.readthedocs.io/en/latest/generated/appendix-7.html
 
-## TYPE_XDIM1
-CTYPE of the absorbed dimension (e.g. 'WAVE'). A string array, or a scalar, in which case
-the same value will be used for all windows.
+## XTYPE1
+CTYPE of the absorbed dimension. A string array, or a scalar, in which case
+the same value will be used for all windows. The default is 'WAVE' (i.e. wavelength).
+
+## XDIMEN1: The dimension number(s), counting left to right starting with 1, of dimensions
+that was absorbed/removed during the fitting process (for SPICE Level 3 P files XDIMEN1=3).
+An array of integers, or a scalar, in which case the same value will be used for all windows.
+The default is the dimension number that corresponds to XTYPE1 found in HEADER_INPUT_DATA.
 
 ## n_windows
-Total number of windows that will be included in this FITS file. By default, this will be the number of 'ana' structures provided, or 1 in case ana is not provided. But if you call this procedure mutliple times with the same filepath_out and EXTENSION keyword set, the procedure can not know what the final total number of windows will be, and thus the header keyword 'NWIN' in the result extension will have the wrong number. This will cause problems when reading the FITS file with FITS2ANA. It is therefore highly recommended to provide this number, when it is planned to add windows to the FITS file in different sessions.
-## winno
-Window number (starting at 0) of the first 'ana' provided within this study in this FITS file. Default is zero. If you call this procedure mutliple times with the same filepath_out and EXTENSION keyword set, you can define here what the index of the currently provided first 'ana' should be. This will be set in the header keyword 'WINNO' in the result extension. A wrong number in this keyword won't create any problems when reading the FITS file with FITS2ANA.
+Total number of windows that will be included in this FITS file. 
+By default, this will be the number of 'ana' structures or the number of RESULT pointers provided, or 1
+in case RESULT is an array.  
+BUT if you call this procedure multiple times with the same FILEPATH_OUT and IS_EXTENSION keyword set, the procedure can not know
+what the final total number of windows will be, and thus the header keyword 'NWIN' in the result extension
+may have the wrong number. This will NOT cause any problems when reading the FITS file
+with FITS2ANA. But you may want to have the correct number in the header.
+
+## WINNO
+Window number (starting at 0) of the first 'ana' provided within this study in this FITS file.
+If you call this procedure multiple times with the same FILEPATH_OUT and
+IS_EXTENSION keyword set, you can define here what the index of the currently provided
+first 'ana' should be. This will be set in the header keyword 'WINNO' in the result extension.
+A wrong number in this keyword won't create any problems when reading the FITS file
+with FITS2ANA. But you may want to have the correct number in the header. The default is the dataset indices.
+
+
+# Optional Inputs
+
 ## PROGENITOR_DATA
 A pointer array of Data Arrays or a data array. Up to 7-dimensional. Absorbed dimensions (e.g. spectra) does not have to be
 along the first dimension. If these data arrays are provided, they will be saved into the XDIM1 extensions instead of INPUT_DATA.
@@ -120,7 +141,6 @@ The header keyword DATAEXT in the headers will get DATA_EXT_PATH as a prefix to 
 See also Appendix VII about External Extensions in  https://solarnet-metadata.readthedocs.io/en/v3.0.0/generated/appendix-7.html or https://arxiv.org/abs/2011.12139
 
 
-# Optional Inputs
 
 ## LEVEL
 Number or string. The data level. If not provided this keyword will not be in the header.
