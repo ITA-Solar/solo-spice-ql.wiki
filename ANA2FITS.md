@@ -205,8 +205,8 @@ If 'ANA' is provided, they will be overwritten and can be used as OPTIONAL OUTPU
 ## XDIM1
 Array of same size as the input data to xcfit_block. It contains the values of the
 absorbed dimension for each point (e.g wavelength).
-This may also be a pointer array, if more than one window should be saved at a time.
-It must then be of the same size as the RESULT pointer array.in the data array.
+This can be calculated by using
+the WCS structure of the data cube and is thus not saved in the FITS file.
 ## FILENAME_ANA
 The filename of the ANA-file.
 ## DATASOURCE
