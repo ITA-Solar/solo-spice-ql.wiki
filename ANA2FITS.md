@@ -1,5 +1,6 @@
 Source code: [ana2fits.pro](https://github.com/ITA-Solar/solo-spice-ql/blob/develop/utils/ana2fits.pro)
 
+
 # Description
 This procedure saves the content of one or more ANA structures into one FITS file. The FITS file will contain up to 6 extensiona per ANA, where the first contains the results, and the fit components as header keywords. The resulting FITS file can be converted into one or more ANA structures with the procedure [[FITS2ANA|FITS2ANA]].
 
@@ -7,6 +8,7 @@ It is possible to call this procedure multiple times with the same filepath_out,
 See description of N_WINDOWS and WINNO for more details.
 
 The structure and keywords will be the same as a [[SPICE level 3 FITS file|Level-3-FITS-file#structure-of-a-level-3-spice-fits-file]] except that it won't have any of the level 2 keywords.
+
 
 # Syntax
 ```
@@ -26,6 +28,7 @@ ana2fits, ana, filepath_out=filepath_out [, XTYPE1=XTYPE1] [, data_id=data_id] [
   [, headers_constants=headers_constants] [, headers_residuals=headers_residuals]
 ```
 
+
 # OUTPUTS:
 This procedure saves one or more ANA structures into one FITS file.
 
@@ -39,33 +42,39 @@ then 'ana' must be provided as an array of objects.
 ## filepath_out
 Full path and filename of the resulting FITS file.
 
-## TYPE_XDIM1
-CTYPE of the absorbed dimension (e.g. 'WAVE'). A string array, or a scalar, in which case
-the same value will be used for all windows.
 
 # Keywords
 ## IS_EXTENSION
 If set, then the first ANA's result array will be an extension,
 i.e. this should be set if the FITS file already exists and data should be appended.
 If not set, the first ANA's result array will be the primary header.
-## SAVE_XDIM1
-If set, then the XDIM1 cube will be saved into the FITS file. Default is
-not to save it. This cube can be recalculated using the WCS parameters given either
-in HEADER_INPUT_DATA.
+
+## SAVE_DATA
+If set, the data cube is saved into the data extension.
+The default is not to save it and to use the external extension mechanism instead.
+See the description of DATA_EXT_PATH for more details.
 This keyword can also be an array of zeros and ones,
 setting/unsetting this feature separately for each window.
-## NO_SAVE_DATA
-If set, then the data cube is not saved, only the header.
-It is then assumed, that HEADER_INPUT_DATA contains a link to the data.
-This is the same as not providing INPUT_DATA nor PROGENITOR_DATA.
+
+## SAVE_RESIDUALS
+If set, the residuals will be saved into the FITS file. The default is
+not to save it. This cube can be recalculated using the original data and the fit parameter.
+To save the residuals can be useful in case the original data may not be available when reading the file.
 This keyword can also be an array of zeros and ones,
 setting/unsetting this feature separately for each window.
+
 ## PRINT_HEADERS
-If set, then all headers created will be printed to the terminal.
+If set, all headers created will be printed to the terminal.
+
 ## SAVE_NOT
-If set, then the FITS file will not be saved. The optional outputs are created though.
+If set, the FITS file will not be saved. The optional outputs are created though.
+
 
 # Optional Inputs
+## TYPE_XDIM1
+CTYPE of the absorbed dimension (e.g. 'WAVE'). A string array, or a scalar, in which case
+the same value will be used for all windows.
+
 ## n_windows
 Total number of windows that will be included in this FITS file. By default, this will be the number of 'ana' structures provided, or 1 in case ana is not provided. But if you call this procedure mutliple times with the same filepath_out and EXTENSION keyword set, the procedure can not know what the final total number of windows will be, and thus the header keyword 'NWIN' in the result extension will have the wrong number. This will cause problems when reading the FITS file with FITS2ANA. It is therefore highly recommended to provide this number, when it is planned to add windows to the FITS file in different sessions.
 ## winno
