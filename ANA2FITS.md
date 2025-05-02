@@ -81,10 +81,14 @@ They will also be used to recreate the XDIM1 cube.
 This header will be saved into the data extension even if the data is not saved.
 
 ## DATA_EXT_PATH
-A string array or a string. This contains the relative path to the external extension, which contains
-the data cube. If this is provided the data is not saved in the new FITS file, but the header is.
-The header keyword DATAEXT in the headers will get DATA_EXT_PATH as a prefix to point to the external extension.
-See also Appendix VII about External Extensions in  https://solarnet-metadata.readthedocs.io/en/v3.0.0/generated/appendix-7.html or https://arxiv.org/abs/2011.12139
+Required if SAVE_DATA is NOT set, otherwise recommended.  
+A string array or a string. This contains the relative path to and the name of the file that contains
+the original data cube from which the P-level data was calculated.
+The extension name of the original data cube MUST NOT be included. This name will be taken from DATA_ID.
+The path and extension name will be used in the header keyword PARENTXT.
+In case the data cube is not saved into the FITS file, but linked to an external extension, the header keyword DATAEXT in the headers will
+point to the external extension.
+See also Appendix VII about External Extensions in https://solarnet-metadata.readthedocs.io/en/latest/generated/appendix-7.html
 
 ## TYPE_XDIM1
 CTYPE of the absorbed dimension (e.g. 'WAVE'). A string array, or a scalar, in which case
