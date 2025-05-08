@@ -13,7 +13,7 @@ By default, the original data cube is not saved into the level P FITS file, but 
 It is possible to call this procedure multiple times with the same filepath_out. The windows will then be appended to the existing FITS file, if the keyword IS_EXTENSION is set, otherwise the FITS file will be overwritten. However, one needs to **MAKE SURE THAT THE HEADER KEYWORDS "N_WINDOWS" AND "WINNO" ARE CORRECTLY SET.**
 See description of N_WINDOWS and WINNO for more details.
 
-The structure and keywords will be the same as a [[SPICE level 3 FITS file|Level-3-FITS-file#structure-of-a-level-3-spice-fits-file]] except that it won't have any of the level 2 keywords.
+The structure and keywords will be the same as a [[SPICE level 3 FITS file|Level-3-FITS-file#structure-of-a-level-3-spice-fits-file]].
 
 
 # Syntax
