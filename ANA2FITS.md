@@ -4,6 +4,8 @@ Source code: [ana2fits.pro](https://github.com/ITA-Solar/solo-spice-ql/blob/deve
 # Description
 This procedure saves the content of one or more ANA structures into one FITS file. The FITS file will contain up to 6 extensions per ANA, where the first contains the results and the fit components as header keywords. The resulting FITS file can be converted into one or more ANA structures with the procedure [[FITS2ANA|FITS2ANA]].
 
+The input can be either an ANA structure (see also mk_analysis() documentation), or an array of such structures, or the input can be provided as separate data cubes, see this paragraph for more details.
+
 It is possible to call this procedure multiple times with the same filepath_out. The windows will then be appended to the existing FITS file, if the keyword IS_EXTENSION is set, otherwise the FITS file will be overwritten. However, one needs to **MAKE SURE THAT THE HEADER KEYWORDS "N_WINDOWS" AND "WINNO" ARE CORRECTLY SET.**
 See description of N_WINDOWS and WINNO for more details.
 
