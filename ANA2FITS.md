@@ -6,7 +6,7 @@ This procedure saves the content of one or more ANA structures into a [level P F
 
 The input can be either an ANA structure (see also mk_analysis() documentation), or an array of such structures, or the input can be provided as separate data cubes, see [[this paragraph|ANA2FITS#optional-inputsoutputs]] for more details.
 
-It is strongly recommended that the input [[HEADER_INPUT_DATA|ANA2FITS#HEADER_INPUT_DATA]] is provided. Otherwise, when reading
+It is strongly recommended that the input [[HEADER_INPUT_DATA|ANA2FITS#HEADER_INPUT_DATA]] is provided. This is needed to get the WCS parameters of the original data. The WCS is required to recreate the XDIM1 cube, which contains the values of the absorbed dimension (i.e. the wavelength) for each pixel of the data cube. This, in turn, is required for the CFIT routines. Without this cube, any adjustments to the fit components or further fitting won't be possible.
 
 It is possible to call this procedure multiple times with the same filepath_out. The windows will then be appended to the existing FITS file, if the keyword IS_EXTENSION is set, otherwise the FITS file will be overwritten. However, one needs to **MAKE SURE THAT THE HEADER KEYWORDS "N_WINDOWS" AND "WINNO" ARE CORRECTLY SET.**
 See description of N_WINDOWS and WINNO for more details.
