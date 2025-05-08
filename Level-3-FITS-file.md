@@ -76,7 +76,7 @@ Alternatively, you can read a file also with the function [[FITS2ANA|FITS2ANA]] 
 
 # Structure of a level 3 SPICE FITS file
 
-The following links describe the different extensions that may be found in a level 3 file.
+The following links describe the different extensions that may be found in a level P file (SPICE level 3).
 
 ### [[Extension 0 - Results (Fit components and parameters)|Level-3-FITS-file-:-Extension-0-(Results)]]
 
@@ -85,32 +85,31 @@ and the calculated parameters for each pixel are stored in the data cube.
 
 ### [[Extension 1 - Data|Level-3-FITS-file-:-Extension-1-(Data)]]
 
-This extension contains the original header from the level 2 file. But it does not contain the data cube itself, but rather a link
-to the extension in the level 2 file. The data cube may be saved upon request.
+This extension contains the header from the parent file (in SPICE level 2). By default, it does not contain the data cube itself, but rather a link to the extension in the parent file. The data cube may be saved upon request.
 
-### [[Extension 2 - Lambda|Level-3-FITS-file-:-Extension-2-(Lambda)]]
+### [[Extension X - Lambda|Level-3-FITS-file-:-Extension-2-(Lambda)]]
 
 This extension contains a cube with the wavelength of each pixel. This extension IS NOT SAVED, since it can be
-recalculated by using the WCS parameters from the level 2 file. It may be saved upon request.
+recalculated by using the WCS parameters from the header in the DATA extension.
 
-### [[Extension 3 - Weights|Level-3-FITS-file-:-Extension-3-(Weights)]]
+### [[Extension 2 - Weights|Level-3-FITS-file-:-Extension-3-(Weights)]]
 
 This extension contains the weights of each pixel.
-It is only saved if there are any non-default values in the cube, i.e. if at least one value is different from 1.0.
+It is only saved if there are any non-default values in the cube, i.e. if the minimum and maximum of the array are not identical.
 
-### [[Extension 4 - Includes|Level-3-FITS-file-:-Extension-4-(Includes)]]
+### [[Extension 3 - Includes|Level-3-FITS-file-:-Extension-4-(Includes)]]
 
 This extension contains the 'include' flags of each pixel and fit component. 
 This extension is only saved if there are any non-default values in the cube, i.e. if at least one value is different from 1.
 
-### [[Extension 5 - Constants|Level-3-FITS-file-:-Extension-5-(Constants)]]
+### [[Extension 4 - Constants|Level-3-FITS-file-:-Extension-5-(Constants)]]
 
 This extension contains the 'constant' flags of each pixel and fit parameter.
 This extension is only saved if there are any non-default values in the cube, i.e. if at least one value is different from 0.
 
-### [[Extension X - Residuals|Level-3-FITS-file-:-Extension-X-(Residuals)]]
+### [[Extension 5 - Residuals|Level-3-FITS-file-:-Extension-X-(Residuals)]]
 
-This extension is not saved in the FITS file, since it can be reproduced using the fit parameters and the original data cube from the level 2 file.
+This extension is not saved in the FITS file, since it can be reproduced using the fit parameters and the original data cube from the DATA extension. It may be saved upon request.
 
 
 # Structure of a level 2 SPICE FITS file
