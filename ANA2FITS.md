@@ -18,7 +18,9 @@ The structure and keywords will be the same as a [[SPICE level 3 FITS file|Level
 
 # Syntax
 ```
-ana2fits, ANA, FILEPATH_OUT=FILEPATH_OUT [, XTYPE1=XTYPE1] [, data_id=data_id] [n_windows=n_windows] [, winno=winno]
+ana2fits, ANA, FILEPATH_OUT=FILEPATH_OUT  
+  [, n_windows=n_windows] [, winno=winno]  
+  [, data_id=data_id] [, XTYPE1=XTYPE1]  
   [, DATA_EXT_PATH=DATA_EXT_PATH]
   [, /IS_EXTENSION] [, LEVEL=LEVEL] [, VERSION=VERSION] [, CREATOR=CREATOR]
   [, PROC_STEPS=PROC_STEPS] [, PROJ_KEYWORDS=PROJ_KEYWORDS]
