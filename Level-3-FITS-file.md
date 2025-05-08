@@ -109,7 +109,7 @@ This extension is only saved if there are any non-default values in the cube, i.
 
 ### [[Extension 5 - Residuals|Level-3-FITS-file-:-Extension-X-(Residuals)]]
 
-This extension is not saved in the FITS file, since it can be reproduced using the fit parameters and the original data cube from the DATA extension. It may be saved upon request.
+This extension contains the residual values of the fit, i.e. the difference between the fit and the original data. This extension is not saved in the FITS file, since it can be reproduced using the fit parameters and the original data cube from the DATA extension. It may be saved upon request.
 
 
 # Structure of a level 2 SPICE FITS file
