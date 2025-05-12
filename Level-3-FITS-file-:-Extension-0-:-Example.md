@@ -15,13 +15,14 @@ Description of the level 3 keyword header can be found [[here|Level-3-FITS-file-
     NAXIS3  =                  744 /                                                  
     PCOUNT  =                    0 / No Group Parameters                              
     GCOUNT  =                    1 / One Data Group                                   
-    DATE    = '2025-05-09T14:29:43.000' /  Date and time of FITS file creation        
+    DATE    = '2025-05-12T10:44:01.000' /  Date and time of FITS file creation        
                                                                                       
     SOLARNET=                    1 /  Fully/Part/Not SOLARNET compliant (1/0.5/-1)    
     OBS_HDU =                    2 /  HDU contains SOLARNET Type P data               
                                                                                       
     EXTNAME = '(STP122) Ly beta 1025 (Merged) results' /  Extension name              
-    FILENAME= 'solo_L3_spice-n-ras_20201118T103132_V03_33554583-000.fits' /  Filenam  
+    FILENAME= 'solo_L3_spice-n-ras_20201118T103132_V06_33554583-000.fits' /  Filenam  
+    PARENT  = 'solo_L2_spice-n-ras_20201118T103132_V22_33554583-000.fits' /  Parent   
     LONGSTRN= 'OGIP 1.0'           / The OGIP long string convention may be used.     
                                                                                       
     COMMENT This FITS file may contain long string keyword values that are            
@@ -45,7 +46,7 @@ Description of the level 3 keyword header can be found [[here|Level-3-FITS-file-
     NWIN    =                    3 /  Number of windows                               
     WINNO   =                    1 /  Win no (starting at 0) within this study in th  
     LEVEL   = 'L3      '           /  Data processing level                           
-    VERSION =                    3 /  File version number                             
+    VERSION =                    6 /  File version number                             
     DATE-BEG= '2020-11-18T10:31:32.137' /  Beginning of data acquisition              
     INSTRUME= 'SPICE   '           /  Instrument name                                 
     OBSRVTRY= 'Solar Orbiter'      /  Observatory name                                
