@@ -1,6 +1,8 @@
 Keywords taken from the second extension header (`(STP122) Ly beta 1025 (Merged)`) in the file:
 `solo_L2_spice-n-ras_20201118T103132_V22_33554583-000.fits`.
 
+The header of the corresponding level 2=3 extension can be found [[here|Level-3-FITS-file]].
+
 
 
     XTENSION= 'IMAGE   '           / Written by IDL:  Sun Sep  8 17:45:52 2024        
