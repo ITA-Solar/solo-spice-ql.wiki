@@ -3,7 +3,7 @@ Keywords taken from the second extension header of the file:
 
 
 
-   XTENSION= 'IMAGE   '           / Written by IDL:  Sun Sep  8 17:45:52 2024        
+    XTENSION= 'IMAGE   '           / Written by IDL:  Sun Sep  8 17:45:52 2024        
   BITPIX  =                  -32 / Real*4 (floating point)                          
   NAXIS   =                    4 / Number of dimensions                             
   NAXIS1  =                   30 / Number of slit positions (x)                     
