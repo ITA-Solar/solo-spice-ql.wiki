@@ -1,5 +1,5 @@
 Keywords taken from the header of the second window (`(STP122) Ly beta 1025 (Merged) results`) in the file:
-`solo_L3_spice-n-ras_20201118T103132_V03_33554583-000.fits`.
+`solo_L3_spice-n-ras_20201118T103132_V06_33554583-000.fits`.
 
 Description of the level 3 keyword header can be found [[here|Level-3-FITS-file-:-Extension-0-(Results)]].
 
