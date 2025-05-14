@@ -19,7 +19,7 @@ together with the WCS parameters from the data header.
 
 ## Data cube
 
-This extension contains the wavelength for each pixel. The dimensions are as follows:
+This extension contains the wavelength for each pixel. The absorbed dimension is the first dimension:
 
 - Lambda, X, Y, Time
 
