@@ -1,7 +1,7 @@
 - [[Level 3 FITS file|Level-3-FITS-file]]
 - [[[Extension 0 - Results (Fit components and parameters)|Level-3-FITS-file-:-Extension-0-(Results)]]](#--extension-0---results--fit-components-and-parameters--level-3-fits-file---extension-0--results---)
 - [[[Extension 1 - Data|Level-3-FITS-file-:-Extension-1-(Data)]]](#--extension-1---data-level-3-fits-file---extension-1--data---)
-- [Extension 2 - Lambda](#extension-2---lambda)
+- [Extension X - Lambda](#extension-2---lambda)
   * [Data cube](#data-cube)
   * [General Keywords](#general-keywords)
   * [World Coordinate System (WCS) keywords](#world-coordinate-system-wcs-keywords)
@@ -10,12 +10,11 @@
 - [[[Extension 5 - Constants|Level-3-FITS-file-:-Extension-5-(Constants)]]](#--extension-5---constants-level-3-fits-file---extension-5--constants---)
 - [[[Extension X - Residuals|Level-3-FITS-file-:-Extension-X-(Residuals)]]](#--extension-x---residuals-level-3-fits-file---extension-x--residuals---)
 
-# Extension 2 - Lambda
+# Extension X - Lambda
 
 
-This extension IS NOT SAVED by default, since it can easily be reproduced by using the function [[WCS_GET_COORD|WCS_GET_COORD]]
-together with the WCS parameters from the data header. However, the user may decide to save this cube anyway, by setting the 
-keyword SAVE_XDIM1 when calling [[ANA2FITS|ANA2FITS]].
+This extension IS NOT SAVED, since it can be reproduced by using the function [[WCS_GET_COORD|WCS_GET_COORD]]
+together with the WCS parameters from the data header.
 
 
 ## Data cube
@@ -28,12 +27,12 @@ This extension contains the wavelength for each pixel. The dimensions are as fol
 ## General Keywords
 
     EXTNAME  = Extension name              
-    RESEXT   = Extension name of results extension
-    DATAEXT  = Extension name of data extension (this is a link to an external extension)
-    XDIMXT1  = Extension name of 1st dimension absorbed by analysis
-    WGTSEXT  = Extension name of weights extension
-    INCLEXT  = Extension name of include extension
-    CONSTEXT = Extension name of constant extension
+    RESEXT   = Extension name of the results extension
+    DATAEXT  = Extension name of the data extension (this is a link to an external extension)
+    XDIMXT1  = Extension name of the 1st dimension absorbed by analysis
+    WGTSEXT  = Extension name of the weights extension
+    INCLEXT  = Extension name of the include extension
+    CONSTEXT = Extension name of the constant extension
 
 
 ## World Coordinate System (WCS) keywords
