@@ -10,7 +10,7 @@
 - [[[Extension 5 - Constants|Level-3-FITS-file-:-Extension-5-(Constants)]]](#--extension-5---constants-level-3-fits-file---extension-5--constants---)
 - [[[Extension X - Residuals|Level-3-FITS-file-:-Extension-X-(Residuals)]]](#--extension-x---residuals-level-3-fits-file---extension-x--residuals---)
 
-# Extension 3 - Weights
+# Extension 2 - Weights
 
 This extension is only saved if there are any non-default values in the cube. I.E. if at least one value is different from 1.0.
 
@@ -25,8 +25,8 @@ This extension contains the weights of each pixel. The dimensions are as follows
 ## General Keywords
 
     EXTNAME  = Extension name              
-    RESEXT   = Extension name of results extension
-    DATAEXT  = Extension name of data extension (this is a link to an external extension)
+    RESEXT   = Extension name of the results extension
+    DATAEXT  = Extension name of the data extension (this is a link to an external extension)
     XDIMXT1  = Extension name of 1st dimension absorbed by analysis
     WGTSEXT  = Extension name of weights extension
     INCLEXT  = Extension name of include extension
