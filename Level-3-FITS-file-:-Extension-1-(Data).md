@@ -29,19 +29,19 @@ There are some adaptions and additions to the header of the original level 2 fil
 This is set to zero, since no data is saved in the extension. The keywords NAXISn are deleted. The original keywords
 are added to the header with the following keywords:
 
-    XDIMNA   = Number of data axes in the original data cube in level 2                            
-    XDIMNA1  = Size of 1st dimension in the original data cube in level 2  
-    XDIMNA2  = Size of 2nd dimension in the original data cube in level 2  
-    XDIMNA3  = Size of 3rd dimension in the original data cube in level 2  
-    XDIMNA4  = Size of 4th dimension in the original data cube in level 2  
+    XNAXIS   = Number of data axes in the original data cube in level 2                            
+    XNAXIS1  = Size of 1st dimension in the original data cube in level 2  
+    XNAXIS2  = Size of 2nd dimension in the original data cube in level 2  
+    XNAXIS3  = Size of 3rd dimension in the original data cube in level 2  
+    XNAXIS4  = Size of 4th dimension in the original data cube in level 2  
 
 
 The keywords pointing to the other extensions of this data window are also added to the header:
 
-    RESEXT   = Extension name of results extension
-    DATAEXT  = Extension name of data extension (this is a link to an external extension)
-    XDIMXT1  = Extension name of 1st dimension absorbed by analysis
-    WGTSEXT  = Extension name of weights extension
-    INCLEXT  = Extension name of include extension
-    CONSTEXT = Extension name of constant extension
+    RESEXT   = Extension name of the results extension
+    DATAEXT  = Extension name of the data extension (this is a link to an external extension, if data cube is not saved in this file)
+    WGTSEXT  = Extension name of the weights extension
+    INCLEXT  = Extension name of the include extension
+    CONSTEXT = Extension name of the constant extension
+    RESIDEXT = Extension name of the residuals extension
 
