@@ -92,22 +92,22 @@ This extension contains the header from the parent file (in SPICE level 2). By d
 This extension contains a cube with the wavelength of each pixel. This extension IS NOT SAVED, since it can be
 recalculated by using the WCS parameters from the header in the DATA extension.
 
-### [[Extension 2 - Weights|Level-3-FITS-file-:-Extension-3-(Weights)]]
+### [[Extension 2 - Weights|Level-3-FITS-file-:-Extension-2-(Weights)]]
 
 This extension contains the weights of each pixel.
 It is only saved if there are any non-default values in the cube, i.e. if the minimum and maximum of the array are not identical.
 
-### [[Extension 3 - Includes|Level-3-FITS-file-:-Extension-4-(Includes)]]
+### [[Extension 3 - Includes|Level-3-FITS-file-:-Extension-3-(Includes)]]
 
 This extension contains the 'include' flags of each pixel and fit component. 
 This extension is only saved if there are any non-default values in the cube, i.e. if at least one value is different from 1.
 
-### [[Extension 4 - Constants|Level-3-FITS-file-:-Extension-5-(Constants)]]
+### [[Extension 4 - Constants|Level-3-FITS-file-:-Extension-4-(Constants)]]
 
 This extension contains the 'constant' flags of each pixel and fit parameter.
 This extension is only saved if there are any non-default values in the cube, i.e. if at least one value is different from 0.
 
-### [[Extension 5 - Residuals|Level-3-FITS-file-:-Extension-X-(Residuals)]]
+### [[Extension 5 - Residuals|Level-3-FITS-file-:-Extension-5-(Residuals)]]
 
 This extension contains the residual values of the fit, i.e. the difference between the fit and the original data. This extension is not saved in the FITS file, since it can be reproduced using the fit parameters and the original data cube from the DATA extension. It may be saved upon request.
 
