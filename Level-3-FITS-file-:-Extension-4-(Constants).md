@@ -53,7 +53,7 @@ The dimensions are as follows:
     CRPIX1   = [pixel] 1st pixel index of reference point    
     PC1_1    = Contribution of dim 1 to coord 1                    
                                                                                 
-    CTYPE2   = Type of 2nd coordinate                        
+    CTYPE2   = Type of 2nd coordinate (SPICE: HPLN-TAN)                        
     CNAME2   = Name of 2nd coordinate  
     CUNIT2   = Units for 2nd coordinate (for CRVAL2, CDELT2)  
     CRVAL2   = [arcsec] 2nd coordinate of reference point    
@@ -62,7 +62,7 @@ The dimensions are as follows:
     PC2_2    = Contribution of dim 2 to coord 2   
     PC2_3    = Contribution of dim 3 to coord 2  
                                                                                 
-    CTYPE3   = Type of 3rd coordinate                        
+    CTYPE3   = Type of 3rd coordinate (SPICE: HPLT-TAN)                        
     CNAME3   = Name of 3rd coordinate  
     CUNIT3   = Units for 3rd coordinate (for CRVAL3, CDELT3)  
     CRVAL3   = [arcsec] 3rd coordinate of reference point    
@@ -71,7 +71,7 @@ The dimensions are as follows:
     PC3_2    = Contribution of dim 2 to coord 3 due to roll  
     PC3_3    = Contribution of dim 3 to coord 3  
                                                                                 
-    CTYPE4   = Type of 4th coordinate                         
+    CTYPE4   = Type of 4th coordinate (SPICE: UTC)                         
     CNAME4   = Description of 4th coordinate                  
     CUNIT4   = Units for 4th coordinate (for CRVAL4, CDELT4)  
     CRVAL4   = [s] 4th coord of ref point, relative to DATEREF  
