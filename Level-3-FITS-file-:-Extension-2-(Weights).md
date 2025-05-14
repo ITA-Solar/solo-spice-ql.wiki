@@ -17,7 +17,7 @@ This extension is only saved if there are any non-default values in the cube, i.
 
 ## Data cube
 
-This extension contains the wavelength for each pixel. The absorbed dimension is the first dimension:
+This extension contains the weights for each pixel. The absorbed dimension is the first dimension:
 
 - Lambda, X, Y, Time
 
