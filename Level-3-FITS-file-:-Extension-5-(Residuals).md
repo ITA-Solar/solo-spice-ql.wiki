@@ -10,7 +10,7 @@
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 
-# Extension X - Residuals
+# Extension 5 - Residuals
 
 
 This extension is not saved in the FITS file, since it can be reproduced using the fit parameters and the original
