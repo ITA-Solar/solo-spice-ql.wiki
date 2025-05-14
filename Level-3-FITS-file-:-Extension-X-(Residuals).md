@@ -15,3 +15,12 @@
 
 This extension is not saved in the FITS file, since it can be reproduced using the fit parameters and the original
 data cube from the level 2 file.
+
+
+
+    RESEXT   = Extension name of the results extension
+    DATAEXT  = Extension name of the data extension (this is a link to an external extension, if data cube is not saved in this file)
+    WGTSEXT  = Extension name of the weights extension
+    INCLEXT  = Extension name of the include extension
+    CONSTEXT = Extension name of the constant extension
+    RESIDEXT = Extension name of the residuals extension
