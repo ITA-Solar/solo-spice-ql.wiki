@@ -23,7 +23,8 @@ If the level 2 file cannot be found, then a warning is printed and a dummy data 
 
 ## Keywords
 
-There are some adaptions and additions to the header of the original level 2 file:
+All keywords from the original level 2 extension are also in this header.
+But there are some adaptations and additions to the header of the original level 2 file:
 
      NAXIS    = Number of data axes                            
 This is set to zero, since no data is saved in the extension. The keywords NAXISn are deleted. The original keywords
@@ -37,6 +38,8 @@ are added to the header with the following keywords:
 
 
 The keywords pointing to the other extensions of this data window are also added to the header:
+
+    EXTNAME  = Extension name (= DATAEXT, i.e. includes also path and filename)
 
     RESEXT   = Extension name of the results extension
     DATAEXT  = Extension name of the data extension (this is a link to an external extension, if data cube is not saved in this file)
