@@ -10,7 +10,7 @@
 - [[[Extension 5 - Constants|Level-3-FITS-file-:-Extension-5-(Constants)]]](#--extension-5---constants-level-3-fits-file---extension-5--constants---)
 - [[[Extension X - Residuals|Level-3-FITS-file-:-Extension-X-(Residuals)]]](#--extension-x---residuals-level-3-fits-file---extension-x--residuals---)
 
-# Extension 4 - Includes
+# Extension 3 - Includes
 
 
 This extension is only saved if there are any non-default values in the cube, i.e. if at least one value is different from 1.
