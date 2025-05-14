@@ -12,7 +12,7 @@
 
 
 
-# Extension 5 - Constants
+# Extension 4 - Constants
 
 
 This extension is only saved if there are any non-default values in the cube, i.e. if at least one value is different from 0.
