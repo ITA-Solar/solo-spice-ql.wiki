@@ -12,7 +12,7 @@
 
 # Extension 2 - Weights
 
-This extension is only saved if there are any non-default values in the cube, i.e. if at least one value is different from 1.
+This extension is only saved if there are any non-default values in the cube, i.e. if not all values are equal.
 
 
 ## Data cube
