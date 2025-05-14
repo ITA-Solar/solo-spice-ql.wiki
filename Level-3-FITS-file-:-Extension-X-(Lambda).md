@@ -42,7 +42,7 @@ This extension contains the wavelength for each pixel. The dimensions are as fol
     SPECSYS = Spectral coord. not corrected for S/C velocity                                               
     VELOSYS = [m/s] Default for SPECSYS='TOPOCENT'                                               
  
-    CTYPE1   = Type of 1st coordinate (fit parameter)                        
+    CTYPE1   = Type of 1st coordinate (SPICE: HPLN-TAN)                        
     CNAME1   = Name of 1st coordinate                        
     CUNIT1   = Units for 1st coordinate (for CRVAL1, CDELT1)  
     CRVAL1   = [nm] 1st coordinate of reference point          
@@ -50,7 +50,7 @@ This extension contains the wavelength for each pixel. The dimensions are as fol
     CRPIX1   = [pixel] 1st pixel index of reference point    
     PC1_1    = Contribution of dim 1 to coord 1                    
                                                                                 
-    CTYPE2   = Type of 2nd coordinate                        
+    CTYPE2   = Type of 2nd coordinate (SPICE: HPLT-TAN)                        
     CNAME2   = Name of 2nd coordinate  
     CUNIT2   = Units for 2nd coordinate (for CRVAL2, CDELT2)  
     CRVAL2   = [arcsec] 2nd coordinate of reference point    
@@ -59,7 +59,7 @@ This extension contains the wavelength for each pixel. The dimensions are as fol
     PC2_2    = Contribution of dim 2 to coord 2   
     PC2_3    = Contribution of dim 3 to coord 2  
                                                                                 
-    CTYPE3   = Type of 3rd coordinate                        
+    CTYPE3   = Type of 3rd coordinate (SPICE: WAVE)                       
     CNAME3   = Name of 3rd coordinate  
     CUNIT3   = Units for 3rd coordinate (for CRVAL3, CDELT3)  
     CRVAL3   = [arcsec] 3rd coordinate of reference point    
@@ -68,7 +68,7 @@ This extension contains the wavelength for each pixel. The dimensions are as fol
     PC3_2    = Contribution of dim 2 to coord 3 due to roll  
     PC3_3    = Contribution of dim 3 to coord 3  
                                                                                 
-    CTYPE4   = Type of 4th coordinate                         
+    CTYPE4   = Type of 4th coordinate (SPICE: UTC)                        
     CNAME4   = Description of 4th coordinate                  
     CUNIT4   = Units for 4th coordinate (for CRVAL4, CDELT4)  
     CRVAL4   = [s] 4th coord of ref point, relative to DATEREF  
