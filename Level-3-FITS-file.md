@@ -87,7 +87,7 @@ and the calculated parameters for each pixel are stored in the data cube.
 
 This extension contains the header from the parent file (in SPICE level 2). By default, it does not contain the data cube itself, but rather a link to the extension in the parent file. The data cube may be saved upon request.
 
-### [[Extension X - Lambda|Level-3-FITS-file-:-Extension-2-(Lambda)]]
+### [[Extension X - Lambda|Level-3-FITS-file-:-Extension-X-(Lambda)]]
 
 This extension contains a cube with the wavelength of each pixel. This extension IS NOT SAVED, since it can be
 recalculated by using the WCS parameters from the header in the DATA extension.
