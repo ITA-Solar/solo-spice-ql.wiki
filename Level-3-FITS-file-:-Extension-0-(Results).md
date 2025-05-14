@@ -41,12 +41,12 @@ Fit parameters include the Chi-squared parameter as the last parameter.
     PARENT   = Parent filename
     PARENTXT = Parent filename, including the relative path to it, and the extension name (separated by ;)
 
-    RESEXT   = Extension name of results extension
-    DATAEXT  = Extension name of data extension (this is a link to an external extension, if data cube is not saved in this file)
-    WGTSEXT  = Extension name of weights extension
-    INCLEXT  = Extension name of include extension
-    CONSTEXT = Extension name of constant extension
-    RESIDEXT = Extension name of residuals extension
+    RESEXT   = Extension name of the results extension
+    DATAEXT  = Extension name of the data extension (this is a link to an external extension, if data cube is not saved in this file)
+    WGTSEXT  = Extension name of the weights extension
+    INCLEXT  = Extension name of the include extension
+    CONSTEXT = Extension name of the constant extension
+    RESIDEXT = Extension name of the residuals extension
 
     XTYPE1   = The CTYPE of the first coordinate that was absorbed/removed during the fitting process (typically 'WAVE' for a disappearing lambda coordinate).   
     XDIMEN1  = The dimension number, counting left to right starting with 1, of dimension that was absorbed/removed during the fitting process (for SPICE Level 3 P files XDIMEN1=3).  
