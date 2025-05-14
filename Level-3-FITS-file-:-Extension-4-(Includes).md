@@ -28,12 +28,12 @@ the respective fit component will be applied to it. The dimensions are as follow
 ## General Keywords
 
     EXTNAME  = Extension name              
-    RESEXT   = Extension name of results extension
-    DATAEXT  = Extension name of data extension (this is a link to an external extension)
-    XDIMXT1  = Extension name of 1st dimension absorbed by analysis
-    WGTSEXT  = Extension name of weights extension
-    INCLEXT  = Extension name of include extension
-    CONSTEXT = Extension name of constant extension
+    RESEXT   = Extension name of the results extension
+    DATAEXT  = Extension name of the data extension (this is a link to an external extension, if data cube is not saved in this file)
+    WGTSEXT  = Extension name of the weights extension
+    INCLEXT  = Extension name of the include extension
+    CONSTEXT = Extension name of the constant extension
+    RESIDEXT = Extension name of the residuals extension
 
 
 ## World Coordinate System (WCS) keywords
