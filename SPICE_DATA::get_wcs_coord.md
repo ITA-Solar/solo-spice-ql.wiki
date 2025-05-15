@@ -47,6 +47,7 @@ If set, applies the differential rotation correction to the x- and y-coordinates
 using spice_diff_rot_coord.
 If this keyword is set, then all pixels provided in the pixels array must be within
 the actual data volume. Floating point indices may give wrong results.
+It is not recommended to set this keyword if the ROT_COMP=1 in the header of this window.
 ## auto_diff_rot
 If set, and the keyword ROT_COMP=1 in the header of this window,
 then the keyword DIFF_ROT is set.
