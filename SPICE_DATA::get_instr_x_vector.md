@@ -30,7 +30,7 @@ If set, applies the differential rotation correction to the x- and y-coordinates
 using spice_diff_rot_coord.
 If this keyword is set, then y, lambda and time provided must be within
 the actual data volume.
-It is not recommended to set this keyword if the ROT_COMP=1 in the header of this window.
+It is not recommended to set this keyword if ROT_COMP=1 in the header of this window.
 ## auto_diff_rot
 If set, and the keyword ROT_COMP=1 in the header of this window,
 then the keyword DIFF_ROT is set.
