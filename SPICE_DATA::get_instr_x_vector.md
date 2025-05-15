@@ -7,7 +7,7 @@ Returns a vector containing the coordinates (instrument x-direction) for each pi
 in the first dimension.
 
 # Syntax
-`instr_x_coords = spice_object->get_instr_x_vector( window [, y=y] [, lambda=lambda] [, time=time] [, /diff_rot] )`
+`instr_x_coords = spice_object->get_instr_x_vector( window [, y=y] [, lambda=lambda] [, time=time] [, /diff_rot] [, /auto_diff_rot] )`
 
 # Return Value
 Float array, coordinates in arcsec.
@@ -30,4 +30,7 @@ If set, applies the differential rotation correction to the x- and y-coordinates
 using spice_diff_rot_coord.
 If this keyword is set, then y, lambda and time provided must be within
 the actual data volume.
+## auto_diff_rot
+If set, and the keyword ROT_COMP=1 in the header of this window,
+then the keyword DIFF_ROT is set.
 
