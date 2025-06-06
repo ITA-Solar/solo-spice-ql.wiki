@@ -13,7 +13,7 @@ At least in Level 3 for now in SPICE
     RADCAL   = xx.xx   / [ ... ] Radiometric calibration factor
 
 DARKNFAC = 2 except if PRREFn = "combined_dark_xxx" (where n is from PRSTEPn = "DARK-SUBTRACTION")  
-READFAC = 2 ? Or same rule as for DARKNFAC?
+READFAC = 2 ? Or same rule as for DARKNFAC?  
 RADCAL is actually a variable value, and we will use these variable values instead of the average, given in the header keyword. We will also save these variable values into the Level 3 file.
 
 # Data < 0
