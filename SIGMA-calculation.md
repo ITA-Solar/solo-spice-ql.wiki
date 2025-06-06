@@ -2,12 +2,15 @@
 
 At least in Level 3 for now in SPICE
 
-    SIGMADAT  = 'sqrt(data*RADCAL*GAIN*NOISEFAC^2 + READNOIS^2*NBIN* + DARKCURR*DARKNFAC*XPOSURE*NBIN)
+    SIGMADAT  = 'sqrt(data*RADCAL*GAIN*NOISEFAC^2 + READNOIS^2*NBIN*READFAC + DARKCURR*DARKNFAC*XPOSURE*NBIN)
 
     GAIN     = xx.xx   / [DN/photon] Camera conversion gain
     NOISEFAC = xx.xx   / Intensifier noise factor
     READNOIS = xx.xx   / Readout noise
+    READFAC = 1 or 2.  / Readout noise factor
     DARKCURR = xx.xx   / [ ... ] Dark current
     DARKNFAC = 1 or 2. / Dark noise factor
     RADCAL   = xx.xx   / [ ... ] Radiometric calibration factor
 
+DARKNFAC = 2 except if PRREFn = "combined_dark_xxx" (where n is from PRSTEPn = "DARK-SUBTRACTION")
+READFAC = 2 ? Or same rule as for DARKNFAC?
