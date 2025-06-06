@@ -2,7 +2,7 @@
 
 At least in Level 3 for now in SPICE
 
-  SIGMADAT  = 'sqrt(data*RADCAL*GAIN*NOISEFAC^2 + READNOIS^2 * NBIN + DARKCURR*XPOSURE*NBIN)
+   SIGMADAT  = 'sqrt(data*RADCAL*GAIN*NOISEFAC^2 + READNOIS^2 * NBIN + DARKCURR*XPOSURE*NBIN)
 
 GAIN     = xx.xx   / [DN/photon] Camera conversion gain
 NOISEFAC = xx.xx   / Intensifier noise factor
