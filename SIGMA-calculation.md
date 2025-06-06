@@ -2,7 +2,7 @@
 
 At least in Level 3 for now in SPICE
 
-    SIGMADAT  = 'sqrt(data*RADCAL*GAIN*NOISEFAC^2 + READNOIS^2*NBIN*READFAC + DARKCURR*DARKNFAC*XPOSURE*NBIN)
+    SIGMADAT  = 'sqrt((DATA>0)*RADCAL*GAIN*NOISEFAC^2 + READNOIS^2*NBIN*READFAC + DARKCURR*DARKNFAC*XPOSURE*NBIN)
 
     GAIN     = xx.xx   / [DN/photon] Camera conversion gain
     NOISEFAC = xx.xx   / Intensifier noise factor
@@ -14,3 +14,9 @@ At least in Level 3 for now in SPICE
 
 DARKNFAC = 2 except if PRREFn = "combined_dark_xxx" (where n is from PRSTEPn = "DARK-SUBTRACTION")  
 READFAC = 2 ? Or same rule as for DARKNFAC?
+
+
+# Data < 0
+
+Pixels with value < 0 will be set to 0 to calculate sigma.
+
