@@ -20,3 +20,6 @@ RADCAL is actually a variable value, and we will use these variable values inste
 
 Pixels with value < 0 will be set to 0 to calculate sigma.
 
+
+# CR pixels
+
