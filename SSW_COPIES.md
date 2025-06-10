@@ -54,8 +54,6 @@ gen/idl/widgets/
 * **Used in:**
 spice_xcfit_block.pro
 
-**This file is updated in gen/idl/widgets**
-
 ## spice_fitshead2struct.pro
 
 * **Original name:**
