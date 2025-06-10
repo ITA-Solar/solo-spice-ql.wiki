@@ -53,6 +53,7 @@ gen/idl/widgets/
   - New keywords SIGRANGE and FRACTION, which are passed to spice_xtvscale.
 * **Used in:**
 spice_xcfit_block.pro
+**This is updated in gen/idl/widgets**
 
 ## spice_fitshead2struct.pro
 
