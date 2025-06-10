@@ -20,7 +20,6 @@ RADCAL is actually a variable keword, and we will use these variable values inst
 Pixels with value < 0 will be set to 0 to calculate sigma.
 
 
-# CR pixels
+# Hot/CR pixels
 
-Set pixels affected by CR to NAN. There is / will be (?) a Pixellist in an HDU in level 2.
-
+Set CR(?) pixels and hot pixels to NAN. There is / will be a Pixellist in an HDU in level 2 OR in level 3.
