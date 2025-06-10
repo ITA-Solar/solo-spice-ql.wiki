@@ -73,9 +73,9 @@ histo_opt.pro
 * **Original directory:**
 iris/idl/uio/utils/
 * **Reason for copying it:**
-  - The procedure handles now NAN and INF values correctly.
+  - The procedure now handles NAN and INF values correctly.
 * **Used in:**
-spice_xcfit_block.pro
+-
 
 ## spice_mk_comp_gauss.pro
 
