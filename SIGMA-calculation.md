@@ -13,7 +13,9 @@ New keywords that completely describe how to calculate SIGMA. These will be adde
 
 DARKSUBF = 2 except if PRREFn = "combined_dark_xxx" (where n is from PRSTEPn = "DARK-SUBTRACTION").
 
-RADCAL is actually a variable keword, and we will use these variable values instead of the average given in the header keyword. We will also save these variable values into the Level 3 file. Martin, dobbeltsjekk at jeg ikke rotet da jeg skrev om formelen :)
+RADCAL is actually a variable keword, and we will use these variable values instead of the average given in the header keyword. We will also save these variable values into the Level 3 file. Martin, dobbeltsjekk at jeg ikke rotet da jeg skrev om formelen :). Gammel utgave:
+
+    SIGMADAT = 'sqrt((DATA>0)*RADCAL*GAIN*NOISEFAC^2 + READNOIS^2*NBIN*READFAC + DARKCURR*DARKNFAC*XPOSURE*NBIN)
 
 # Data < 0
 
