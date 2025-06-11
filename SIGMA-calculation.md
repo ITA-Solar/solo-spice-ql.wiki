@@ -2,18 +2,18 @@
 
 New keywords that completely describe how to calculate SIGMA. These will be added to SPICE level 3 files.
 
-    SIGMADAT  = 'sqrt((DATA>0)*RADCAL*GAIN*NOISEFAC^2 + (READNOIS^2*NBIN + DARKCURR*XPOSURE*NBIN)*DARKSUBF'
+    SIGMADAT  = 'sqrt(RADCAL*GAIN*NOISEFAC^2*(DATA>0) + DARKSUBF*NBIN*(READNOIS^2 + DARKCURR*XPOSURE)'
 
     GAIN     = xx.xx   / [DN/photon] Camera conversion gain
     NOISEFAC = xx.xx   / Intensifier noise factor
-    READNOIS = xx.xx   / Readout noise
-    DARKCURR = xx.xx   / [ ... ] Dark current
+    READNOIS = xx.xx   / [DN] Readout noise
+    DARKCURR = xx.xx   / [DN/s] Dark current
     DARKSUBF = 1 or 2  / Dark subtraction noise factor
-    RADCAL   = xx.xx   / [ ... ] Radiometric calibration factor
+    RADCAL   = xx.xx   / [DN/(W m-2 sr-1 nm-1)] Radiometric calibration factor
 
 DARKSUBF = 2 except if PRREFn = "combined_dark_xxx" (where n is from PRSTEPn = "DARK-SUBTRACTION").
 
-RADCAL is actually a variable keword, and we will use these variable values instead of the average given in the header keyword. We will also save these variable values into the Level 3 file.
+RADCAL is actually a variable keword, and we will use these variable values instead of the average given in the header keyword. We will also save these variable values into the Level 3 file. Martin, dobbeltsjekk at jeg ikke rotet da jeg skrev om formelen :)
 
 # Data < 0
 
