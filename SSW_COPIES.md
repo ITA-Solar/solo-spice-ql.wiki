@@ -74,7 +74,8 @@ histo_opt.pro
 iris/idl/uio/utils/
 * **Reason for copying it:**
   - The procedure now handles NAN and INF values correctly.
-* **Used in:** -
+* **Used in:** 
+spice_xcontrol, spice_xdetector, spice_xmap, spice_xraster and spice_xwhisker
 
 ## spice_mk_comp_gauss.pro
 
