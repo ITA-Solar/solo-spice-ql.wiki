@@ -131,8 +131,9 @@ spice_cw_cubeview.pro
 * **Original name:**
 xzoom.pro
 * **Original directory:**
-gen/idl/display/
+hinode/eis/idl/util/
 * **Reason for copying it:**
+  - Because this file is in the HINODE branch and we need it in the SPICE branch and don't want to import unnecessary branches.
   - Added keyword /NAN to calls of bytscl().
   - Fixed bug, x/yscale was not defined in spice_xzoom_ps.
   - It uses now widget_positioner.
