@@ -2,7 +2,7 @@
 
 New keywords that completely describe how to calculate SIGMA. These will be added to SPICE level 3 files.
 
-    SIGMADAT  = 'sqrt(RADCAL*GAIN*NOISEFAC^2*(DATA>0) + DARKSUBF*NBIN*(READNOIS^2 + DARKCURR*XPOSURE)'
+    SIGMADAT  = 'sqrt(RADCAL*GAIN*NOISEFAC^2*(DATA>0) + DARKSUBF*NBIN*(READNOIS^2 + DARKCURR*XPOSURE) / RADCAL'
 
     GAIN     = xx.xx   / [DN/photon] Camera conversion gain
     NOISEFAC = xx.xx   / Intensifier noise factor
