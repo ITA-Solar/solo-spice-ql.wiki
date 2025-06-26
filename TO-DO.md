@@ -14,12 +14,17 @@
 
 
 # Level 3 creation (PRIORITY)
+- [ ] calculate sigma before line fitting
+  - [ ] see also [[SIGMA-calculation]]
+  - [ ] make saving weights to saving sigma?
+  - [ ] make saving weight/sigma optional
+    - [ ] if not saved, need SIGMADAT plus other keywords, else flat weights/sigma
 - [x] Do NOT assume extension number, always check extension name
 - [ ] add keyword output_filename
   - [x] added instead keyword top_dir. I do not want to change the filenames if possible
 - [ ] line fitting:
   - [ ] check results, i.e. residuals
-  - [ ] may hav to implement some peak searching in addition to predefined lines
+  - [ ] may have to implement some peak searching in addition to predefined lines
 - [ ] Add all P-related keywords to all extensions
 - [x] SOLARNET = 0.5 or 1. 
   - [ ] check comment of keyword
