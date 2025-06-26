@@ -10,7 +10,9 @@
 
 
 ## General
-- [ ] change window_index to extension_number
+- [X] change window_index to extension_number
+- [ ] Create new object spice_data_base, which contains methods that will be used by spice_data_l1/2/3
+- [ ] Make object spice_data_l1/2/3 inherit from spice_data
 
 
 # Level 3 creation (PRIORITY)
