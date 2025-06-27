@@ -33,6 +33,9 @@
 - [x] OBS_HDU = 2 (signals that the HDU contains SOLARNET Type P data
   - [ ] check comment of keyword
 - [ ] constant mask extension may be optional
+- [ ] extension name of data extension: remove path and filename again
+
+- [ ] check residuals, the show mønster the first time, but if cfit_block is run again, they disappear. See mail from 27.6.25
 
 
 # Pointing in SPICE FITS files
