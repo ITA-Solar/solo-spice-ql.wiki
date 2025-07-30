@@ -6,10 +6,10 @@ New keywords that completely describe how to calculate SIGMA. These will be adde
                        / The function used to calculate SIGMA of the data
 
     GAIN     = xx.xx   / [DN/photon] Camera conversion gain
-    NOISEFAC = xx.xx   / Intensifier noise factor
+    NOISEFAC = xx.xx   / [] Intensifier noise factor
     READNOIS = xx.xx   / [DN] Readout noise
     DARKCURR = xx.xx   / [DN/s] Dark current
-    DARKSUBF = 1 or 2  / Dark subtraction noise factor
+    DARKSUBF = 1 or 2  / [] Dark subtraction noise factor
     RADCAL   = xx.xx   / [DN/(W m-2 sr-1 nm-1)] Radiometric calibration factor
 
 DARKSUBF = 2 except if PRREFn = "combined_dark_xxx" (where n is from PRSTEPn = "DARK-SUBTRACTION").
