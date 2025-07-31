@@ -16,11 +16,11 @@
 
 
 # Level 3 creation (PRIORITY)
-- [ ] calculate sigma before line fitting
+- [X] calculate sigma before line fitting
   - [ ] see also [[SIGMA-calculation]]
-  - [ ] make saving weights to saving sigma?
-  - [ ] make saving weight/sigma optional
-    - [ ] if not saved, need SIGMADAT plus other keywords, else flat weights/sigma
+  - [X] make saving weights to saving sigma?
+  - [X] make saving weight/sigma optional
+    - [X] if not saved, need SIGMADAT plus other keywords, else flat weights/sigma
 - [x] Do NOT assume extension number, always check extension name
 - [ ] add keyword output_filename
   - [x] added instead keyword top_dir. I do not want to change the filenames if possible
@@ -32,8 +32,10 @@
   - [ ] check comment of keyword
 - [x] OBS_HDU = 2 (signals that the HDU contains SOLARNET Type P data
   - [ ] check comment of keyword
-- [ ] constant mask extension may be optional
+- [X] constant mask extension may be optional
 - [ ] extension name of data extension: remove path and filename again
+  - [ ] NO: In the Solarnet document, it is written that "The EXTNAME of the placeholder extension must be identical to the full reference including path, file name, and extension name,"
+  - [ ] Discuss with Terje
 
 - [ ] check residuals, the show mønster the first time, but if cfit_block is run again, they disappear. See mail from 27.6.25
 
