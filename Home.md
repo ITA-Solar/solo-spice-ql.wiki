@@ -231,6 +231,14 @@ To make git aware of this hook, run this command after cloning the repository:
 ```
 cd path_of_repository
 git config --local core.hooksPath .githooks/
-chmod +x .githooks/*
 ```
+
 Git will then run the script _./githooks/pre-commit_ every time you commit something. This script will check each modified and staged file whether there is a line with the above format, and if yes, updates date and time and adds these changes to the commit.
+
+Git will also run the script _./githooks/commit-msg_ for every commit. This script checks the given commit message and edits the message according to what it finds.
+- If the commit message starts with a star and a space ("* "), it removes the star and the space.
+- If the commit message starts with a square bracket ("["), and there is a closing square bracket ("]")
+somewhere in the message, the message is left unchanged.
+- If the commit message does not start with a star or a square bracket, it prefixes the commit message
+with a list of staged files if there are not more than three staged files.
+- If there are more than three staged files, 2 filenames are added and a count of the remaining files is included.
