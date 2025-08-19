@@ -17,7 +17,7 @@ where `data` is the pixel value. Header keywords (e.g., `XPOSURE`) may be used d
 
 If it's not practical to give a formula at all (e.g., if the sigma values as a function of data is discontinuous), it may be specified as a curve in a separate extension using an `EXTNAME` name that starts with `'CURVE:'`, e.g., 
 
-`SIGMADAT``='CURVE:SIGMA-TABLE'`. 
+`SIGMADAT = 'CURVE:SIGMA-TABLE'`. 
 
 The contents of this extension should be a data cube with dimension `[2,n]`, functioning as a lookup table where `(1,*)` are data values and `(2,*)` are the corresponding {math}`\sigma` values. The table is subject to linear interpolation. The {math}`\sigma` values may also be specified on a pixel-by-pixel basis.
 
