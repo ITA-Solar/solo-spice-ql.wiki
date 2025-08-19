@@ -100,7 +100,8 @@ It is only saved if there are any non-default values in the cube, i.e. if the mi
 
 ### [[Extension 2 - Sigma of the data|Level-3-FITS-file-:-Extension-2-(Weights)]]
 
-This extension contains the weights of each pixel.
+This extension contains the sigma (error) of the data.
+SIGMA = 1 / sqrt(WEIGHT)
 
 ### [[Extension 3 - Includes|Level-3-FITS-file-:-Extension-3-(Includes)]]
 
