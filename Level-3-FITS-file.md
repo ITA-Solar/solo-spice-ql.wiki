@@ -98,7 +98,7 @@ recalculated by using the WCS parameters from the header in the DATA extension.
 This extension contains the weights of each pixel.
 It is only saved if there are any non-default values in the cube, i.e. if the minimum and maximum of the array are not identical.
 
-### [[Extension 2 - Sigma of the data|Level-3-FITS-file-:-Extension-2-(Weights)]]
+### [[Extension 2 - Sigma of the data|Level-3-FITS-file-:-Extension-2-(Sigma)]]
 
 This extension contains the sigma (error) of the data. It replaces the weights extension. The sigma can be given in one of three ways. It can be given as a function, in which case the extension is not saved, and the function is provided in the keyword SIGMADAT. The sigma can also be given as a curve or specified on a pixel-to-pixel basis. Only the first method has been implemented as of now.
 
