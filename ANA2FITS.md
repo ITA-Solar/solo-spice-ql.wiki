@@ -136,6 +136,7 @@ be used in the extension names of the FITS file. Each dataset will get up to
 'data_id'+' '+extension_type (='results', 'data', 'xdim1', 'weights', 'includes', 'constants').
 The default is the value of the keyword 'EXTNAME' from HEADER_INPUT_DATA. If this header is provided, then the data extension
 will have this EXTNAME (without 'data') as its extension name.
+Note that DATA_ID will be truncated to 58 characters.
 If this is not provided, then the default is the window index.
 
 ## PROGENITOR_DATA
