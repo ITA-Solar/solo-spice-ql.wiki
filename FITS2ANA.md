@@ -12,7 +12,8 @@ XDIM1, WEIGHTS, INCLUDE and CONSTANTS extensions are optional.
 If not present:
   - A dummy DATA cube will be created, but only if the create_dummy_data keyword is set.
   - XDIM1 will be created using the WCS parameters given in the data header.
-  - WEIGHTS, INCLUDE, and CONSTANTS will be created with default values.
+  - INCLUDE, and CONSTANTS will be created with default values.
+  - WEIGHTS is created using the information given in SIGMADAT (for now, the only solution is SPICE-specific)
   - RESIDUALS is created using the fits components and the DATA cube.
 
 An ANA structure is used by, e.g., XCFIT_BLOCK; it is created by, e.g., MK_ANALYSIS.
