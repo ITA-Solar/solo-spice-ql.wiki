@@ -92,10 +92,14 @@ This extension contains the header from the parent file (in SPICE level 2). By d
 This extension contains a cube with the wavelength of each pixel. This extension IS NOT SAVED, since it can be
 recalculated by using the WCS parameters from the header in the DATA extension.
 
-### [[Extension 2 - Weights|Level-3-FITS-file-:-Extension-2-(Weights)]]
+### [[(Extension 2 - Weights) Obsolete|Level-3-FITS-file-:-Extension-2-(Weights)]]
 
 This extension contains the weights of each pixel.
 It is only saved if there are any non-default values in the cube, i.e. if the minimum and maximum of the array are not identical.
+
+### [[Extension 2 - Sigma of the data|Level-3-FITS-file-:-Extension-2-(Weights)]]
+
+This extension contains the weights of each pixel.
 
 ### [[Extension 3 - Includes|Level-3-FITS-file-:-Extension-3-(Includes)]]
 
