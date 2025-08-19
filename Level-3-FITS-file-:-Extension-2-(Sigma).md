@@ -1,6 +1,8 @@
 # Extension 2 - Sigma of data
 
-This extension contains the sigma (error) of the data. It replaces the weights extension. The sigma can be given in one of three ways. 
+This extension contains the sigma (error) of the data. It replaces the weights extension. The header keyword SIGMADAT must be used to define either a function to calculate sigma, or a pointer to an extension that contains the sigma values.
+
+The sigma can be given in one of three ways. 
 
 ### A function
 
@@ -13,7 +15,11 @@ where `data` is the pixel value. Header keywords (e.g., `XPOSURE`) may be used d
 
 ### A curve
 
-If it's not practical to give a formula at all (e.g., if the sigma values as a function of data is discontinuous), it may be specified as a curve in a separate extension using an `EXTNAME` name that starts with `'CURVE:'`, e.g., `SIGMADAT``='CURVE:SIGMA-TABLE'`. The contents of this extension should be a data cube with dimension `[2,n]`, functioning as a lookup table where `(1,*)` are data values and `(2,*)` are the corresponding {math}`\sigma` values. The table is subject to linear interpolation. The {math}`\sigma` values may also be specified on a pixel-by-pixel basis.
+If it's not practical to give a formula at all (e.g., if the sigma values as a function of data is discontinuous), it may be specified as a curve in a separate extension using an `EXTNAME` name that starts with `'CURVE:'`, e.g., 
+
+`SIGMADAT``='CURVE:SIGMA-TABLE'`. 
+
+The contents of this extension should be a data cube with dimension `[2,n]`, functioning as a lookup table where `(1,*)` are data values and `(2,*)` are the corresponding {math}`\sigma` values. The table is subject to linear interpolation. The {math}`\sigma` values may also be specified on a pixel-by-pixel basis.
 
 <span class=new>If it is necessary to specify {math}`\sigma` directly for each individual pixel, values can be specified in an extension with an `EXTNAME` that starts with `'VALUES:'`, e.g., `SIGMADAT``='VALUES:SIGMA-VALUES'`. The extension should have the same dimensions as the original data.</span>
 
