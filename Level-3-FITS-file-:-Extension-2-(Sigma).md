@@ -4,7 +4,10 @@ This extension contains the sigma (error) of the data. It replaces the weights e
 
 The relation between `sigma` and WEIGHTS is:
 
-``SIGMA = 1 / sqrt(WEIGHT)``
+``
+SIGMA = 1 / sqrt(WEIGHT)
+WEIGHT = SIGMA ^ 2
+``
 
 
 The sigma can be given in one of three ways. However, only the `Function` method has been implemented so far.
