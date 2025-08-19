@@ -6,7 +6,8 @@ The relation between `sigma` and WEIGHTS is:
 
 ``
 SIGMA = 1 / sqrt(WEIGHT)
-
+``
+``
 WEIGHT = SIGMA ^ 2
 ``
 
