@@ -4,18 +4,18 @@ Source code: [fits2ana.pro](https://github.com/ITA-Solar/solo-spice-ql/blob/deve
 FITS2ANA reads a FITS file and returns one or more ANA structure(s). The input FITS file should be
 a product of ANA2FITS. It must contain at least one RESULTS extension per window. 
 
-The DATA extension may be an external extension, else it should be present in the input file.
-The DATA is automatically transformed, if necessary so that the absorbed dimension is the first dimension.
+The DATA extension may be an external extension, or else it should be present in the input file.
+The DATA is automatically transformed, if necessary, so that the absorbed dimension is the first dimension.
 
 XDIM1, WEIGHTS, INCLUDE and CONSTANTS extensions are optional.
 
 If not present:
-  - a dummy DATA cube will be created, but only if create_dummy_data keyword is set.
+  - A dummy DATA cube will be created, but only if the create_dummy_data keyword is set.
   - XDIM1 will be created using the WCS parameters given in the data header.
-  - WEIGHTS, INCLUDE and CONSTANTS will be created with default values.
+  - WEIGHTS, INCLUDE, and CONSTANTS will be created with default values.
   - RESIDUALS is created using the fits components and the DATA cube.
 
-An ANA structure is used by e.g. XCFIT_BLOCK, it is created by e.g. MK_ANALYSIS.
+An ANA structure is used by, e.g., XCFIT_BLOCK; it is created by, e.g., MK_ANALYSIS.
 
 # Syntax
 `anas = fits2ana( fitsfile [, windows=windows] [ ,headers_results=headers_results] [, headers_data=headers_data] 
@@ -26,7 +26,7 @@ An ANA structure is used by e.g. XCFIT_BLOCK, it is created by e.g. MK_ANALYSIS.
 An array of ANA structures, the number of elements is the same as the number of windows in the FITS file. 
 Output is scalar if there is only one window.
 
-Output is zero if an error occurred, or if keyword 'headers_only' is set.
+Output is zero if an error occurred, or if the keyword 'headers_only' is set.
 
 # Arguments
 ## fitsfile
@@ -34,11 +34,15 @@ Name and path to a FITS file (e.g. SPICE level 3 file)
 
 # Optional Inputs
 ## windows
-A scalar or array of indices of windows to be returned. If not provided all windows will be returned.
+A scalar or an array of indices of windows to be returned. If not provided, all windows will be returned.
+This can also be a scalar array of strings. Then it is assumed that they are the DATA_ID of
+the windows, see the documentation of ANA2FITS.
+Note that DATA_ID will be truncated to 58 characters, because ANA2FITS does the same,
+and thus you can use the original DATA_ID, even if it is longer than 58 characters.
 
 # Keywords
 ## headers_only
-If set, then the data is not loaded, only the headers, the function returns a zero.
+If set, then the data is not loaded, only the headers; the function returns a zero.
 ## create_dummy_data
 If set, then a dummy data cube will be created in case the original data is not found.
 ## loud
