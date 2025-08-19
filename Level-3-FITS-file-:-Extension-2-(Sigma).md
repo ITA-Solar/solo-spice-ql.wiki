@@ -4,11 +4,11 @@ This extension contains the sigma (error) of the data. It replaces the weights e
 
 ### A function
 
-The sigma values can be defined as a function specifying how to calculate the standard deviation _sigma_ of each pixel. The formula should be given as a human-readable string, e.g., 
+The sigma values can be defined as a function specifying how to calculate the standard deviation _sigma_ of each pixel. The formula should be given as a human-readable string in the header keyword `SIGMADAT`, e.g., 
 
 `SIGMADAT = 'sqrt( data^2 + (2*GAIN*XPOSURE)^2 )'`, 
 
-where `data` is the pixel value. Header keywords (e.g., `XPOSURE`) may be used directly in the formula. Since keyword names may contain dashes, **actual minus signs in the formula must be surrounded by spaces**. To increase the readability and interpretability of the formula, try to avoid using "magical constants" (i.e., add instead descriptive keywords in the header to use in the formula, with comments). If formula parameters are not constant for the entire data cube (e.g., for different readout quadrants), variable keywords can be used ([Appendix I](#appendix-i)). Even the formula itself can be specified as a pixel-to-pixel variable keyword ([Appendix I-b](#appendix-ib))</span>
+where `data` is the pixel value. Header keywords (e.g., `XPOSURE`) may be used directly in the formula. Since keyword names may contain dashes, **actual minus signs in the formula must be surrounded by spaces**. To increase the readability and interpretability of the formula, try to avoid using "magical constants" (i.e., add instead descriptive keywords in the header to use in the formula, with comments). If formula parameters are not constant for the entire data cube (e.g., for different readout quadrants), variable keywords can be used ([Appendix I](https://solarnet-metadata.readthedocs.io/en/latest/generated/appendix-1.html)). Even the formula itself can be specified as a pixel-to-pixel variable keyword ([Appendix I-b](https://solarnet-metadata.readthedocs.io/en/latest/generated/appendix-1.html#appendix-i-b-variable-keywords-using-pixel-to-pixel-association))
 
 <span class=new>If it's not practical to give a formula at all (e.g., if the sigma values as a function of data is discontinuous), it may be specified as a curve in a separate extension using an `EXTNAME` name that starts with `'CURVE:'`, e.g., `SIGMADAT``='CURVE:SIGMA-TABLE'`. The contents of this extension should be a data cube with dimension `[2,n]`, functioning as a lookup table where `(1,*)` are data values and `(2,*)` are the corresponding {math}`\sigma` values. The table is subject to linear interpolation. The {math}`\sigma` values may also be specified on a pixel-by-pixel basis.</span>
 
