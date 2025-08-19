@@ -2,7 +2,7 @@
 
 This extension contains the sigma (error) of the data. It replaces the weights extension. The header keyword SIGMADAT must be used to define either a function to calculate sigma, or a pointer to an extension that contains the sigma values.
 
-The sigma can be given in one of three ways. 
+The sigma can be given in one of three ways. However, only the `Function` method has been implemented so far.
 
 ### A function
 
@@ -31,7 +31,6 @@ If it is necessary to specify `sigma` directly for each individual pixel, values
 The extension should have the same dimensions as the original data.
 
 
-It can be given as a function, in which case the extension is not saved, and the function is provided in the keyword SIGMADAT. The sigma can also be given as a curve or specified on a pixel-to-pixel basis. Only the first method has been implemented as of now.
 
 SIGMA = 1 / sqrt(WEIGHT)
 
