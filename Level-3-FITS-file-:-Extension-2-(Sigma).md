@@ -2,6 +2,11 @@
 
 This extension contains the sigma (error) of the data. It replaces the weights extension. The header keyword SIGMADAT must be used to define either a function to calculate sigma, or a pointer to an extension that contains the sigma values.
 
+The relation between `sigma` and WEIGHTS is:
+
+``SIGMA = 1 / sqrt(WEIGHT)``
+
+
 The sigma can be given in one of three ways. However, only the `Function` method has been implemented so far.
 
 ### A function
@@ -32,11 +37,20 @@ The extension should have the same dimensions as the original data.
 
 
 
-SIGMA = 1 / sqrt(WEIGHT)
 
 ## Data cube
 
-This extension contains the weights for each pixel. The absorbed dimension is the first dimension:
+The dimension of the data cube depends on the method used.
+
+### A function
+
+No extension.
+
+### A curve
+
+- 2, n
+
+### Pixel-by-pixel representation
 
 - Lambda, X, Y, Time
 
