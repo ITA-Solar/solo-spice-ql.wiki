@@ -34,8 +34,10 @@
   - [ ] check comment of keyword
 - [X] constant mask extension may be optional
 - [ ] extension name of data extension: remove path and filename again
-  - [ ] NO: In the Solarnet document, it is written that "The EXTNAME of the placeholder extension must be identical to the full reference including path, file name, and extension name,"
-  - [ ] Discuss with Terje
+  - [ ] the extension name is truncated to 58 characters, so that there is space for ' results' etc in other extensions. So, the extension is maybe not identical with extension name of level 2 file.
+  - [ ] add new keyword EXT_EXT to data extension, which is identical to DATAEXT
+  - [ ] DATAEXT = path+filename+';'+extension name (original from level 2, not truncated)
+- [ ] add new keyword to result extension: CHISQAVG, the average of chi square
 
 - [ ] check residuals, the show mønster the first time, but if cfit_block is run again, they disappear. See mail from 27.6.25
 
