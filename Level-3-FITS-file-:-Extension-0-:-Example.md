@@ -1,5 +1,3 @@
-Keywords taken from the header of the first window in the file:
-`solo_L3_spice-n-ras_20231028T001206_V01_218104189-001.fits`.
 
 Description of the level 3 keyword header can be found [[here|Level-3-FITS-file-:-Extension-0-(Results)]].
 
