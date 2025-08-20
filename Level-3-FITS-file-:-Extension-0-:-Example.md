@@ -6,15 +6,14 @@ The header of the corresponding level 2 extension can be found [[here|Level-2-FI
 
 
 
-
-    SIMPLE  =                    T / Written by IDL:  Thu Aug 14 10:13:23 2025        
+    SIMPLE  =                    T / Written by IDL:  Wed Aug 20 13:05:32 2025        
     BITPIX  =                  -64 / Number of bits per data pixel                    
     NAXIS   =                    3 / Number of data axes                              
     NAXIS1  =                    5 /                                                  
     NAXIS2  =                  128 /                                                  
     NAXIS3  =                  834 /                                                  
     EXTEND  =                    T / FITS data may contain extensions                 
-    DATE    = '2025-08-14T10:13:23.000' /  Date and time of FITS file creation        
+    DATE    = '2025-08-20T13:05:32.000' /  Date and time of FITS file creation        
                                                                                       
     SOLARNET=                    1 /  Fully/Part/Not SOLARNET compliant (1/0.5/-1)    
     OBS_HDU =                    2 /  HDU contains SOLARNET Type P data               
@@ -28,12 +27,12 @@ The header of the corresponding level 2 extension can be found [[here|Level-2-FI
     COMMENT continued over multiple keywords.  This convention uses the  '&'          
     COMMENT character at the end of a string which is then continued                  
     COMMENT on subsequent keywords whose name = 'CONTINUE'.                           
-    PARENTXT= 'O II 718 - Peak; ../../../../level2/2023/10/28/solo_L2_spice-n-ras_&'  
-    CONTINUE  '20231028T001206_V22_218104189-001.fits&' / Parent filename and         
+    PARENTXT= '../../../../level2/2023/10/28/solo_L2_spice-n-ras_20231028T001206_V&'  
+    CONTINUE  '22_218104189-001.fits; O II 718 - Peak&' / Parent filename and         
     CONTINUE  '' / path;extension name                                                
     RESEXT  = 'O II 718 - Peak results' /  Extension name of results                  
-    DATAEXT = 'O II 718 - Peak; ../../../../level2/2023/10/28/solo_L2_spice-n-ras_&'  
-    CONTINUE  '20231028T001206_V22_218104189-001.fits' / Extension name of data       
+    DATAEXT = '../../../../level2/2023/10/28/solo_L2_spice-n-ras_20231028T001206_V&'  
+    CONTINUE  '22_218104189-001.fits; O II 718 - Peak' / Extension name of data       
     INCLEXT = '        '           / Extension name of includes                       
     CONSTEXT= '        '           / Extension name of constants                      
     RESIDEXT= '        '           / Extension name of residuals                      
