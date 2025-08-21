@@ -137,6 +137,22 @@ Fit parameters include the Chi-squared parameter as the last parameter.
     UCD      = Unified Content Descriptors v1.23           
     BUNIT    = Physical units of calibrated data              
 
+
+
+## Project-related keywords                                            
+
+In this paragraph, we add keywords that are used in SIGMADAT, i.e. variables used to calculate the sigma values.
+This paragraph may also contain other project-related keywords.
+
+    RADCAL   = [DN/(W m-2 sr-1 nm-1)] Radiometric calibration  
+    GAIN     = [DN/photon] Camera conversion gain              
+    NOISEFAC = [] Intensifier noise factor                     
+    READNOIS = [DN] Readout noise                              
+    DARKCURR = [DN/s] Dark current                             
+    DARKSUBF = [] Dark subtraction noise factor                
+
+
+
                                                                  
 ## Processing steps                                               
 
