@@ -5,34 +5,34 @@ The header of the corresponding level 2 extension can be found [[here|Level-2-FI
 
 
 
-
-    SIMPLE  =                    T / Written by IDL:  Wed Aug 20 13:05:32 2025        
+    SIMPLE  =                    T / Written by IDL:  Thu Aug 21 10:07:07 2025        
     BITPIX  =                  -64 / Number of bits per data pixel                    
     NAXIS   =                    3 / Number of data axes                              
-    NAXIS1  =                    5 /                                                  
-    NAXIS2  =                  128 /                                                  
+    NAXIS1  =                   11 /                                                  
+    NAXIS2  =                  192 /                                                  
     NAXIS3  =                  834 /                                                  
     EXTEND  =                    T / FITS data may contain extensions                 
-    DATE    = '2025-08-20T13:05:32.000' /  Date and time of FITS file creation        
+    DATE    = '2025-08-21T10:07:07.000' /  Date and time of FITS file creation        
                                                                                       
     SOLARNET=                    1 /  Fully/Part/Not SOLARNET compliant (1/0.5/-1)    
     OBS_HDU =                    2 /  HDU contains SOLARNET Type P data               
                                                                                       
-    EXTNAME = 'O II 718 - Peak results' /  Extension name                             
-    FILENAME= 'solo_L3_spice-n-ras_20231028T001206_V01_218104189-001.fits' /  Filena  
-    PARENT  = 'solo_L2_spice-n-ras_20231028T001206_V22_218104189-001.fits' /  Parent  
+    EXTNAME = 'O III 703 / Mg IX 706 (Merged) results' /  Extension name              
+    FILENAME= 'solo_L3_spice-n-ras_20250208T061921_V01_301990207-000.fits' /  Filena  
+    PARENT  = 'solo_L2_spice-n-ras_20250208T061921_V04_301990207-000.fits' /  Parent  
     LONGSTRN= 'OGIP 1.0'           / The OGIP long string convention may be used.     
                                                                                       
     COMMENT This FITS file may contain long string keyword values that are            
     COMMENT continued over multiple keywords.  This convention uses the  '&'          
     COMMENT character at the end of a string which is then continued                  
     COMMENT on subsequent keywords whose name = 'CONTINUE'.                           
-    PARENTXT= '../../../../level2/2023/10/28/solo_L2_spice-n-ras_20231028T001206_V&'  
-    CONTINUE  '22_218104189-001.fits; O II 718 - Peak&' / Parent filename and         
-    CONTINUE  '' / path;extension name                                                
-    RESEXT  = 'O II 718 - Peak results' /  Extension name of results                  
-    DATAEXT = '../../../../level2/2023/10/28/solo_L2_spice-n-ras_20231028T001206_V&'  
-    CONTINUE  '22_218104189-001.fits; O II 718 - Peak' / Extension name of data       
+    PARENTXT= '../../../../level2/2025/02/08/solo_L2_spice-n-ras_20250208T061921_V&'  
+    CONTINUE  '04_301990207-000.fits;O III 703 / Mg IX 706 (Merged)&' / Parent        
+    CONTINUE  '' / filename and path;extension name                                   
+    RESEXT  = 'O III 703 / Mg IX 706 (Merged) results' /  Extension name of results   
+    DATAEXT = '../../../../level2/2025/02/08/solo_L2_spice-n-ras_20250208T061921_V&'  
+    CONTINUE  '04_301990207-000.fits;O III 703 / Mg IX 706 (Merged)&' / Extension     
+    CONTINUE  '' / name of data                                                       
     INCLEXT = '        '           / Extension name of includes                       
     CONSTEXT= '        '           / Extension name of constants                      
     RESIDEXT= '        '           / Extension name of residuals                      
@@ -45,28 +45,29 @@ The header of the corresponding level 2 extension can be found [[here|Level-2-FI
     WINNO   =                    0 /  Win no (starting at 0) within this study in th  
     LEVEL   = 'L3      '           /  Data processing level                           
     VERSION =                    1 /  File version number                             
-    DATE-BEG= '2023-10-28T00:12:06.233' /  Beginning of data acquisition              
+    DATE-BEG= '2025-02-08T06:19:21.887' /  Beginning of data acquisition              
     INSTRUME= 'SPICE   '           /  Instrument name                                 
     OBSRVTRY= 'Solar Orbiter'      /  Observatory name                                
     CREATOR = 'SDP-SPICE'          /  Name of creator                                 
+    CHISQAVG=        1.58040940800 /  Average chi-squared value                       
                                                                                       
                                                                                       
                -------------------------------------                                  
                | Keywords describing the whole ANA |                                  
                -------------------------------------                                  
-    ANA_NCMP=                    2 /  Number of fit components                        
+    ANA_NCMP=                    4 /  Number of fit components                        
                                                                                       
                                                                                       
                ---------------------------------------                                
                | Keywords describing fit component 1 |                                
                ---------------------------------------                                
     CMPTYP1 = 'Gaussian'           /  Type of fit component 1                         
-    CMPNAM1 = 'O II 71.85 nm'      /  Name of fit component 1                         
+    CMPNAM1 = 'Mg IX 70.60 nm'     /  Name of fit component 1                         
     CMPSTR1 = 'g       '           /  Function string of fit component 1              
     CMPDES1 = 'This component is a single Gaussian, with three parameters,;intensi&'  
     CONTINUE  'ty, position, and width.;The line position is described as a veloci&'  
     CONTINUE  'ty shift in km/s ;relative to the rest wavelength of this line take&'  
-    CONTINUE  'n from the SPICE line list (~71.849998).;NOTE: Having a positive li&'  
+    CONTINUE  'n from the SPICE line list (~70.599998).;NOTE: Having a positive li&'  
     CONTINUE  'near transformation A coefficient;means that redshifts correspond t&'  
     CONTINUE  'o a positive velocity, and;a negative A works the other way around.&'  
     CONTINUE  '' /  Description of fit component 1                                    
@@ -78,8 +79,8 @@ The header of the corresponding level 2 extension can be found [[here|Level-2-FI
     PDESC1A = 'This parameter describes the amplitude of the Gaussian, in the same&'  
     CONTINUE  ';units as the data being fitted&' / Description of parameter a for     
     CONTINUE  '' / component 1                                                        
-    PINIT1A =             0.152019 /  Initial value of parameter a for component 1    
-    PMAX1A  =              15.2019 /  Maximum value of parameter a for component 1    
+    PINIT1A =            0.0984438 /  Initial value of parameter a for component 1    
+    PMAX1A  =              9.84438 /  Maximum value of parameter a for component 1    
     PMIN1A  =              0.00000 /  Minimum value of parameter a for component 1    
     PTRA1A  =              1.00000 /  Linear coefficient A in Lambda=PVAL*PTRA+PTRB   
     PTRB1A  =              0.00000 /  Linear coefficient B in Lambda=PVAL*PTRA+PTRB   
@@ -88,15 +89,15 @@ The header of the corresponding level 2 extension can be found [[here|Level-2-FI
     PUNIT1B = 'km/s    '           /  Phys. unit of parameter b for component 1       
     PDESC1B = 'The line position is described as a velocity shift in km/s ;relativ&'  
     CONTINUE  'e to the rest wavelength of this line taken from the SPICE line lis&'  
-    CONTINUE  't (~71.849998).;NOTE: Having a positive linear transformation A coe&'  
+    CONTINUE  't (~70.599998).;NOTE: Having a positive linear transformation A coe&'  
     CONTINUE  'fficient;means that redshifts correspond to a positive velocity, an&'  
     CONTINUE  'd;a negative A works the other way around.&' / Description of          
     CONTINUE  '' / parameter b for component 1                                        
     PINIT1B =              0.00000 /  Initial value of parameter b for component 1    
-    PMAX1B  =              150.008 /  Maximum value of parameter b for component 1    
-    PMIN1B  =             -150.008 /  Minimum value of parameter b for component 1    
-    PTRA1B  =          0.000239500 /  Linear coefficient A in Lambda=PVAL*PTRA+PTRB   
-    PTRB1B  =              71.8500 /  Linear coefficient B in Lambda=PVAL*PTRA+PTRB   
+    PMAX1B  =              150.005 /  Maximum value of parameter b for component 1    
+    PMIN1B  =             -150.005 /  Minimum value of parameter b for component 1    
+    PTRA1B  =          0.000235333 /  Linear coefficient A in Lambda=PVAL*PTRA+PTRB   
+    PTRB1B  =              70.6000 /  Linear coefficient B in Lambda=PVAL*PTRA+PTRB   
     PCONS1B =                    0 /  1 if parameter b for component 1 is constant    
     PNAME1C = 'width   '           /  Name of parameter c for component 1             
     PUNIT1C = 'km/s    '           /  Phys. unit of parameter c for component 1       
@@ -104,8 +105,8 @@ The header of the corresponding level 2 extension can be found [[here|Level-2-FI
     CONTINUE  '(2*alog(2)) = 0.4246609,;(default), or simply as the w in exp( - (d&'  
     CONTINUE  'eltax/w)^2 * 0.5 ) ;when a = 1&' / Description of parameter c for      
     CONTINUE  '' / component 1                                                        
-    PINIT1C =            0.0565599 /  Initial value of parameter c for component 1    
-    PMAX1C  =             0.126560 /  Maximum value of parameter c for component 1    
+    PINIT1C =            0.0648575 /  Initial value of parameter c for component 1    
+    PMAX1C  =             0.134857 /  Maximum value of parameter c for component 1    
     PMIN1C  =            0.0565599 /  Minimum value of parameter c for component 1    
     PTRA1C  =             0.424661 /  Linear coefficient A in Lambda=PVAL*PTRA+PTRB   
     PTRB1C  =              0.00000 /  Linear coefficient B in Lambda=PVAL*PTRA+PTRB   
@@ -115,31 +116,141 @@ The header of the corresponding level 2 extension can be found [[here|Level-2-FI
                ---------------------------------------                                
                | Keywords describing fit component 2 |                                
                ---------------------------------------                                
-    CMPTYP2 = 'Polynomial'         /  Type of fit component 2                         
-    CMPNAM2 = 'Background'         /  Name of fit component 2                         
-    CMPSTR2 = 'p0      '           /  Function string of fit component 2              
-    CMPDES2 = 'This component is a polynomial of degree 0' /  Description of fit com  
+    CMPTYP2 = 'Gaussian'           /  Type of fit component 2                         
+    CMPNAM2 = 'O III 70.38 nm'     /  Name of fit component 2                         
+    CMPSTR2 = 'g       '           /  Function string of fit component 2              
+    CMPDES2 = 'This component is a single Gaussian, with three parameters,;intensi&'  
+    CONTINUE  'ty, position, and width.;The line position is described as a veloci&'  
+    CONTINUE  'ty shift in km/s ;relative to the rest wavelength of this line take&'  
+    CONTINUE  'n from the SPICE line list (~70.379997).;NOTE: Having a positive li&'  
+    CONTINUE  'near transformation A coefficient;means that redshifts correspond t&'  
+    CONTINUE  'o a positive velocity, and;a negative A works the other way around.&'  
+    CONTINUE  '' /  Description of fit component 2                                    
     CMPMUL2 =                    0 /  Indicates whether component is multiplicative   
     CMPINC2 =                    1 /  Indicates whether component is included in fit  
-    CMP_NP2 =                    1 /  Number of parameters in fit component 2         
-    PNAME2A = 'c0      '           /  Name of parameter a for component 2             
+    CMP_NP2 =                    3 /  Number of parameters in fit component 2         
+    PNAME2A = 'intensity'          /  Name of parameter a for component 2             
     PUNIT2A = 'W m-2 sr-1 nm-1'    /  Phys. unit of parameter a for component 2       
-    PDESC2A = 'This is the coefficient for x^0' /  Description of parameter a for co  
-    PINIT2A =           0.00408622 /  Initial value of parameter a for component 2    
-    PMAX2A  =              30000.0 /  Maximum value of parameter a for component 2    
-    PMIN2A  =             -100.000 /  Minimum value of parameter a for component 2    
+    PDESC2A = 'This parameter describes the amplitude of the Gaussian, in the same&'  
+    CONTINUE  ';units as the data being fitted&' / Description of parameter a for     
+    CONTINUE  '' / component 2                                                        
+    PINIT2A =             0.321536 /  Initial value of parameter a for component 2    
+    PMAX2A  =              32.1536 /  Maximum value of parameter a for component 2    
+    PMIN2A  =              0.00000 /  Minimum value of parameter a for component 2    
     PTRA2A  =              1.00000 /  Linear coefficient A in Lambda=PVAL*PTRA+PTRB   
     PTRB2A  =              0.00000 /  Linear coefficient B in Lambda=PVAL*PTRA+PTRB   
     PCONS2A =                    0 /  1 if parameter a for component 2 is constant    
+    PNAME2B = 'velocity'           /  Name of parameter b for component 2             
+    PUNIT2B = 'km/s    '           /  Phys. unit of parameter b for component 2       
+    PDESC2B = 'The line position is described as a velocity shift in km/s ;relativ&'  
+    CONTINUE  'e to the rest wavelength of this line taken from the SPICE line lis&'  
+    CONTINUE  't (~70.379997).;NOTE: Having a positive linear transformation A coe&'  
+    CONTINUE  'fficient;means that redshifts correspond to a positive velocity, an&'  
+    CONTINUE  'd;a negative A works the other way around.&' / Description of          
+    CONTINUE  '' / parameter b for component 2                                        
+    PINIT2B =              0.00000 /  Initial value of parameter b for component 2    
+    PMAX2B  =              149.986 /  Maximum value of parameter b for component 2    
+    PMIN2B  =             -149.986 /  Minimum value of parameter b for component 2    
+    PTRA2B  =          0.000234600 /  Linear coefficient A in Lambda=PVAL*PTRA+PTRB   
+    PTRB2B  =              70.3800 /  Linear coefficient B in Lambda=PVAL*PTRA+PTRB   
+    PCONS2B =                    0 /  1 if parameter b for component 2 is constant    
+    PNAME2C = 'width   '           /  Name of parameter c for component 2             
+    PUNIT2C = 'km/s    '           /  Phys. unit of parameter c for component 2       
+    PDESC2C = 'The width of the Gaussian.;Described as the FWHM, when a = 0.5/sqrt&'  
+    CONTINUE  '(2*alog(2)) = 0.4246609,;(default), or simply as the w in exp( - (d&'  
+    CONTINUE  'eltax/w)^2 * 0.5 ) ;when a = 1&' / Description of parameter c for      
+    CONTINUE  '' / component 2                                                        
+    PINIT2C =            0.0596771 /  Initial value of parameter c for component 2    
+    PMAX2C  =             0.129677 /  Maximum value of parameter c for component 2    
+    PMIN2C  =            0.0565599 /  Minimum value of parameter c for component 2    
+    PTRA2C  =             0.424661 /  Linear coefficient A in Lambda=PVAL*PTRA+PTRB   
+    PTRB2C  =              0.00000 /  Linear coefficient B in Lambda=PVAL*PTRA+PTRB   
+    PCONS2C =                    0 /  1 if parameter c for component 2 is constant    
                                                                                       
                                                                                       
                ---------------------------------------                                
                | Keywords describing fit component 3 |                                
                ---------------------------------------                                
-    CMPTYP3 = 'Polynomial'         /  Type of component 3                             
-    CMPNAM3 = 'Error of fit curve (Chi^2)' /  Name of component 3                     
-    CMP_NP3 =                    1 /  Number of parameters in component 3             
-    PNAME3A = 'Chi^2   '           /  Name of parameter a for component 3             
+    CMPTYP3 = 'Gaussian'           /  Type of fit component 3                         
+    CMPNAM3 = 'O III 70.28 nm'     /  Name of fit component 3                         
+    CMPSTR3 = 'g       '           /  Function string of fit component 3              
+    CMPDES3 = 'This component is a single Gaussian, with three parameters,;intensi&'  
+    CONTINUE  'ty, position, and width.;The line position is described as a veloci&'  
+    CONTINUE  'ty shift in km/s ;relative to the rest wavelength of this line take&'  
+    CONTINUE  'n from the SPICE line list (~70.279999).;NOTE: Having a positive li&'  
+    CONTINUE  'near transformation A coefficient;means that redshifts correspond t&'  
+    CONTINUE  'o a positive velocity, and;a negative A works the other way around.&'  
+    CONTINUE  '' /  Description of fit component 3                                    
+    CMPMUL3 =                    0 /  Indicates whether component is multiplicative   
+    CMPINC3 =                    1 /  Indicates whether component is included in fit  
+    CMP_NP3 =                    3 /  Number of parameters in fit component 3         
+    PNAME3A = 'intensity'          /  Name of parameter a for component 3             
+    PUNIT3A = 'W m-2 sr-1 nm-1'    /  Phys. unit of parameter a for component 3       
+    PDESC3A = 'This parameter describes the amplitude of the Gaussian, in the same&'  
+    CONTINUE  ';units as the data being fitted&' / Description of parameter a for     
+    CONTINUE  '' / component 3                                                        
+    PINIT3A =             0.254872 /  Initial value of parameter a for component 3    
+    PMAX3A  =              25.4872 /  Maximum value of parameter a for component 3    
+    PMIN3A  =              0.00000 /  Minimum value of parameter a for component 3    
+    PTRA3A  =              1.00000 /  Linear coefficient A in Lambda=PVAL*PTRA+PTRB   
+    PTRB3A  =              0.00000 /  Linear coefficient B in Lambda=PVAL*PTRA+PTRB   
+    PCONS3A =                    0 /  1 if parameter a for component 3 is constant    
+    PNAME3B = 'velocity'           /  Name of parameter b for component 3             
+    PUNIT3B = 'km/s    '           /  Phys. unit of parameter b for component 3       
+    PDESC3B = 'The line position is described as a velocity shift in km/s ;relativ&'  
+    CONTINUE  'e to the rest wavelength of this line taken from the SPICE line lis&'  
+    CONTINUE  't (~70.279999).;NOTE: Having a positive linear transformation A coe&'  
+    CONTINUE  'fficient;means that redshifts correspond to a positive velocity, an&'  
+    CONTINUE  'd;a negative A works the other way around.&' / Description of          
+    CONTINUE  '' / parameter b for component 3                                        
+    PINIT3B =              0.00000 /  Initial value of parameter b for component 3    
+    PMAX3B  =              150.004 /  Maximum value of parameter b for component 3    
+    PMIN3B  =             -150.004 /  Minimum value of parameter b for component 3    
+    PTRA3B  =          0.000234267 /  Linear coefficient A in Lambda=PVAL*PTRA+PTRB   
+    PTRB3B  =              70.2800 /  Linear coefficient B in Lambda=PVAL*PTRA+PTRB   
+    PCONS3B =                    0 /  1 if parameter b for component 3 is constant    
+    PNAME3C = 'width   '           /  Name of parameter c for component 3             
+    PUNIT3C = 'km/s    '           /  Phys. unit of parameter c for component 3       
+    PDESC3C = 'The width of the Gaussian.;Described as the FWHM, when a = 0.5/sqrt&'  
+    CONTINUE  '(2*alog(2)) = 0.4246609,;(default), or simply as the w in exp( - (d&'  
+    CONTINUE  'eltax/w)^2 * 0.5 ) ;when a = 1&' / Description of parameter c for      
+    CONTINUE  '' / component 3                                                        
+    PINIT3C =            0.0573349 /  Initial value of parameter c for component 3    
+    PMAX3C  =             0.127335 /  Maximum value of parameter c for component 3    
+    PMIN3C  =            0.0565599 /  Minimum value of parameter c for component 3    
+    PTRA3C  =             0.424661 /  Linear coefficient A in Lambda=PVAL*PTRA+PTRB   
+    PTRB3C  =              0.00000 /  Linear coefficient B in Lambda=PVAL*PTRA+PTRB   
+    PCONS3C =                    0 /  1 if parameter c for component 3 is constant    
+                                                                                      
+                                                                                      
+               ---------------------------------------                                
+               | Keywords describing fit component 4 |                                
+               ---------------------------------------                                
+    CMPTYP4 = 'Polynomial'         /  Type of fit component 4                         
+    CMPNAM4 = 'Background'         /  Name of fit component 4                         
+    CMPSTR4 = 'p0      '           /  Function string of fit component 4              
+    CMPDES4 = 'This component is a polynomial of degree 0' /  Description of fit com  
+    CMPMUL4 =                    0 /  Indicates whether component is multiplicative   
+    CMPINC4 =                    1 /  Indicates whether component is included in fit  
+    CMP_NP4 =                    1 /  Number of parameters in fit component 4         
+    PNAME4A = 'c0      '           /  Name of parameter a for component 4             
+    PUNIT4A = 'W m-2 sr-1 nm-1'    /  Phys. unit of parameter a for component 4       
+    PDESC4A = 'This is the coefficient for x^0' /  Description of parameter a for co  
+    PINIT4A =            0.0422515 /  Initial value of parameter a for component 4    
+    PMAX4A  =              30000.0 /  Maximum value of parameter a for component 4    
+    PMIN4A  =             -100.000 /  Minimum value of parameter a for component 4    
+    PTRA4A  =              1.00000 /  Linear coefficient A in Lambda=PVAL*PTRA+PTRB   
+    PTRB4A  =              0.00000 /  Linear coefficient B in Lambda=PVAL*PTRA+PTRB   
+    PCONS4A =                    0 /  1 if parameter a for component 4 is constant    
+                                                                                      
+                                                                                      
+               ---------------------------------------                                
+               | Keywords describing fit component 5 |                                
+               ---------------------------------------                                
+    CMPTYP5 = 'Polynomial'         /  Type of component 5                             
+    CMPNAM5 = 'Error of fit curve (Chi^2)' /  Name of component 5                     
+    CMP_NP5 =                    1 /  Number of parameters in component 5             
+    PNAME5A = 'Chi^2   '           /  Name of parameter a for component 5             
                                                                                       
                                                                                       
                ------------------------------------------                             
@@ -161,28 +272,28 @@ The header of the corresponding level 2 extension can be found [[here|Level-2-FI
     CTYPE2  = 'HPLN-TAN'           /  Type of 2nd coordinate                          
     CNAME2  = 'Helioprojective longitude (Solar X), increases towards Solar West' /   
     CUNIT2  = 'arcsec  '           /  Units for 2nd coordinate (for CRVAL2, CDELT2)   
-    CRVAL2  =        225.047697724 /  [arcsec] 2nd coordinate of reference point      
+    CRVAL2  =       -158.731374573 /  [arcsec] 2nd coordinate of reference point      
     CDELT2  =        4.00000000000 /  [arcsec] Increment of 2nd coord at ref point    
-    CRPIX2  =        64.5000000000 /  [pixel] 2nd pixel index of reference point      
-    PC2_2   =       0.999801117996 /  Contribution of dim 2 to coord 2                
-    PC2_3   =    -0.00547436178853 /  Contribution of dim 3 to coord 2                
+    CRPIX2  =        96.5000000000 /  [pixel] 2nd pixel index of reference point      
+    PC2_2   =       0.990640102272 /  Contribution of dim 2 to coord 2                
+    PC2_3   =      0.0374691874288 /  Contribution of dim 3 to coord 2                
                                                                                       
     CTYPE3  = 'HPLT-TAN'           /  Type of 3rd coordinate                          
     CNAME3  = 'Helioprojective latitude (Solar Y), increases towards Solar North' /   
     CUNIT3  = 'arcsec  '           /  Units for 3rd coordinate (for CRVAL3, CDELT3)   
-    CRVAL3  =        288.671950179 /  [arcsec] 3rd coordinate of reference point      
+    CRVAL3  =       -23.6157395539 /  [arcsec] 3rd coordinate of reference point      
     CDELT3  =        1.09800000000 /  [arcsec] Increment of 3rd coord at ref point    
     CRPIX3  =        417.500000000 /  [pixel] 3rd pixel index of reference point      
-    PC3_2   =      0.0726522047177 /  Contribution of dim 2 to coord 3                
-    PC3_3   =       0.999801117996 /  Contribution of dim 3 to coord 3                
+    PC3_2   =      -0.497266929158 /  Contribution of dim 2 to coord 3                
+    PC3_3   =       0.990640102272 /  Contribution of dim 3 to coord 3                
                                                                                       
     CTYPE4  = 'UTC     '           /  Type of 4th coordinate                          
     CNAME4  = 'Time (Degenerate Dimension)' /  Name of 4th coordinate                 
     CUNIT4  = 's       '           /  Units for 4th coordinate (for CRVAL4, CDELT4)   
-    CRVAL4  =        639.850000000 /  [s] 4th coordinate of reference point           
+    CRVAL4  =        5788.65029144 /  [s] 4th coordinate of reference point           
     CDELT4  =        1.00000000000 /  [s] Increment of 4th coord at ref point         
     CRPIX4  =        1.00000000000 /  [pixel] 4th pixel index of reference point      
-    PC4_2   =       -10.0000000000 /  Contribution of dim 2 to coord 4                
+    PC4_2   =       -60.3000030518 /  Contribution of dim 2 to coord 4                
     PC4_4   =        1.00000000000 /  Contribution of dim 4 to coord 4                
                                                                                       
     BTYPE   = 'Fit Parameter'      /  Type of data                                    
@@ -193,7 +304,7 @@ The header of the corresponding level 2 extension can be found [[here|Level-2-FI
                ----------------------------                                           
                | Project-related keywords |                                           
                ----------------------------                                           
-    RADCAL  =        54.6801261664 /  [DN/(W m-2 sr-1 nm-1)] Radiometric calibration  
+    RADCAL  =        816.514899076 /  [DN/(W m-2 sr-1 nm-1)] Radiometric calibration  
     GAIN    =              3.58000 /  [DN/photon] Camera conversion gain              
     NOISEFAC=              1.00000 /  [] Intensifier noise factor                     
     READNOIS=              6.90000 /  [DN] Readout noise                              
@@ -205,107 +316,109 @@ The header of the corresponding level 2 extension can be found [[here|Level-2-FI
                --------------------                                                   
                | Processing steps |                                                   
                --------------------                                                   
-    PRSTEP1 = 'COMPRESSION'        /   Type of processing, step 1                     
-    PRPROC1 = 'JPEG Compression (On-board)' /   Name of procedure, step 1             
-    PRSTEP2 = 'TELEMETRY-PARSING'  /   XML decoding, decompression if applicable, et  
-    PRPROC2 = 'spice_process_telemetry.pro' /   Name of procedure, step 2             
-    PRPVER2 = '03.07.00'           /   Version of procedure, step 2                   
-    PRLIB2A = 'uio-spice-pipeline/telemetry_parsing' /   Library containing PRPROC2   
-    PRVER2A = '4681    '           /   UiO SVN revision number of PRLIB2A (2024-08-0  
-    PRSTEP3 = 'PIXEL-LEVEL-OFFSET-SUBTRACTION' /   Type of processing, step 3         
-    PRPROC3 = 'spice_file_to_oslo_fits.pro' /   Name of procedure, step 3             
-    PRPVER3 = '4633    '           /   UiO SVN revision number of PRPROC3 (2024-07-0  
-    PRLIB3A = 'uio-spice-pipeline' /   Software library containing PRPROC3            
-    PRVER3A = '4777    '           /   UiO SVN revision number of PRLIB3 (2024-09-06  
-    PRSTEP4 = 'SPATIAL-COORDINATE-CALCULATION' /   Type of processing                 
-    PRPROC4 = 'get_sunspice_hpc_point.pro' /   Proc. returning s/c helioproj. coords  
-    PRPVER4 =                60067 /   Mod. julday of PRPROC4 (2023-05-03)            
-    PRPARA4 = 'correction = "lt+s"' /   Correct for velocity aberration               
-    PRREF4  = 'spk="solo_ANC_soc-orbit-stp_20200210-20301120_327_V1_00367_V01.bsp"&'  
-    CONTINUE  ',spk_date = "2024-08-21"                                           &'  
-    CONTINUE  ',ck="solo_ANC_soc-flown-att_20231027T164551-20231028T204439_V01.bc"&'  
-    CONTINUE  ',ck_date  = "2023-10-29"                                           &'  
+    PRSTEP1 = 'DISPERSION-BINNING' /   Type of processing, step 1                     
+    PRPROC1 = 'Dispersion Binning (On-board)' /   Name of procedure, step 1           
+    PRSTEP2 = 'COMPRESSION'        /   Type of processing, step 2                     
+    PRPROC2 = 'JPEG Compression (On-board)' /   Name of procedure, step 2             
+    PRSTEP3 = 'TELEMETRY-PARSING'  /   XML decoding, decompression if applicable, et  
+    PRPROC3 = 'spice_process_telemetry.pro' /   Name of procedure, step 3             
+    PRPVER3 = '03.07.00'           /   Version of procedure, step 3                   
+    PRLIB3A = 'uio-spice-pipeline/telemetry_parsing' /   Library containing PRPROC3   
+    PRVER3A = '4780    '           /   UiO SVN revision number of PRLIB3A (2024-09-0  
+    PRSTEP4 = 'PIXEL-LEVEL-OFFSET-SUBTRACTION' /   Type of processing, step 4         
+    PRPROC4 = 'spice_file_to_oslo_fits.pro' /   Name of procedure, step 4             
+    PRPVER4 = '4810    '           /   UiO SVN revision number of PRPROC4 (2024-10-0  
+    PRREF4  = 'pixel_level_offset = 200' /   [adu] Offset subtracted from data value  
+    PRLIB4A = 'uio-spice-pipeline' /   Software library containing PRPROC4            
+    PRVER4A = '5131    '           /   UiO SVN revision number of PRLIB4 (2025-05-06  
+    PRSTEP5 = 'SPATIAL-COORDINATE-CALCULATION' /   Type of processing                 
+    PRPROC5 = 'get_sunspice_hpc_point.pro' /   Proc. returning s/c helioproj. coords  
+    PRPVER5 =                60067 /   Mod. julday of PRPROC5 (2023-05-03)            
+    PRPARA5 = 'correction = "lt+s"' /   Correct for velocity aberration               
+    PRREF5  = 'spk="solo_ANC_soc-orbit-stp_20200210-20301120_360_V1_00445_V01.bsp"&'  
+    CONTINUE  ',spk_date = "2025-05-01"                                           &'  
+    CONTINUE  ',ck="solo_ANC_soc-flown-att_20250207T184111-20250208T121105_V01.bc"&'  
+    CONTINUE  ',ck_date  = "2025-02-09"                                           &'  
     CONTINUE  '' /   Name and date of loaded ephemeris (spk) and attitude (ck) files  
-    PRLIB4A = '$SSW/packages/sunspice/idl/' /   Software library containing PRPROC4   
-    PRVER4A =                60345 /   Mod. julday of PRLIB4A (2024-02-05)            
-    PRSTEP5 = 'SPATIAL-COORDINATE-CORRECTION' /   Type of processing, step 5          
-    PRPROC5 = 'correct_spice_offset_relative_to_spacecraft.pro' /   Name of procedur  
-    PRPVER5 = '3.0     '           /   Version of procedure, step 5                   
-    PRREF5  = 'delta_instrument_x = -79,                                          &'  
+    PRLIB5A = '$SSW/packages/sunspice/idl/' /   Software library containing PRPROC5   
+    PRVER5A =                60345 /   Mod. julday of PRLIB5A (2024-02-05)            
+    PRSTEP6 = 'SPATIAL-COORDINATE-CORRECTION' /   Type of processing, step 6          
+    PRPROC6 = 'correct_spice_offset_relative_to_spacecraft.pro' /   Name of procedur  
+    PRPVER6 = '3.0     '           /   Version of procedure, step 6                   
+    PRREF6  = 'delta_instrument_x = -79,                                          &'  
     CONTINUE  'delta_instrument_y = -45                                           &'  
     CONTINUE  '' /   [arcsec] constant SPICE vs spacecraft offset                     
-    PRLIB5A = 'uio-spice-pipeline' /   Software library containing PRPROC5            
-    PRVER5A = '4777    '           /   UiO SVN revision number of PRLIB5A (2024-09-0  
-    PRSTEP6 = 'DARK-SUBTRACTION                                                   '   
-    PRPROC6 = 'spice_prep_dark_offset_correction.pro                              '   
-    PRPVER6 = '3.1                                                                '   
-    PRREF6  = 'dark = "combined_dark_10s_ID1_V01",                                &'  
-    CONTINUE  'constituent_darks = "218103844-000,                                &'  
-    CONTINUE  '218103844-001,                                                     &'  
-    CONTINUE  '218103844-002,                                                     &'  
-    CONTINUE  '218103844-003,                                                     &'  
-    CONTINUE  '218103844-004,                                                     &'  
-    CONTINUE  '218103844-005,                                                     &'  
-    CONTINUE  '218103844-006,                                                     &'  
-    CONTINUE  '218103844-007,                                                     &'  
-    CONTINUE  '218103844-008,                                                     &'  
-    CONTINUE  '218103844-009",                                                    &'  
-    CONTINUE  'constituent_darks_date = "2023-09-29"                              &'  
-    CONTINUE  '' /   Additional info, step 6                                          
-    PRLIB6A = 'uio-spice-pipeline/calibration                                     '   
-    PRVER6A = '4763    '           /   Version of software library (2024-09-03)       
-    PRSTEP7 = 'FLATFIELDING                                                       '   
-    PRPROC7 = 'spice_prep_flat_field_correction.pro                               '   
-    PRPVER7 = '1.6                                                                '   
-    PRREF7  = 'flat = "ground-calibration flat field"                             '   
+    PRLIB6A = 'uio-spice-pipeline' /   Software library containing PRPROC6            
+    PRVER6A = '5131    '           /   UiO SVN revision number of PRLIB6A (2025-05-0  
+    PRSTEP7 = 'DARK-SUBTRACTION                                                   '   
+    PRPROC7 = 'spice_prep_dark_offset_correction.pro                              '   
+    PRPVER7 = '3.2                                                                '   
+    PRREF7  = 'dark = "solo_L1_spice-n-exp_20250202T231449_V03_301990168-006.fits"'   
     PRLIB7A = 'uio-spice-pipeline/calibration                                     '   
-    PRVER7A = '4763    '           /   Version of software library (2024-09-03)       
-    PRSTEP8 = 'BURN-IN-CORRECTION                                                 '   
-    PRPROC8 = 'spice_prep_burnin_correction.pro                                   '   
-    PRPVER8 = '1.4                                                                '   
-    PRREF8  = 'burn_in_correction_data_version = "2024-08-28",                    &'  
-    CONTINUE  'burn_in_correction_defined_for_this_hdu = 0                        &'  
-    CONTINUE  '' /   Additional info, step 8                                          
+    PRVER7A = '5068    '           /   Version of software library (2025-03-24)       
+    PRSTEP8 = 'FLATFIELDING                                                       '   
+    PRPROC8 = 'spice_prep_flat_field_correction.pro                               '   
+    PRPVER8 = '1.6                                                                '   
+    PRREF8  = 'flat = "ground-calibration flat field"                             '   
     PRLIB8A = 'uio-spice-pipeline/calibration                                     '   
-    PRVER8A = '4763    '           /   Version of software library (2024-09-03)       
-    PRSTEP9 = 'SPATIAL-SPECTRAL-DISTORTION-CORRECTION                             '   
-    PRPROC9 = 'spice_prep_distortion_correction.pro                               '   
-    PRPVER9 = '4.0                                                                '   
-    PRLIB9A = 'uio-spice-pipeline/calibration                                     '   
-    PRVER9A = '4763    '           /   Version of software library (2024-09-03)       
-    PRREF9  = 'distortion_correction_matrix_version = "2024-07-04",               &'  
-    CONTINUE  'lambda_vs_temperature_correction_version = "2024-04-18"            &'  
+    PRVER8A = '5068    '           /   Version of software library (2025-03-24)       
+    PRSTEP9 = 'BURN-IN-CORRECTION                                                 '   
+    PRPROC9 = 'spice_prep_burnin_correction.pro                                   '   
+    PRPVER9 = '1.4                                                                '   
+    PRREF9  = 'burn_in_correction_data_version = "2024-11-12",                    &'  
+    CONTINUE  'burn_in_correction_defined_for_this_hdu = 0                        &'  
     CONTINUE  '' /   Additional info, step 9                                          
-    PRSTEP10= 'RADIOMETRIC-CALIBRATION                                            '   
-    PRPROC10= 'spice_prep_radiometric_calibration.pro                             '   
-    PRPVER10= '3.0                                                                '   
-    PRREF10 = 'method = "based on comparison to QS SUMER spectrum",               &'  
-    CONTINUE  'response_file_version = "2024-08-28",                              &'  
-    CONTINUE  'interpolated_sw_response = 0.39173999                              &'  
-    CONTINUE  '' /   Additional info, step 10                                         
+    PRLIB9A = 'uio-spice-pipeline/calibration                                     '   
+    PRVER9A = '5068    '           /   Version of software library (2025-03-24)       
+    PRSTEP10= 'SPATIAL-SPECTRAL-DISTORTION-CORRECTION                             '   
+    PRPROC10= 'spice_prep_distortion_correction.pro                               '   
+    PRPVER10= '4.0                                                                '   
     PRLIB10A= 'uio-spice-pipeline/calibration                                     '   
-    PRVER10A= '4763    '           /   Version of software library (2024-09-03)       
+    PRVER10A= '5068    '           /   Version of software library (2025-03-24)       
+    PRREF10 = 'distortion_correction_matrix_version = "2024-07-04",               &'  
+    CONTINUE  'lambda_vs_temperature_correction_version = "2024-04-18"            &'  
+    CONTINUE  '' /   Additional info, step 10                                         
+    PRSTEP11= 'RADIOMETRIC-CALIBRATION                                            '   
+    PRPROC11= 'spice_prep_radiometric_calibration.pro                             '   
+    PRPVER11= '3.0                                                                '   
+    PRREF11 = 'method = "based on comparison to QS SUMER spectrum",               &'  
+    CONTINUE  'response_file_version = "2024-08-28",                              &'  
+    CONTINUE  'interpolated_sw_response = 0.39174                                 &'  
+    CONTINUE  '' /   Additional info, step 11                                         
+    PRLIB11A= 'uio-spice-pipeline/calibration                                     '   
+    PRVER11A= '5068    '           /   Version of software library (2025-03-24)       
+    PRSTEP12= 'WINDOW-CONCATENATION' /   Type of processing, step 12                  
+    PRPROC12= 'spice_prep.pro'     /   Name of procedure, step 12                     
+    PRPVER12= '5131    '           /   Version of procedure, step 12                  
+    PRREF12 = 'WINNOs_of_concatenated_windows = [0,1],                         WIN&'  
+    CONTINUE  'TABIDs_of_concatenated_windows = [77,86],                        MI&'  
+    CONTINUE  'SOWINs_of_concatenated_windows = [3039,3033],                    EX&'  
+    CONTINUE  'TNAMEs_of_concatenated_windows = "O III 703 / Mg IX 706 - SH (lambd&'  
+    CONTINUE  'a bin 2),O III 703 / Mg IX 706 - LH"                            &' /   
+    CONTINUE  '' /   Additional info, step 12                                         
+    PRLIB12A= 'uio-spice-pipeline/calibration' /   Software library containing PRPRO  
+    PRVER12A= '5068    '           /   Version of software library (2025-03-24)       
                                                                                       
-    PRSTEP11= 'PEAK-FINDING'       /  Processing step type, step 11                   
-    PRPROC11= 'spice_line_list'    /  Name of procedure performing PRSTEP11           
-    PRPVER11=                    3 /  Version of procedure PRPROC11                   
-    PRLIB11 = 'solarsoft/so/spice/idl/quicklook' /  Software library containing PRPR  
+    PRSTEP13= 'PEAK-FINDING'       /  Processing step type, step 13                   
+    PRPROC13= 'spice_line_list'    /  Name of procedure performing PRSTEP13           
+    PRPVER13=                    3 /  Version of procedure PRPROC13                   
+    PRLIB13 = 'solarsoft/so/spice/idl/quicklook' /  Software library containing PRPR  
                                                                                       
-    PRSTEP12= 'LINE-FITTING'       /  Processing step type, step 12                   
-    PRPROC12= 'spice_data::create_l3_file' /  Name of procedure performing PRSTEP12   
-    PRPVER12=                   11 /  Version of procedure PRPROC12                   
-    PRLIB12 = 'solarsoft/so/spice/idl/quicklook' /  Software library containing PRPR  
-    PRPARA12= 'LINE_LIST = 1,                                                     &'  
+    PRSTEP14= 'LINE-FITTING'       /  Processing step type, step 14                   
+    PRPROC14= 'spice_data::create_l3_file' /  Name of procedure performing PRSTEP14   
+    PRPVER14=                   11 /  Version of procedure PRPROC14                   
+    PRLIB14 = 'solarsoft/so/spice/idl/quicklook' /  Software library containing PRPR  
+    PRPARA14= 'LINE_LIST = 1,                                                     &'  
     CONTINUE  'MASKING   = 1,                                                     &'  
     CONTINUE  'FITTING   = 1,                                                     &'  
     CONTINUE  'POSITION  = 0,                                                     &'  
     CONTINUE  'VELOCITY  = -999,                                                  &'  
-    CONTINUE  'POSSIBLE_MANUAL_EDITING = 0' /  Parameters for PRPROC12                
-    PRENV2  = 'Kernel: Linux                                                      &'  
-    CONTINUE  'Kernel release number: 5.14.0-362.24.1.el9_3.x86_64                &'  
+    CONTINUE  'POSSIBLE_MANUAL_EDITING = 0' /  Parameters for PRPROC14                
+    PRENV3  = 'Kernel: Linux                                                      &'  
+    CONTINUE  'Kernel release number: 5.14.0-427.42.1.el9_4.x86_64                &'  
     CONTINUE  'Architecture: x86_64                                               &'  
     CONTINUE  'Host name: astro-sdc-fs2.uio.no                                    &'  
-    CONTINUE  'OS: Red Hat Enterprise Linux 9.4 (Plow)                            &'  
+    CONTINUE  'OS: Red Hat Enterprise Linux 9.5 (Plow)                            &'  
     CONTINUE  'CPU: Intel(R) Xeon(R) Silver 4214R CPU @ 2.40GHz                   &'  
     CONTINUE  'IDL 8.9.0 (Jun 07 2023 (452795)), memory bits: 64, file offset bits&'  
     CONTINUE  ': 64      ' /   Hardware and software                                  
