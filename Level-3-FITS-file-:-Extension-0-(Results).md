@@ -6,6 +6,7 @@
   * [Keywords describing each component](#keywords-describing-each-component)
   * [Keywords describing each parameter in a component](#keywords-describing-each-parameter-in-a-component)
   * [World Coordinate System (WCS) keywords](#world-coordinate-system-wcs-keywords)
+  * [Project-related keywords](#project-related-keywords)
   * [Processing steps](#processing-steps)
   * [History](#history)
 - [[[Extension 1 - Data|Level-3-FITS-file-:-Extension-1-(Data)]]](#--extension-1---data-level-3-fits-file---extension-1--data---)
