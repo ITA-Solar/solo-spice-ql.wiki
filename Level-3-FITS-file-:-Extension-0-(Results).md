@@ -58,7 +58,7 @@ Fit parameters include the Chi-squared parameter as the last parameter.
     INSTRUME = Instrument name                                                                       
     OBSRVTRY = Observatory name
     CREATOR  = Name of creator
-
+    CHISQAVG = Average chi-squared value                       
 
 ## Keywords describing the whole ANA
 
