@@ -43,7 +43,7 @@ Fit parameters include the Chi-squared parameter as the last parameter.
     PARENTXT = Parent filename, including the relative path to it, and the extension name (separated by ;)
 
     RESEXT   = Extension name of the results extension
-    DATAEXT  = Extension name of the data extension (this is a link to an external extension, if data cube is not saved in this file)
+    DATAEXT  = Extension name of the data extension (this is a link to an external extension(*), if data cube is not saved in this file)
     INCLEXT  = Extension name of the include extension
     CONSTEXT = Extension name of the constant extension
     RESIDEXT = Extension name of the residuals extension
@@ -60,6 +60,8 @@ Fit parameters include the Chi-squared parameter as the last parameter.
     OBSRVTRY = Observatory name
     CREATOR  = Name of creator
     CHISQAVG = Average value of chi square                
+
+*) See [Appendix VII. External Extension References](https://solarnet-metadata.readthedocs.io/en/latest/generated/appendix-7.html) of the [SOLARNET Metadata Recommendations](https://solarnet-metadata.readthedocs.io/en/latest/))
 
 ## Keywords describing the whole ANA
 
