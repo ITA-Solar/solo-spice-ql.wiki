@@ -14,7 +14,7 @@
 
 ## Data cube
 
-This extension contains the original header from the level 2 file. But it does not contain the data cube itself.
+This extension contains the original header from the level 2 file. But it does not contain the data cube itself, it is just a placeholder extension (see [Appendix VII. External Extension References](https://solarnet-metadata.readthedocs.io/en/latest/generated/appendix-7.html) of the [SOLARNET Metadata Recommendations](https://solarnet-metadata.readthedocs.io/en/latest/).
 When reading the level 3 file using [[FITS2ANA|FITS2ANA]], the data cube is read from the level 2 file and rearranged so that
 it can be used in [[XCFIT_BLOCK|XCFIT_BLOCK]]. The WAVE dimension must be the first dimension for XCFIT_BLOCK to work.
 
